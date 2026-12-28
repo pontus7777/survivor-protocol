@@ -2,8 +2,9 @@ import { createClient } from "@supabase/supabase-js";
 import { cacheLife } from "next/cache";
 import itemDetails from "@/data/item-details.json";
 import bundledItems from "@/data/items.json";
+import survivorDetails from "@/data/survivor-details.json";
 import bundledSurvivors from "@/data/survivors.json";
-import type { Item, Survivor } from "./types";
+import type { Item, Survivor, SurvivorDetails } from "./types";
 
 const url = process.env.NEXT_PUBLIC_SUPABASE_URL;
 const key = process.env.NEXT_PUBLIC_SUPABASE_PUBLISHABLE_KEY;
@@ -60,3 +61,6 @@ export async function getSurvivors(): Promise<Survivor[]> {
 export async function getItem(slug: string) {
   return (await getItems()).find((i) => i.slug === slug);
 }
+
+/** Skills, skins and unlocks, keyed by survivor slug. These are not in the database yet. */
+export const details = survivorDetails as Record<string, SurvivorDetails>;
