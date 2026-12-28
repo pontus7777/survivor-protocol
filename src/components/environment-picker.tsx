@@ -7,7 +7,7 @@ import { stageIds, stages } from "@/lib/environment-stages";
 import { expansions } from "@/lib/game";
 import type { Environment } from "@/lib/types";
 import { ExpansionLegend } from "./expansion-legend";
-import { fold } from "./item-browser";
+import { fold } from "@/lib/fold";
 
 type Entry = Pick<Environment, "slug" | "name" | "stage" | "expansion">;
 

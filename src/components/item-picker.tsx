@@ -4,7 +4,7 @@ import { useState } from "react";
 import { rarities, rarityIds } from "@/lib/game";
 import type { Item } from "@/lib/types";
 import { ItemArt } from "./item-art";
-import { fold } from "./item-browser";
+import { fold } from "@/lib/fold";
 
 /**
  * Every item as an icon, one press away. They are radio buttons, so the arrow keys step through them.

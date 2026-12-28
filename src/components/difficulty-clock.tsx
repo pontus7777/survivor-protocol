@@ -27,9 +27,10 @@ export function DifficultyClock() {
   const progress = Math.min(seconds / SEGMENT_SECONDS, segments.length - 0.01);
   const [label, color] = segments[Math.floor(progress)];
   return (
-    <div aria-hidden className="flex items-center gap-3 font-label lg:order-last">
-      <div className="hidden w-36 sm:block">
-        <div className="relative h-5 overflow-hidden border border-line">
+    <div aria-hidden className="order-last flex w-full items-center gap-3 border-t border-line py-1 font-label md:w-auto md:border-0 md:py-0">
+      {/* A strip under the header on phones, a small meter in the corner on larger screens. */}
+      <div className="flex grow items-center gap-3 md:block md:w-36 md:grow-0 lg:w-30 xl:w-36">
+        <div className="relative h-4 grow overflow-hidden border border-line md:h-5">
           <div
             className="absolute inset-y-0 left-1/2 flex"
             style={{ transform: `translateX(${-progress * 72}px)` }}
@@ -40,11 +41,11 @@ export function DifficultyClock() {
           </div>
           <span className="absolute inset-y-0 left-1/2 w-0.5 bg-ink" />
         </div>
-        <p className="mt-0.5 text-center text-sm leading-none font-semibold" style={{ color: `color-mix(in srgb, ${color} 65%, white)` }}>
+        <p className="text-center text-sm leading-none font-semibold whitespace-nowrap md:mt-0.5 lg:text-xs xl:text-sm" style={{ color: `color-mix(in srgb, ${color} 65%, white)` }}>
           {label}
         </p>
       </div>
-      <span className="font-display text-2xl tabular-nums">
+      <span className="font-display text-xl leading-none tabular-nums md:text-2xl">
         {String(Math.floor(seconds / 60)).padStart(2, "0")}:{String(seconds % 60).padStart(2, "0")}
       </span>
     </div>

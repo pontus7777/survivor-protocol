@@ -12,15 +12,10 @@ import {
   rarities,
   rarityIds,
 } from "@/lib/game";
+import { fold } from "@/lib/fold";
 import type { Category, ExpansionId, Item, RarityId } from "@/lib/types";
 import { ItemArt } from "./item-art";
 import { ItemDescription } from "./item-description";
-
-export const fold = (s: string) =>
-  s
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f'’.-]/g, "")
-    .toLowerCase();
 
 /** Next keeps visited pages alive, so a new link has to start with fresh filters. */
 export function ItemBrowser({ items }: { items: Item[] }) {

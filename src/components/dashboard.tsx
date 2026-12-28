@@ -9,7 +9,7 @@ export function Dashboard({ items, survivors }: { items: Item[]; survivors: Surv
   const most = Math.max(...rarityIds.map((id) => items.filter((i) => i.rarity === id).length));
   return (
     <>
-      <Hero itemCount={items.length} />
+      <Hero />
 
       <div className="mx-auto max-w-7xl space-y-16 px-4 pt-12 sm:px-6">
         <section id="survivors" className="scroll-mt-8">

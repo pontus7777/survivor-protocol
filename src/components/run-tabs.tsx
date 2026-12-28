@@ -1,12 +1,9 @@
 import Link from "next/link";
+import { site } from "@/config/site";
 
-const tabs = [
-  { href: "/runs", label: "Upload" },
-  { href: "/runs/stats", label: "Your stats" },
-  { href: "/runs/community", label: "Community" },
-] as const;
+const tabs = site.nav.find((entry) => entry.href === "/runs")?.pages ?? [];
 
-export function RunTabs({ current }: { current: (typeof tabs)[number]["href"] }) {
+export function RunTabs({ current }: { current: "/runs" | "/runs/stats" | "/runs/community" }) {
   return (
     <nav aria-label="Runs" className="-mb-2 flex gap-1.5 pt-8">
       {tabs.map(({ href, label }) => (
