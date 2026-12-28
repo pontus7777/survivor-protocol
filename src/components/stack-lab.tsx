@@ -7,6 +7,7 @@ import { rarities } from "@/lib/game";
 import { hasCurve } from "@/lib/stacking";
 import type { Item } from "@/lib/types";
 import { ItemArt } from "./item-art";
+import { ItemDescription } from "./item-description";
 import { ItemPicker } from "./item-picker";
 import { ItemSynergies } from "./item-synergies";
 import { StackCalculator } from "./stack-calculator";
@@ -57,7 +58,7 @@ export function Lab({ items, slug }: { items: Item[]; slug: string | null }) {
             </p>
           </div>
         </div>
-        {item.description && <p className="mt-4 max-w-prose">{item.description}</p>}
+        <ItemDescription item={item} className="mt-4 max-w-prose" />
         {item.stats.some(hasCurve) && (
           <div className="mt-6 border-t border-line pt-6">
             <StackCalculator stats={item.stats} />
