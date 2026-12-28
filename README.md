@@ -17,7 +17,7 @@ Free, and covers the base game and all four expansions.
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/items"><img src="public/items/crowbar.webp" height="64" alt=""><br><b>Items</b></a><br>
-Look up all 257 items and pieces of equipment. Hide the expansions you don't own.
+Look up all 257 items and pieces of equipment, how each one stacks and when to stop taking more. Hide the expansions you don't own.
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/survivors"><img src="public/survivors/railgunner.webp" height="64" alt=""><br><b>Survivors</b></a><br>
@@ -36,19 +36,15 @@ See which items make each other better, which get in the way, and why.
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://survivor-protocol.vercel.app/mechanics"><img src="public/items/soldiers-syringe.webp" height="64" alt=""><br><b>Stacking calculator</b></a><br>
-Calculate what one more copy of an item gives you, and when to stop stacking.
-</td>
-<td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/environments"><img src="public/environments/small/titanic-plains.webp" height="64" alt=""><br><b>Stages</b></a><br>
 Find every way into a stage, its Newt Altars, secrets and monsters.
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/monsters"><img src="public/monsters/mithrix.webp" height="64" alt=""><br><b>Monsters</b></a><br>
 Health, attacks and how to beat all 73 monsters and bosses, at any Eclipse level.
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/status-effects"><img src="public/effects/bleeding.webp" height="64" alt=""><br><b>Status effects</b></a><br>
 Find out what each buff and debuff icon means and how it behaves.
@@ -64,7 +60,7 @@ Find out what each buff and debuff icon means and how it behaves.
 <td width="50%"><a href="https://survivor-protocol.vercel.app/survivors/railgunner"><img src="docs/screenshots/survivor.jpg" alt="Railgunner on the survivor select screen"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://survivor-protocol.vercel.app/mechanics"><img src="docs/screenshots/mechanics.jpg" alt="Stacking calculator for Soldier's Syringe"></a></td>
+<td width="50%"><a href="https://survivor-protocol.vercel.app/items/soldiers-syringe"><img src="docs/screenshots/item.jpg" alt="Soldier's Syringe's page with its stacking type and when to stop"></a></td>
 <td width="50%"><a href="https://survivor-protocol.vercel.app/monsters/mithrix"><img src="docs/screenshots/monster.jpg" alt="Mithrix's page with level and Eclipse pickers"></a></td>
 </tr>
 </table>
