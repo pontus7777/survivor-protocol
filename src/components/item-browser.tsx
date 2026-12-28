@@ -14,6 +14,7 @@ import {
 } from "@/lib/game";
 import type { Category, ExpansionId, Item, RarityId } from "@/lib/types";
 import { ItemArt } from "./item-art";
+import { ItemDescription } from "./item-description";
 
 const fold = (s: string) =>
   s
@@ -212,7 +213,9 @@ function ItemDetails({ item, onClose }: { item: Item; onClose: () => void }) {
         ))}
       </dl>
       {item.description && (
-        <p className="mt-4 line-clamp-4 border-t border-line pt-4 lg:line-clamp-none">{item.description}</p>
+        <div className="mt-4 border-t border-line pt-4">
+          <ItemDescription item={item} className="line-clamp-4 lg:line-clamp-none" />
+        </div>
       )}
       <Link href={`/items/${item.slug}`} className="btn mt-5 w-full">
         {item.stats.length ? "Stacking and details" : "Full page"}

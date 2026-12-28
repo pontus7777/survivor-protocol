@@ -17,6 +17,7 @@ const db = url && key ? createClient(url, key, { auth: { persistSession: false }
 
 const noDetails = {
   description: null,
+  descriptionMarkup: null,
   quote: null,
   stats: [],
   stacking: null,
@@ -31,7 +32,7 @@ export async function getItems(): Promise<Item[]> {
   if (db) {
     const { data, error } = await db
       .from("items")
-      .select("slug, name, rarity, expansion:expansion_id, categories, cooldown:cooldown_seconds, description, quote, stats, stacking, softCap:soft_cap, image:image_path, corrupts")
+      .select("slug, name, rarity, expansion:expansion_id, categories, cooldown:cooldown_seconds, description, descriptionMarkup:description_markup, quote, stats, stacking, softCap:soft_cap, image:image_path, corrupts")
       .order("sort_order");
     if (data?.length) return data as Item[];
     console.error("Could not load items from Supabase:", error?.message ?? "table is empty");
