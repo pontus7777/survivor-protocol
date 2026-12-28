@@ -66,7 +66,7 @@ export function Lab({ items, slug }: { items: Item[]; slug: string | null }) {
           </div>
         )}
         <div id="synergies" className="mt-10 scroll-mt-6">
-          <ItemSynergies key={item.slug} item={item} items={items} onPick={follow} />
+          <ItemSynergies item={item} items={items} onPick={follow} />
         </div>
       </div>
     </div>

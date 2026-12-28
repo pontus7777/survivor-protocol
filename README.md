@@ -98,6 +98,7 @@ The site then reads items and survivors from the database, and stores uploaded r
 | `src/config/site.ts` | Site name, address and navigation. Rename or move the site here. |
 | `src/data` | Item and survivor data. After an edit, run `npm run db:seed-file` to update the seed. |
 | `src/data/synergies.json` | Which items help or hurt each other, grouped by game mechanic, with a reason for each |
+| `src/data/synergy-doubts.json` | Pairs that probably work together but could be wrong, and why |
 | `src/data/best-items.json` | Recommended items for each survivor, best first. `copies` is only for counts that can't be calculated. |
 | `src/data/status-effects.json` | Buffs and debuffs, grouped by what causes them, with how each one behaves |
 | `src/data/status-effect-doubts.json` | Details about those effects that could be wrong, and why |
