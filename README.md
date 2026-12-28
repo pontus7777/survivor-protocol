@@ -33,6 +33,7 @@ The site then reads items and survivors from the database. Changes there show up
 | `src/config/site.ts` | Site name, address and navigation. Rename or move the site here. |
 | `src/data` | Item and survivor data. After an edit, run `npm run db:seed-file` to update the seed. |
 | `src/data/synergies.json` | Which items help or hurt each other, grouped by game mechanic, with a reason for each |
+| `src/data/best-items.json` | Recommended items for each survivor, best first. `copies` is only for counts that can't be calculated. |
 | `src/data/status-effects.json` | Buffs and debuffs, grouped by what causes them, with how each one behaves |
 | `src/data/status-effect-doubts.json` | Details about those effects that could be wrong, and why |
 | `src/data/survivor-details.json` | Survivor skills, skins and unlocks. Not in the database yet. |
@@ -46,6 +47,7 @@ The site then reads items and survivors from the database. Changes there show up
 | `public/skills`, `public/skins` | Skill and skin icons |
 | `public/hero` | Front page background video, in two sizes, and its still. The stage names and their times are in `src/components/hero.tsx`. |
 | `src/lib/stacking.ts` | Stacking formulas behind the calculators |
+| `src/lib/stack-value.ts` | How many copies of an item are worth taking, and the rule behind it |
 | `src/lib/seo.ts` | Item page titles and descriptions for search engines |
 | `src/lib/preview-image.tsx` | Picture shown when a link is shared |
 | `src/app/sitemap.ts` | List of pages for search engines |

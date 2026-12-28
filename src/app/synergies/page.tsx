@@ -23,7 +23,8 @@ export default async function SynergiesPage() {
       </PageTitle>
       <p className="mb-8 max-w-prose text-mute">
         These come from how the items work in the game, according to the Risk of Rain 2 Wiki. They aren&apos;t
-        based on win rates. Synergies with survivors are still to come.
+        based on win rates. Each <Link href="/survivors" className="text-ink underline underline-offset-4 hover:text-ember">survivor page</Link>{" "}
+        lists the items that suit that survivor.
       </p>
       {synergies.map(({ id, name, why, from, to, against }) => (
         <section key={id} id={id} className="scroll-mt-4 border-t border-line py-8">
