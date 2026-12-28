@@ -70,15 +70,13 @@ export function Hero({ itemCount }: { itemCount: number }) {
       <div className="absolute inset-0 -z-10 bg-linear-to-t from-coal via-coal/60 via-45% to-transparent to-80% sm:via-coal/20 sm:via-30% sm:to-60%" />
 
       <div className="mx-auto flex min-h-[min(82svh,820px)] max-w-7xl flex-col justify-end px-4 pt-40 pb-8 sm:px-6 sm:pb-12">
-        <h1 className="max-w-2xl text-5xl text-shadow-lg sm:text-7xl lg:text-8xl">
-          Know what to pick before the timer turns red
-        </h1>
-        <div className="mt-6 flex flex-wrap items-end justify-between gap-x-12 gap-y-8">
+        <h1 className="text-5xl text-shadow-lg sm:text-6xl">Know what to pick</h1>
+        <div className="mt-3 flex flex-wrap items-end justify-between gap-x-12 gap-y-8">
           <div className="w-full max-w-lg">
             <p className="max-w-md text-lg text-shadow-md">
               Look up any item or survivor in Risk of Rain 2, including all four expansions.
             </p>
-            <form action="/items" className="mt-6 flex">
+            <form action="/items" className="mt-5 flex">
               <input
                 type="search"
                 name="q"
