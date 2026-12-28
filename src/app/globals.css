@@ -17,7 +17,7 @@
 :root {
   color-scheme: dark;
   /* Height of the site header, so the hero can fill the rest of the screen. */
-  --header: 138px;
+  --header: 182px;
   @media (min-width: 40rem) {
     --header: 100px;
   }
