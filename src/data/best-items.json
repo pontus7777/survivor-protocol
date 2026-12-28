@@ -41,6 +41,68 @@
         "copies": 1,
         "why": "Nearly all his damage items work by chance, and one clover almost doubles how often they trigger."
       }
+    ],
+    "more": {
+      "damage": [
+        {
+          "item": "shattering-justice",
+          "why": "Five hits strip an enemy's armor, and Double Tap lands those almost at once."
+        },
+        {
+          "item": "plasma-shrimp",
+          "why": "Every bullet fires a missile while you have a shield."
+        },
+        {
+          "item": "sticky-bomb",
+          "why": "Double Tap has a full proc coefficient, so bombs stick often."
+        },
+        {
+          "item": "shuriken",
+          "why": "Gives him a hit strong enough for the bands, which Double Tap never manages."
+        }
+      ],
+      "survival": [
+        {
+          "item": "tougher-times",
+          "why": "He has no healing or armor of his own, so blocked hits matter."
+        },
+        {
+          "item": "stun-grenade",
+          "why": "Each bullet has its own chance to stun, so he stuns enemies often."
+        },
+        {
+          "item": "harvesters-scythe",
+          "why": "He lands critical strikes constantly once he has a few Lens-Maker's Glasses."
+        }
+      ],
+      "movement": [
+        {
+          "item": "pauls-goat-hoof",
+          "why": "His dive and slide are short, so running speed is how he gets away."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "He has no way to gain height by himself."
+        }
+      ]
+    },
+    "avoid": [
+      {
+        "item": "visions-of-heresy",
+        "why": "Double Tap never has to recharge. Hungering Gaze does, so it's a downgrade."
+      },
+      {
+        "item": "light-flux-pauldron",
+        "why": "Lower attack speed hurts Double Tap and cuts Suppressive Fire to about 3 bullets."
+      },
+      {
+        "item": "crowbar",
+        "why": "His bullets are so small that little of his damage lands while enemies are above 90% health."
+      },
+      {
+        "item": "kjaros-band",
+        "why": "Double Tap is too weak to set it off. Only Phase Round, Frag Grenade and Sabotage can."
+      }
     ]
   },
   "huntress": {
@@ -84,6 +146,68 @@
         "item": "57-leaf-clover",
         "copies": 1,
         "why": "Makes both critical strikes and on-hit items trigger more often."
+      }
+    ],
+    "more": {
+      "damage": [
+        {
+          "item": "little-disciple",
+          "why": "Fires while you sprint, and she can attack while sprinting."
+        },
+        {
+          "item": "plasma-shrimp",
+          "why": "Arrow Rain hits 19 times, and every hit fires a missile while you have a shield."
+        },
+        {
+          "item": "shattering-justice",
+          "why": "Her many quick hits strip armor fast."
+        },
+        {
+          "item": "primordial-cube",
+          "why": "Holds a group in place inside Arrow Rain."
+        }
+      ],
+      "survival": [
+        {
+          "item": "weeping-fungus",
+          "why": "Heals while you sprint, which she does while attacking."
+        },
+        {
+          "item": "harvesters-scythe",
+          "why": "Flurry fires 6 arrows on a critical strike, and each one can heal."
+        },
+        {
+          "item": "jade-elephant",
+          "why": "A burst of armor makes up for her low health."
+        }
+      ],
+      "movement": [
+        {
+          "item": "energy-drink",
+          "why": "She spends the whole fight sprinting."
+        },
+        {
+          "item": "pauls-goat-hoof",
+          "why": "More speed means fewer hits taken, and she can't afford many."
+        },
+        {
+          "item": "hardlight-afterburner",
+          "why": "Extra uses of Blink."
+        }
+      ]
+    },
+    "avoid": [
+      {
+        "item": "bustling-fungus",
+        "why": "Only heals while you stand still, and she is safest on the move."
+      },
+      {
+        "item": "light-flux-pauldron",
+        "why": "Slows Strafe and Flurry a lot."
+      },
+      {
+        "item": "kjaros-band",
+        "why": "Her arrows are too weak to set it off. It's mainly worth it with Ballista."
       }
     ]
   },
@@ -132,10 +256,62 @@
         "why": "Every hit from behind is a critical strike, so he gets the full bonus."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "shatterspleen",
+          "why": "Every backstab is a critical strike, so every backstab causes bleeding."
+        },
+        {
+          "item": "brilliant-behemoth",
+          "why": "Kills from its explosion still count for Lights Out and Desperado."
+        },
+        {
+          "item": "singularity-band",
+          "why": "Holds enemies still, and its damage comes late enough to leave you the kill."
+        },
+        {
+          "item": "plasma-shrimp",
+          "why": "Burst fires 5 pellets, and each one can fire a missile while you have a shield."
+        }
+      ],
+      "survival": [
+        {
+          "item": "hardlight-afterburner",
+          "why": "More Smoke Bombs, so you're invisible much more often."
+        },
+        {
+          "item": "leeching-seed",
+          "why": "Each pellet of Burst heals separately."
+        },
+        {
+          "item": "tougher-times",
+          "why": "He gets close with little health and no armor."
+        }
+      ],
+      "movement": [
+        {
+          "item": "pauls-goat-hoof",
+          "why": "Helps you get behind enemies for backstabs."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "Smoke Bomb hides you but doesn't get you off the ground."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "lens-makers-glasses",
         "why": "Backstabs already crit, so glasses only help with hits from the front."
+      },
+      {
+        "item": "ocular-hud",
+        "why": "Backstabs are critical strikes already."
+      },
+      {
+        "item": "light-flux-pauldron",
+        "why": "Lower attack speed makes his gun reload more slowly."
       }
     ]
   },
@@ -182,10 +358,64 @@
         "why": "Makes up for the lower proc coefficient on his nails."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "plasma-shrimp",
+          "why": "Auto-Nailgun hits fast, and every nail fires a missile while you have a shield."
+        },
+        {
+          "item": "shattering-justice",
+          "why": "Auto-Nailgun and Power-Saw reach the 5 hits it needs in no time."
+        },
+        {
+          "item": "brilliant-behemoth",
+          "why": "Scrap Launcher sets it off on impact and again for each enemy hit."
+        }
+      ],
+      "survival": [
+        {
+          "item": "jade-elephant",
+          "why": "He can carry it as a second equipment and still use another one."
+        },
+        {
+          "item": "tougher-times",
+          "why": "He is a big target, and blocks work on hits of any size."
+        },
+        {
+          "item": "repulsion-armor-plate",
+          "why": "Works well with his high health and armor against many small hits."
+        }
+      ],
+      "movement": [
+        {
+          "item": "pauls-goat-hoof",
+          "why": "Power Mode takes a third of his speed away."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "He is hard to get onto high ground."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "essence-of-heresy",
         "why": "Replaces Retool or Power Mode, so you lose your second primary."
+      },
+      {
+        "item": "visions-of-heresy",
+        "why": "Auto-Nailgun never has to recharge, so Hungering Gaze is a downgrade."
+      },
+      {
+        "item": "lysate-cell",
+        "why": "Extra charges of Retool don't do anything, and it replaces your Fuel Cells."
+      }
+    ],
+    "unsure": [
+      {
+        "item": "luminous-shot",
+        "why": "In Power Mode, his second weapon counts as a Secondary skill and charges it. The wiki isn't sure how well it works since Alloyed Collective."
       }
     ]
   },
@@ -233,6 +463,54 @@
         "why": "Turrets get an extra gun and missiles from it, both with a 1.0 proc coefficient."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "shuriken",
+          "why": "Turrets throw them too, which lets them set off the bands."
+        },
+        {
+          "item": "nkuhanas-opinion",
+          "why": "Bustling Fungus heals the turrets all the time, so they keep firing skulls."
+        },
+        {
+          "item": "visions-of-heresy",
+          "why": "Turrets use it as well, and their damage goes up a lot."
+        },
+        {
+          "item": "genesis-loop",
+          "why": "Turrets explode when they get low, without putting you in danger."
+        }
+      ],
+      "survival": [
+        {
+          "item": "dios-best-friend",
+          "why": "Every turret you place gets its own, as long as you haven't used yours."
+        },
+        {
+          "item": "hardlight-afterburner",
+          "why": "One copy keeps Bubble Shield up nearly all the time."
+        },
+        {
+          "item": "mired-urn",
+          "why": "Turrets drain nearby enemies and heal themselves."
+        },
+        {
+          "item": "power-elixir",
+          "why": "Turrets use their own copies when they get low."
+        }
+      ],
+      "movement": [
+        {
+          "item": "hopoo-feather",
+          "why": "None of his skills move him."
+        },
+        {
+          "item": "pauls-goat-hoof",
+          "why": "He is slow to get away when the turrets fall."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "weeping-fungus",
@@ -241,6 +519,18 @@
       {
         "item": "transcendence",
         "why": "Leaves turrets with 1 health, so Bustling Fungus stops working."
+      },
+      {
+        "item": "spinel-tonic",
+        "why": "Turrets don't get the boost, but they do get every Tonic Affliction."
+      },
+      {
+        "item": "infusion",
+        "why": "Turrets start from zero each time and rarely live long enough to build up health."
+      },
+      {
+        "item": "little-disciple",
+        "why": "Turrets don't sprint, so it only works on you."
       }
     ]
   },
@@ -287,6 +577,66 @@
         "copies": 2,
         "why": "All of her skills run on cooldowns, even the primary."
       }
+    ],
+    "more": {
+      "damage": [
+        {
+          "item": "soldiers-syringe",
+          "why": "Charges her bombs and spears faster, and Flamethrower hits more often."
+        },
+        {
+          "item": "light-flux-pauldron",
+          "why": "Most of her kit waits on cooldowns, and one copy nearly lets her fire her bolts nonstop."
+        },
+        {
+          "item": "atg-missile-mk-1",
+          "why": "Missiles are based on the hit, and she hits hard."
+        },
+        {
+          "item": "will-o-the-wisp",
+          "why": "Clears the small flying enemies her slow bolts miss."
+        }
+      ],
+      "survival": [
+        {
+          "item": "tougher-times",
+          "why": "She has low health and no armor."
+        },
+        {
+          "item": "bandolier",
+          "why": "An ammo pack can bring back Snapfreeze or Ion Surge when you need them."
+        }
+      ],
+      "movement": [
+        {
+          "item": "energy-drink",
+          "why": "Ion Surge launches her higher when she starts from a sprint."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "Extra jumps work well with her hover. You use up the jumps first."
+        }
+      ]
+    },
+    "avoid": [
+      {
+        "item": "singularity-band",
+        "why": "Replaces both of her best bands, deals much less and takes twice as long to recharge."
+      },
+      {
+        "item": "pluripotent-larva",
+        "why": "Turns her bands into Singularity Bands when it revives you."
+      },
+      {
+        "item": "leeching-seed",
+        "why": "Heals per hit, and she lands few hits unless you use Flamethrower."
+      }
+    ],
+    "unsure": [
+      {
+        "item": "eclipse-lite",
+        "why": "Her bolts recharge all the time, which should give steady barrier. The wiki isn't sure they count."
+      }
     ]
   },
   "mercenary": {
@@ -331,10 +681,70 @@
         "why": "Its explosion can put a second Expose on enemies, which nothing else does."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "kjaros-band",
+          "why": "The extra 350% from hitting an Exposed enemy counts towards setting it off."
+        },
+        {
+          "item": "runalds-band",
+          "why": "Works the same way, and slows the target too."
+        },
+        {
+          "item": "frost-relic",
+          "why": "Its storm is small, but he is always inside it with his enemies."
+        },
+        {
+          "item": "unstable-tesla-coil",
+          "why": "Zaps enemies close to you, and he always is."
+        }
+      ],
+      "survival": [
+        {
+          "item": "eclipse-lite",
+          "why": "Exposed hits shorten his cooldowns, so he gains barrier often."
+        },
+        {
+          "item": "rose-buckler",
+          "why": "Laser Sword works while sprinting, so he keeps the armor."
+        },
+        {
+          "item": "mired-urn",
+          "why": "Drains the enemies he is fighting up close."
+        },
+        {
+          "item": "weeping-fungus",
+          "why": "He can attack and heal while sprinting."
+        }
+      ],
+      "movement": [
+        {
+          "item": "energy-drink",
+          "why": "He can attack while sprinting."
+        },
+        {
+          "item": "wax-quail",
+          "why": "Boosts both of his jumps."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "soldiers-syringe",
         "why": "Not bad, but attack speed shortens his dashes and makes his combos harder to time. Don't build around it."
+      },
+      {
+        "item": "strides-of-heresy",
+        "why": "Replaces his dash, which costs him damage and a stun."
+      },
+      {
+        "item": "bustling-fungus",
+        "why": "He never stands still long enough."
+      },
+      {
+        "item": "effigy-of-grief",
+        "why": "It cripples you too, and he has to fight right next to it."
       }
     ]
   },
@@ -381,6 +791,54 @@
         "why": "REX heals all the time, so the skulls keep firing."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "razorwire",
+          "why": "Paying health for a skill counts as being hit, so it fires every time."
+        },
+        {
+          "item": "genesis-loop",
+          "why": "Paying health lets you set it off when you choose."
+        },
+        {
+          "item": "backup-magazine",
+          "why": "Great with DIRECTIVE: Drill. It does little for Seed Barrage, which is limited by health."
+        },
+        {
+          "item": "gasoline",
+          "why": "Tangling Growth gathers enemies, so one kill burns the whole group."
+        }
+      ],
+      "survival": [
+        {
+          "item": "planula",
+          "why": "Heals you when you pay health for skills, except for Tangling Growth."
+        },
+        {
+          "item": "repulsion-armor-plate",
+          "why": "Makes skills that cost health cheaper, except for Tangling Growth."
+        },
+        {
+          "item": "rejuvenation-rack",
+          "why": "REX heals all the time, and this doubles all of it."
+        },
+        {
+          "item": "super-massive-leech",
+          "why": "Wins back the health you spend."
+        }
+      ],
+      "movement": [
+        {
+          "item": "pauls-goat-hoof",
+          "why": "REX is slow whenever the Utility skill is on cooldown."
+        },
+        {
+          "item": "energy-drink",
+          "why": "Helps between fights and when you need to get out."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "transcendence",
@@ -389,6 +847,18 @@
       {
         "item": "brittle-crown",
         "why": "Paying health for skills costs you gold every time."
+      },
+      {
+        "item": "corpsebloom",
+        "why": "Delays all of REX's healing, just when health has been spent."
+      },
+      {
+        "item": "wake-of-vultures",
+        "why": "Some elite powers swap health for shield, which healing can't refill."
+      },
+      {
+        "item": "oddly-shaped-opal",
+        "why": "You lose its armor every time you pay health."
       }
     ]
   },
@@ -435,6 +905,68 @@
         "copies": 2,
         "why": "Shortens the wait for the next punch."
       }
+    ],
+    "more": {
+      "damage": [
+        {
+          "item": "ukulele",
+          "why": "Its damage is based on the hit, and Charged Gauntlet hits extremely hard."
+        },
+        {
+          "item": "bandolier",
+          "why": "You punch right through enemies, so you pick up the ammo pack at once."
+        },
+        {
+          "item": "unstable-tesla-coil",
+          "why": "Zaps enemies around her while she punches."
+        },
+        {
+          "item": "frost-relic",
+          "why": "She fights inside its storm."
+        }
+      ],
+      "survival": [
+        {
+          "item": "mired-urn",
+          "why": "Drains the enemies she is fighting up close."
+        },
+        {
+          "item": "tougher-times",
+          "why": "She has to be in reach of every enemy she hits."
+        }
+      ],
+      "movement": [
+        {
+          "item": "energy-drink",
+          "why": "A faster start to her swings and punches."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "Lets you correct a swing in the air. She doesn't need it for fall damage."
+        }
+      ]
+    },
+    "avoid": [
+      {
+        "item": "strides-of-heresy",
+        "why": "Replaces her punch, which is where most of her damage comes from."
+      },
+      {
+        "item": "hooks-of-heresy",
+        "why": "Replaces her grapple, and with it her movement."
+      },
+      {
+        "item": "singularity-band",
+        "why": "Replaces her other bands, deals much less and takes twice as long to recharge."
+      },
+      {
+        "item": "leeching-seed",
+        "why": "Heals per hit, and she lands few but heavy hits."
+      },
+      {
+        "item": "shattering-justice",
+        "why": "Needs 5 hits on one enemy, and most of her damage comes from single punches."
+      }
     ]
   },
   "acrid": {
@@ -478,10 +1010,70 @@
         "why": "Poison more groups, or stack blight faster."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "shattering-justice",
+          "why": "Less armor means more damage from Poison and Blight."
+        },
+        {
+          "item": "symbiotic-scorpion",
+          "why": "Lowers armor for good, which raises poison damage too."
+        },
+        {
+          "item": "old-guillotine",
+          "why": "Poison can't finish an enemy off, but this can when it's an elite."
+        },
+        {
+          "item": "atg-missile-mk-1",
+          "why": "Epidemic spreads through crowds and can fire one on each enemy."
+        },
+        {
+          "item": "purity",
+          "why": "Brings Neurotoxin and Ravenous Bite down to half a second. The bad luck hurts chance items."
+        }
+      ],
+      "survival": [
+        {
+          "item": "mired-urn",
+          "why": "Drains the enemies you are fighting up close."
+        },
+        {
+          "item": "quick-fix",
+          "why": "Makes the regeneration from Vicious Wounds and Ravenous Bite stronger."
+        },
+        {
+          "item": "repulsion-armor-plate",
+          "why": "Helps against the many small hits you take up close."
+        }
+      ],
+      "movement": [
+        {
+          "item": "hardlight-afterburner",
+          "why": "More leaps, for damage as well as distance."
+        },
+        {
+          "item": "energy-drink",
+          "why": "Gets you in and out while the poison works."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "shaped-glass",
         "why": "Only raises the smallest poison hit, not the part based on enemy health."
+      },
+      {
+        "item": "aegis",
+        "why": "Acrid's healing counts as regeneration, which gives no barrier."
+      },
+      {
+        "item": "ignition-tank",
+        "why": "Only makes burns stronger, and poison isn't a burn."
+      },
+      {
+        "item": "visions-of-heresy",
+        "why": "Replaces Vicious Wounds, which is part of how Acrid heals."
       }
     ]
   },
@@ -526,6 +1118,64 @@
         "item": "spare-drone-parts",
         "copies": 1,
         "why": "His drones carry Microbots too, and those shoot faster with it."
+      }
+    ],
+    "more": {
+      "damage": [
+        {
+          "item": "shatterspleen",
+          "why": "8 pellets at once give many chances for a critical strike to cause bleeding."
+        },
+        {
+          "item": "hardlight-afterburner",
+          "why": "Up to 9 Orbital Probes or 3 Diablo Strikes in a row."
+        },
+        {
+          "item": "primordial-cube",
+          "why": "Holds enemies still under a slow orbital strike."
+        },
+        {
+          "item": "the-back-up",
+          "why": "His microbots protect the Strike Drones as well."
+        }
+      ],
+      "survival": [
+        {
+          "item": "leeching-seed",
+          "why": "Every pellet that hits heals him."
+        },
+        {
+          "item": "tougher-times",
+          "why": "He has no way to dodge."
+        },
+        {
+          "item": "strides-of-heresy",
+          "why": "Gives him an escape and healing, at the cost of his orbital strikes."
+        }
+      ],
+      "movement": [
+        {
+          "item": "energy-drink",
+          "why": "None of his skills move him."
+        },
+        {
+          "item": "milky-chrysalis",
+          "why": "Flight gets him to places he can't jump to."
+        }
+      ]
+    },
+    "avoid": [
+      {
+        "item": "visions-of-heresy",
+        "why": "His shotgun already fires many pellets without a cooldown, so it's a downgrade."
+      },
+      {
+        "item": "lysate-cell",
+        "why": "Gives another beacon, but only two can stand at once."
+      },
+      {
+        "item": "shuriken",
+        "why": "Goes off when he starts charging a shot, not when he fires, so it's hard to aim."
       }
     ]
   },
@@ -574,6 +1224,46 @@
         "why": "One more roll for missiles and critical strikes."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "nkuhanas-opinion",
+          "why": "Shadowfade heals a big share of her very large health bar, which charges it fast."
+        },
+        {
+          "item": "soldiers-syringe",
+          "why": "Charges Slicing Maelstrom faster. Hungering Gaze still has to recharge."
+        },
+        {
+          "item": "lysate-cell",
+          "why": "A spare charge lets Ruin keep building up while the skill recharges."
+        }
+      ],
+      "survival": [
+        {
+          "item": "gnarled-woodsprite",
+          "why": "From about level 6 it cancels out the health she loses."
+        },
+        {
+          "item": "rejuvenation-rack",
+          "why": "Doubles what Shadowfade gives back."
+        },
+        {
+          "item": "medkit",
+          "why": "Shadowfade keeps you safe long enough for it to heal."
+        }
+      ],
+      "movement": [
+        {
+          "item": "wax-quail",
+          "why": "Boosts each of her three jumps."
+        },
+        {
+          "item": "pauls-goat-hoof",
+          "why": "Shadowfade is her only skill that helps her move."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "shaped-glass",
@@ -582,6 +1272,14 @@
       {
         "item": "spinel-tonic",
         "why": "Makes her health loss stronger as well."
+      },
+      {
+        "item": "egocentrism",
+        "why": "It can eat a Heresy item and leave you with a useless skill in its place."
+      },
+      {
+        "item": "light-flux-pauldron",
+        "why": "Lower attack speed costs Hungering Gaze more than the shorter cooldown gives back."
       }
     ]
   },
@@ -630,6 +1328,50 @@
         "why": "Every weak point hit is a critical strike, so she always gets the full bonus."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "sticky-bomb",
+          "why": "Supercharge has a proc coefficient of 3, so 7 copies always stick a bomb."
+        },
+        {
+          "item": "brilliant-behemoth",
+          "why": "Supercharge makes its explosions three times as wide."
+        },
+        {
+          "item": "ocular-hud",
+          "why": "Adds 100% damage to weak point hits while it lasts."
+        },
+        {
+          "item": "chronobauble",
+          "why": "Slows fast enemies, so their weak points are easier to hit."
+        }
+      ],
+      "survival": [
+        {
+          "item": "harvesters-scythe",
+          "why": "Every weak point hit is a critical strike, so every one heals."
+        },
+        {
+          "item": "unstable-tesla-coil",
+          "why": "Handles enemies that get close while you aim."
+        },
+        {
+          "item": "razorwire",
+          "why": "Hits back at anything that reaches you."
+        }
+      ],
+      "movement": [
+        {
+          "item": "pauls-goat-hoof",
+          "why": "Lets you get back to a safe distance."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "Reaches high spots to shoot from."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "lost-seers-lenses",
@@ -638,6 +1380,22 @@
       {
         "item": "backup-magazine",
         "why": "Extra shots don't get the +500% damage from a perfect reload. Only take it if you often miss the timing."
+      },
+      {
+        "item": "hooks-of-heresy",
+        "why": "Replaces her scope, and with it most of her critical strikes."
+      },
+      {
+        "item": "singularity-band",
+        "why": "Replaces both of her best bands, deals much less and takes twice as long to recharge."
+      },
+      {
+        "item": "bustling-fungus",
+        "why": "The kick from her shots counts as moving and turns it off."
+      },
+      {
+        "item": "light-flux-pauldron",
+        "why": "Slows all her guns, and Supercharge disables them for longer."
       }
     ]
   },
@@ -685,6 +1443,46 @@
         "why": "Suppress heals 25% of your health and this doubles it, for the same Corruption."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "ocular-hud",
+          "why": "Nonstop critical strikes fill Corruption and keep you transformed."
+        },
+        {
+          "item": "predatory-instincts",
+          "why": "Critical strikes raise both attack speed and Corruption."
+        },
+        {
+          "item": "lysate-cell",
+          "why": "More uses of Corrupted Suppress. It does nothing in the normal form."
+        }
+      ],
+      "survival": [
+        {
+          "item": "safer-spaces",
+          "why": "Blocks the damage from Corrupted Suppress, and you still gain Corruption."
+        },
+        {
+          "item": "topaz-brooch",
+          "why": "Barrier protects you without lowering Corruption."
+        },
+        {
+          "item": "cautious-slug",
+          "why": "Its regeneration doesn't lower Corruption."
+        }
+      ],
+      "movement": [
+        {
+          "item": "pauls-goat-hoof",
+          "why": "Trespass has a cooldown, so you need speed in between."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "Useful when Trespass is on cooldown."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "weeping-fungus",
@@ -693,6 +1491,10 @@
       {
         "item": "corpsebloom",
         "why": "Its slow healing keeps lowering Corruption, so you rarely transform."
+      },
+      {
+        "item": "light-flux-pauldron",
+        "why": "Slows every attack, and Suppress has no cooldown to shorten."
       }
     ]
   },
@@ -739,6 +1541,60 @@
         "copies": 1,
         "why": "Free skills for 4 seconds after an elite kill, which fills Tranquility very fast."
       }
+    ],
+    "more": {
+      "damage": [
+        {
+          "item": "razorwire",
+          "why": "Sojourn drains your health, and that sets it off."
+        },
+        {
+          "item": "little-disciple",
+          "why": "Sojourn counts as sprinting, so it keeps firing while you fly."
+        },
+        {
+          "item": "helfire-tincture",
+          "why": "It doesn't burn you during Sojourn."
+        }
+      ],
+      "survival": [
+        {
+          "item": "planula",
+          "why": "Heals back much of what Sojourn costs."
+        },
+        {
+          "item": "bison-steak",
+          "why": "More health lets you stay in Sojourn for longer."
+        },
+        {
+          "item": "rose-buckler",
+          "why": "Gives armor during Sojourn, which counts as sprinting."
+        },
+        {
+          "item": "weeping-fungus",
+          "why": "Heals during Sojourn, which counts as sprinting."
+        }
+      ],
+      "movement": [
+        {
+          "item": "energy-drink",
+          "why": "Gets you around while Sojourn recharges."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "An escape that doesn't cost health."
+        }
+      ]
+    },
+    "avoid": [
+      {
+        "item": "strides-of-heresy",
+        "why": "Does much the same as Sojourn, without the damage."
+      },
+      {
+        "item": "chronobauble",
+        "why": "Spirit Punch slows enemies already."
+      }
     ]
   },
   "chef": {
@@ -781,6 +1637,56 @@
         "item": "alien-head",
         "copies": 2,
         "why": "More boosted skills over a fight."
+      }
+    ],
+    "more": {
+      "damage": [
+        {
+          "item": "death-mark",
+          "why": "He can burn, frost, weaken and bleed an enemy by himself."
+        },
+        {
+          "item": "collectors-compulsion",
+          "why": "The food he drops counts as a pickup and raises all his stats."
+        },
+        {
+          "item": "gasoline",
+          "why": "More burning, which Ignition Tank makes much stronger."
+        }
+      ],
+      "survival": [
+        {
+          "item": "leeching-seed",
+          "why": "Sear and Glaze land many hits, and each one heals."
+        },
+        {
+          "item": "tougher-times",
+          "why": "He has to stand close to cook."
+        },
+        {
+          "item": "harvesters-scythe",
+          "why": "He hits often, so critical strikes heal him steadily."
+        }
+      ],
+      "movement": [
+        {
+          "item": "faraday-spur",
+          "why": "Oil Spill climbs without using up its charge."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "Useful when Oil Spill is on cooldown."
+        }
+      ]
+    },
+    "avoid": [
+      {
+        "item": "kjaros-band",
+        "why": "Dice is far too weak to set it off, so it depends on a well charged Roll."
+      },
+      {
+        "item": "crowbar",
+        "why": "His many small hits quickly bring enemies below 90% health, where it does nothing."
       }
     ]
   },
@@ -829,6 +1735,46 @@
         "why": "40 health and some healing per copy. Take every one you find."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "stone-flux-pauldron",
+          "why": "Doubles his health, which gives a lot of Growth. He's slow anyway."
+        },
+        {
+          "item": "runalds-band",
+          "why": "His Lunar Ruin damage counts towards setting it off."
+        },
+        {
+          "item": "collectors-compulsion",
+          "why": "Its bonus to all stats adds Growth."
+        }
+      ],
+      "survival": [
+        {
+          "item": "quick-fix",
+          "why": "Makes health from other items bigger, and with it his Growth."
+        },
+        {
+          "item": "seared-steak",
+          "why": "Twice the health of Bison Steak, all of it Growth."
+        },
+        {
+          "item": "pearl",
+          "why": "10% more health, so more Growth."
+        }
+      ],
+      "movement": [
+        {
+          "item": "energy-drink",
+          "why": "He can throw Lunar Spikes while sprinting."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "He has no jump or climb of his own."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "transcendence",
@@ -837,6 +1783,14 @@
       {
         "item": "wake-of-vultures",
         "why": "Some elite powers swap health for shield and take spikes away."
+      },
+      {
+        "item": "hooks-of-heresy",
+        "why": "He can't throw his spikes any more, so he loses the speed and healing they give."
+      },
+      {
+        "item": "personal-shield-generator",
+        "why": "Shield gives no Growth. Bison Steak does the same job and does."
       }
     ]
   },
@@ -881,6 +1835,64 @@
       {
         "item": "pauls-goat-hoof",
         "why": "He is fragile and has to keep his distance."
+      }
+    ],
+    "more": {
+      "damage": [
+        {
+          "item": "the-back-up",
+          "why": "Every extra drone gives him one more ADMIN-OVERRIDE."
+        },
+        {
+          "item": "lysate-cell",
+          "why": "Two Amp Cores can charge each other, if you have enough drones."
+        },
+        {
+          "item": "luminous-shot",
+          "why": "He has many Secondary charges to build it up with."
+        },
+        {
+          "item": "lost-seers-lenses",
+          "why": "An instant kill carries on with every ricochet."
+        },
+        {
+          "item": "deus-ex-machina",
+          "why": "After a parry, every ricochet sets off all your on-hit items."
+        }
+      ],
+      "survival": [
+        {
+          "item": "harvesters-scythe",
+          "why": "Ricochets give many chances to land a critical strike and heal."
+        },
+        {
+          "item": "topaz-brooch",
+          "why": "His shots chain from kill to kill, and each one gives barrier."
+        }
+      ],
+      "movement": [
+        {
+          "item": "hopoo-feather",
+          "why": "Useful when Ascent Protocol is on cooldown."
+        },
+        {
+          "item": "energy-drink",
+          "why": "He has little health, so keep your distance."
+        }
+      ]
+    },
+    "avoid": [
+      {
+        "item": "hooks-of-heresy",
+        "why": "Replaces the skill he commands his drones with."
+      },
+      {
+        "item": "strides-of-heresy",
+        "why": "Replaces Ascent Protocol or FIREWALL, so his drones have less to do."
+      },
+      {
+        "item": "focus-crystal",
+        "why": "Only works within 13 m, and he is safest far away."
       }
     ]
   },
@@ -928,6 +1940,50 @@
         "why": "Luck also makes Junk drop more often."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "item-scrap-red",
+          "why": "She gains 30% attack speed for each one she carries."
+        },
+        {
+          "item": "item-scrap-yellow",
+          "why": "Each one she carries shortens her cooldowns by 15%."
+        },
+        {
+          "item": "hearty-stew",
+          "why": "Green scrap gives her a lot of regeneration, and this turns that into damage."
+        },
+        {
+          "item": "bundle-of-fireworks",
+          "why": "A barrel thrown by Cleanup counts as opening something, so it launches fireworks."
+        }
+      ],
+      "survival": [
+        {
+          "item": "regenerating-scrap",
+          "why": "Counts as green scrap, so it gives her 3 health per second."
+        },
+        {
+          "item": "item-scrap-green",
+          "why": "3 health per second for each one she carries."
+        },
+        {
+          "item": "eclipse-lite",
+          "why": "Yellow scrap shortens her cooldowns, so barrier comes more often."
+        }
+      ],
+      "movement": [
+        {
+          "item": "item-scrap-white",
+          "why": "6% movement speed for each one she carries."
+        },
+        {
+          "item": "pauls-goat-hoof",
+          "why": "Adds to the speed she gets from white scrap."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "newly-hatched-zoea",
@@ -936,6 +1992,18 @@
       {
         "item": "purity",
         "why": "Bad luck means less Junk."
+      },
+      {
+        "item": "hooks-of-heresy",
+        "why": "Leaves her Special as the only way to spend Junk."
+      },
+      {
+        "item": "visions-of-heresy",
+        "why": "Replaces Blunt Force, so only her Utility skill still makes Junk."
+      },
+      {
+        "item": "lysate-cell",
+        "why": "Extra uses of Salvage and Tinker still cost Junk she may not have."
       }
     ]
   },
@@ -980,6 +2048,66 @@
         "item": "hardlight-afterburner",
         "copies": 1,
         "why": "More Shield Tackle charges to go further in one push."
+      }
+    ],
+    "more": {
+      "damage": [
+        {
+          "item": "kjaros-band",
+          "why": "Shrapnel Grenade and Crash Point hit hard enough to set it off."
+        },
+        {
+          "item": "runalds-band",
+          "why": "Shrapnel Grenade and Crash Point set this one off too."
+        },
+        {
+          "item": "personal-shield-generator",
+          "why": "Surge Protection's explosion grows with your shield."
+        }
+      ],
+      "survival": [
+        {
+          "item": "topaz-brooch",
+          "why": "Barrier on every kill, which also feeds Surge Protection."
+        },
+        {
+          "item": "tougher-times",
+          "why": "Covers the sides his shield doesn't."
+        },
+        {
+          "item": "repulsion-armor-plate",
+          "why": "Adds to his armor against many small hits."
+        }
+      ],
+      "movement": [
+        {
+          "item": "energy-drink",
+          "why": "Helps him catch up when Shield Tackle is on cooldown."
+        },
+        {
+          "item": "hopoo-feather",
+          "why": "Gets him high enough to land hard, which deals 400% damage."
+        }
+      ]
+    },
+    "avoid": [
+      {
+        "item": "hooks-of-heresy",
+        "why": "Replaces his shield stance, which the rest of his kit is built around."
+      },
+      {
+        "item": "strides-of-heresy",
+        "why": "Replaces Shield Tackle or Ripcord, so he loses a stance or a pull."
+      },
+      {
+        "item": "light-flux-pauldron",
+        "why": "Reloading depends on attack speed, so his gun fires less."
+      }
+    ],
+    "unsure": [
+      {
+        "item": "shattering-justice",
+        "why": "In Defensive Stance he fires 6 pellets a shot, which should strip armor at once. We couldn't confirm it."
       }
     ]
   },
@@ -1028,10 +2156,56 @@
         "why": "Reach Sacrifice and your Litany sooner."
       }
     ],
+    "more": {
+      "damage": [
+        {
+          "item": "soldiers-syringe",
+          "why": "More hits, and attack speed shortens some of her cooldowns too."
+        },
+        {
+          "item": "rejuvenation-rack",
+          "why": "Healing becomes attack speed, and this doubles all healing."
+        },
+        {
+          "item": "sanguine-chalice",
+          "why": "Heals for every tick of bleeding, which becomes attack speed."
+        }
+      ],
+      "survival": [
+        {
+          "item": "topaz-brooch",
+          "why": "Barrier isn't healing, so it still protects her."
+        },
+        {
+          "item": "repulsion-armor-plate",
+          "why": "She can't simply heal damage off, so taking less matters more."
+        }
+      ],
+      "movement": [
+        {
+          "item": "hopoo-feather",
+          "why": "Useful when her dash is on cooldown."
+        },
+        {
+          "item": "energy-drink",
+          "why": "Her thrown weapons all work while sprinting."
+        }
+      ]
+    },
     "avoid": [
       {
         "item": "transcendence",
-        "why": "Healing based on max health drops to almost nothing, so it no longer gives attack speed."
+        "why": "With N'kuhana's Grace you lose recoverable health, and the attack speed that comes with it. It's a better fit with N'kuhana's Favor."
+      },
+      {
+        "item": "bustling-fungus",
+        "why": "Only works while you stand still, and she fights up close."
+      }
+    ],
+    "unsure": [
+      {
+        "item": "corpsebloom",
+        "why": "It spreads healing out over time. That could keep her attack speed up for longer, or just make it lower."
       }
     ]
   }

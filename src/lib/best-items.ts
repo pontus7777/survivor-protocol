@@ -11,13 +11,27 @@ interface Pick {
   copies?: number;
 }
 
+/** An item with the reason it does or doesn't suit this survivor. */
+interface Note {
+  item: string;
+  why: string;
+}
+
+/** What the unranked items below the picks are good for. */
+export const purposes = { damage: "Damage", survival: "Staying alive", movement: "Movement" };
+
 export interface BestItems {
   /** The attack that sets off most item effects. */
   attack: Attack & { name: string };
   /** Damage in percent that critical chance adds to, when it turns into critical damage. */
   critBase?: number;
   picks: Pick[];
-  avoid?: { item: string; why: string }[];
+  /** Other items that suit this survivor, in no strict order. */
+  more: Record<keyof typeof purposes, Note[]>;
+  /** Items that do little here or get in the way. */
+  avoid: Note[];
+  /** Items we couldn't confirm either way. */
+  unsure?: Note[];
 }
 
 export const bestItems = data as Record<string, BestItems>;
