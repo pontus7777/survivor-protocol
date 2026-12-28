@@ -1,0 +1,162 @@
+import type { Metadata } from "next";
+import Link from "next/link";
+import { notFound } from "next/navigation";
+import { ItemArt } from "@/components/item-art";
+import { StackCalculator } from "@/components/stack-calculator";
+import { getItem, getItems } from "@/lib/data";
+import { categories, expansions, rarities, wikiUrl } from "@/lib/game";
+import { formatValue, hasCurve, stackTypes, valueAt } from "@/lib/stacking";
+
+const samples = [1, 2, 5, 10];
+
+export async function generateStaticParams() {
+  return (await getItems()).map(({ slug }) => ({ slug }));
+}
+
+export async function generateMetadata({ params }: PageProps<"/items/[slug]">): Promise<Metadata> {
+  const item = await getItem((await params).slug);
+  return item ? { title: item.name, description: item.description ?? undefined } : {};
+}
+
+export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
+  const { slug } = await params;
+  const items = await getItems();
+  const item = items.find((i) => i.slug === slug);
+  if (!item) notFound();
+
+  const { name: tier, color } = rarities[item.rarity];
+  const facts = [
+    ["Tier", tier],
+    ["Type", item.categories.map((c) => categories[c]).join(", ")],
+    ["Content", expansions[item.expansion].name],
+    ["Cooldown", item.cooldown ? `${item.cooldown} s` : ""],
+  ].filter(([, value]) => value);
+  const replaces = items.filter((i) => item.corrupts.includes(i.name));
+  const replacedBy = items.filter((i) => i.corrupts.includes(item.name));
+
+  return (
+    <article
+      className="mx-auto max-w-7xl px-4 pt-8 sm:px-6"
+      style={{ "--tier": color } as React.CSSProperties}
+    >
+      <Link href="/items" className="inline-flex min-h-11 items-center font-label text-lg text-mute hover:text-ink">
+        ← All items
+      </Link>
+      <header className="mt-2 grid items-center gap-6 sm:grid-cols-[176px_minmax(0,1fr)] sm:gap-10">
+        <span className="tile w-36 sm:w-44">
+          <ItemArt item={item} eager />
+        </span>
+        <div>
+          <h1 className="text-5xl sm:text-6xl" style={{ color }}>
+            {item.name}
+          </h1>
+          {item.quote && <p className="mt-2 text-lg text-mute">{item.quote}</p>}
+          <dl className="mt-4 flex flex-wrap gap-x-10 gap-y-3">
+            {facts.map(([term, value]) => (
+              <div key={term}>
+                <dt className="font-label text-base text-mute">{term}</dt>
+                <dd className="text-lg font-medium">{value}</dd>
+              </div>
+            ))}
+          </dl>
+        </div>
+      </header>
+
+      <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+        <section>
+          <h2 className="mb-3 text-3xl">What it does</h2>
+          <p className="max-w-prose text-lg whitespace-pre-line">
+            {item.description ?? "We don't have the effect for this one yet."}
+          </p>
+          <Related label="Replaces" items={replaces} />
+          <Related label="Turned into" items={replacedBy} />
+        </section>
+
+        {(item.stats.length > 0 || item.stacking || item.softCap) && (
+          <section>
+            <h2 className="mb-3 text-3xl">Stacking</h2>
+            {item.stats.length > 0 && (
+              <div className="overflow-x-auto">
+                <table className="w-full text-left">
+                  <thead className="font-label text-base text-mute">
+                    <tr className="border-b border-line">
+                      <th className="py-2 pr-4 font-medium">Stat</th>
+                      {samples.map((n) => (
+                        <th key={n} className="py-2 pr-4 font-medium whitespace-nowrap">
+                          {n === 1 ? "1 copy" : n}
+                        </th>
+                      ))}
+                      <th className="py-2 font-medium">Growth</th>
+                    </tr>
+                  </thead>
+                  <tbody>
+                    {item.stats.map((s) => (
+                      <tr key={s.label} className="border-b border-line">
+                        <td className="py-2.5 pr-4">{s.label}</td>
+                        {hasCurve(s) ? (
+                          samples.map((n) => (
+                            <td key={n} className="py-2.5 pr-4 tabular-nums whitespace-nowrap">
+                              {formatValue(valueAt(s.curve, n), s.unit?.startsWith("%") ? "%" : s.unit)}
+                            </td>
+                          ))
+                        ) : (
+                          <td colSpan={samples.length} className="py-2.5 pr-4">
+                            {s.text}
+                          </td>
+                        )}
+                        <td className="py-2.5 text-mute">{stackTypes[s.stack].name}</td>
+                      </tr>
+                    ))}
+                  </tbody>
+                </table>
+              </div>
+            )}
+            {item.stacking && <p className="mt-4 max-w-prose">{item.stacking}</p>}
+            {item.softCap && (
+              <div className="mt-5 border border-line bg-panel p-4">
+                <h3 className="text-2xl">When to stop</h3>
+                <p className="mt-1.5">{item.softCap}</p>
+              </div>
+            )}
+          </section>
+        )}
+      </div>
+
+      {item.stats.some(hasCurve) && (
+        <section className="frame mt-12 p-6 sm:p-8">
+          <h2 className="mb-5 text-3xl">Try a stack</h2>
+          <StackCalculator stats={item.stats} />
+        </section>
+      )}
+
+      <p className="mt-8 text-mute">
+        Facts and art from the{" "}
+        <a className="text-ink underline underline-offset-4" href={wikiUrl(item.name)}>
+          wiki page for {item.name}
+        </a>
+        .
+      </p>
+    </article>
+  );
+}
+
+function Related({ label, items }: { label: string; items: Awaited<ReturnType<typeof getItems>> }) {
+  if (!items.length) return null;
+  return (
+    <div className="mt-6">
+      <h3 className="mb-2 font-label text-lg text-mute">{label}</h3>
+      <ul className="flex flex-wrap gap-3">
+        {items.map((i) => (
+          <li key={i.slug} style={{ "--tier": rarities[i.rarity].color } as React.CSSProperties}>
+            <Link href={`/items/${i.slug}`} className="flex items-center gap-3 pr-3 hover:text-ember">
+              <span className="tile w-14">
+                <ItemArt item={i} />
+              </span>
+              {i.name}
+            </Link>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}

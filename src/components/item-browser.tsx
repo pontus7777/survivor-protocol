@@ -1,6 +1,7 @@
 "use client";
 
-import { Box, X } from "lucide-react";
+import { X } from "lucide-react";
+import Link from "next/link";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import {
@@ -10,10 +11,9 @@ import {
   expansions,
   rarities,
   rarityIds,
-  wikiUrl,
 } from "@/lib/game";
 import type { Category, ExpansionId, Item, RarityId } from "@/lib/types";
-import { itemIcons } from "./item-icons";
+import { ItemArt } from "./item-art";
 
 const fold = (s: string) =>
   s
@@ -39,7 +39,7 @@ function Browser({ items, params }: { items: Item[]; params: URLSearchParams }) 
   const needle = fold(query.trim());
   const shown = items.filter(
     (i) =>
-      fold(i.name).includes(needle) &&
+      (fold(i.name).includes(needle) || fold(i.description ?? "").includes(needle)) &&
       (!rarity || i.rarity === rarity) &&
       (!category || i.categories.includes(category)) &&
       owned.includes(i.expansion),
@@ -59,7 +59,7 @@ function Browser({ items, params }: { items: Item[]; params: URLSearchParams }) 
           <input
             type="search"
             aria-label="Search items"
-            placeholder="Search items by name"
+            placeholder="Search by name or effect"
             value={query}
             onChange={(e) => setQuery(e.target.value)}
             className="h-13 w-full border border-line bg-panel px-4 text-lg placeholder:text-mute"
@@ -128,9 +128,7 @@ function Browser({ items, params }: { items: Item[]; params: URLSearchParams }) 
                 <span className="font-label text-lg text-mute">{group.length}</span>
               </h2>
               <ul className="grid grid-cols-[repeat(auto-fill,minmax(88px,1fr))] gap-x-2 gap-y-4">
-                {group.map((item) => {
-                  const Icon = itemIcons[item.slug] ?? Box;
-                  return (
+                {group.map((item) => (
                     <li key={item.slug}>
                       <button
                         className="group block w-full text-center"
@@ -138,15 +136,14 @@ function Browser({ items, params }: { items: Item[]; params: URLSearchParams }) 
                         aria-pressed={item.slug === selectedSlug}
                       >
                         <span className="tile group-aria-pressed:shadow-[0_0_0_2px_var(--tier)]">
-                          <Icon aria-hidden className="size-1/2" strokeWidth={1.5} />
+                          <ItemArt item={item} />
                         </span>
                         <span className="mt-1.5 block font-label text-base leading-tight text-mute group-hover:text-ink group-aria-pressed:text-ink">
                           {item.name}
                         </span>
                       </button>
                     </li>
-                  );
-                })}
+                ))}
               </ul>
             </section>
           );
@@ -163,7 +160,7 @@ function Browser({ items, params }: { items: Item[]; params: URLSearchParams }) 
           ) : (
             <>
               <h2 className="text-3xl">Pick an item</h2>
-              <p className="mt-2 text-mute">Its tier, type and expansion show up here.</p>
+              <p className="mt-2 text-mute">Its effect, tier and expansion show up here.</p>
             </>
           )}
         </div>
@@ -182,7 +179,6 @@ function Filter({ label, children }: { label: string; children: React.ReactNode 
 }
 
 function ItemDetails({ item, onClose }: { item: Item; onClose: () => void }) {
-  const Icon = itemIcons[item.slug] ?? Box;
   const { name, color } = rarities[item.rarity];
   const facts = [
     ["Tier", name],
@@ -201,7 +197,7 @@ function ItemDetails({ item, onClose }: { item: Item; onClose: () => void }) {
       </button>
       <div className="flex items-center gap-4 pr-10 lg:block lg:pr-0">
         <span className="tile w-16 shrink-0 lg:w-32">
-          <Icon aria-hidden className="size-1/2" strokeWidth={1.5} />
+          <ItemArt item={item} />
         </span>
         <h2 className="text-3xl lg:mt-4" style={{ color }}>
           {item.name}
@@ -215,12 +211,12 @@ function ItemDetails({ item, onClose }: { item: Item; onClose: () => void }) {
           </div>
         ))}
       </dl>
-      <p className="mt-4 border-t border-line pt-4 text-mute">
-        Effect, stacking and soft cap notes aren&apos;t written yet.{" "}
-        <a className="text-ink underline underline-offset-4" href={wikiUrl(item.name)}>
-          Read them on the wiki
-        </a>
-      </p>
+      {item.description && (
+        <p className="mt-4 line-clamp-4 border-t border-line pt-4 lg:line-clamp-none">{item.description}</p>
+      )}
+      <Link href={`/items/${item.slug}`} className="btn mt-5 w-full">
+        {item.stats.length ? "Stacking and details" : "Full page"}
+      </Link>
     </div>
   );
 }
