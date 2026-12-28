@@ -98,13 +98,13 @@ export function SelectScreen({ survivors, details, slug }: Props & { slug: strin
               </li>
             ))}
           </ul>
-          <ExpansionLegend className="mt-2 text-sm" />
+          <ExpansionLegend short className="mt-1.5 justify-between gap-x-2! text-sm" />
 
-          <div className="mt-3 text-center">
+          <div className="mt-1.5 text-center">
             <Name className="text-4xl">{survivor.name}</Name>
             <p className="mt-0.5 text-mute">{survivor.title}</p>
           </div>
-          <div role="group" aria-label="Show" className="mt-3 grid grid-cols-3 gap-1.5">
+          <div role="group" aria-label="Show" className="mt-2 grid grid-cols-3 gap-1.5">
             {tabs.map((t) => (
               <button
                 key={t}
@@ -379,22 +379,26 @@ function Stats({
       <h2 className="bay-heading" style={{ "--bar": "#9a6be0" } as React.CSSProperties}>
         Difficulty
       </h2>
-      <div className="p-4">
-        <div role="group" aria-label="Difficulty" className="grid grid-cols-3 gap-2">
+      <div className="flex items-center gap-3 px-3 py-2">
+        <div role="group" aria-label="Difficulty" className="flex shrink-0">
           {difficultyIds.map((id) => (
             <button
               key={id}
+              title={difficulties[id].name}
+              aria-label={difficulties[id].name}
               aria-pressed={id === difficulty}
               onClick={() => onDifficulty(id)}
-              className="grid justify-items-center gap-1 border border-transparent p-1.5 font-label opacity-60 hover:opacity-100 aria-pressed:border-ink aria-pressed:bg-white/10 aria-pressed:opacity-100"
+              className="grid size-10 place-items-center border border-transparent opacity-60 hover:opacity-100 aria-pressed:border-ink aria-pressed:bg-white/10 aria-pressed:opacity-100"
             >
               {/* eslint-disable-next-line @next/next/no-img-element */}
-              <img src={`/difficulty/${id}.webp`} alt="" className="size-11" />
-              {difficulties[id].name}
+              <img src={`/difficulty/${id}.webp`} alt="" className="size-8" />
             </button>
           ))}
         </div>
-        <p className="mt-2 text-sm text-mute">{mode.note}</p>
+        <p role="status" className="min-h-14 text-sm leading-tight">
+          <b className="block font-display text-lg leading-tight font-normal">{mode.name}</b>
+          <span className="text-mute">{mode.note}</span>
+        </p>
       </div>
     </div>
   );
