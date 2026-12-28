@@ -65,7 +65,7 @@ export function BestItems({ survivor, items }: { survivor: Survivor; items: Item
         <b className="font-medium text-ink">Suggested</b> counts are our own judgment. Costs are first-stage chest
         prices: $25 for a common item, $50 for an uncommon and $400 for a legendary. What a chest holds is still
         random.{" "}
-        <Link href="/mechanics#when-to-stop" className="text-ink underline underline-offset-4 hover:text-ember">
+        <Link href="/items#when-to-stop" className="text-ink underline underline-offset-4 hover:text-ember">
           How we work out when to stop
         </Link>
       </p>

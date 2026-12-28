@@ -3,18 +3,9 @@ import type { Item } from "@/lib/types";
 import { SynergyItems } from "./synergy-items";
 
 /**
- * What helps an item, what it helps and what gets in its way. Each item links to its page,
- * or calls onPick when there is one.
+ * What helps an item, what it helps and what gets in its way. Each item links to its page.
  */
-export function ItemSynergies({
-  item,
-  items,
-  onPick,
-}: {
-  item: Item;
-  items: Item[];
-  onPick?: (slug: string) => void;
-}) {
+export function ItemSynergies({ item, items }: { item: Item; items: Item[] }) {
   const { helpedBy, helps, hurtBy, hurts, unsure } = synergiesOf(item.slug);
   const sections: [string, SynergyLink[]][] = [
     [`Makes ${item.name} better`, helpedBy],
@@ -51,7 +42,7 @@ export function ItemSynergies({
                   <h4 className="font-label text-xl font-medium">{synergy.name}</h4>
                   <p className="mt-0.5 max-w-prose text-mute">{synergy.why}</p>
                 </div>
-                <SynergyItems key={item.slug} entries={withItems(others)} onPick={onPick} />
+                <SynergyItems key={item.slug} entries={withItems(others)} />
               </div>
             ))}
           </div>
@@ -63,7 +54,7 @@ export function ItemSynergies({
           <p className="mt-2 mb-3 max-w-prose text-mute">
             We think these go together, but we couldn&apos;t confirm it.
           </p>
-          <SynergyItems key={item.slug} entries={withItems(unsure)} onPick={onPick} />
+          <SynergyItems key={item.slug} entries={withItems(unsure)} />
         </section>
       )}
     </div>
