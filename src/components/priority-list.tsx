@@ -1,15 +1,20 @@
 "use client";
 
+import { ChevronDown } from "lucide-react";
 import Link from "next/link";
-import { useMemo } from "react";
+import { useEffect, useMemo } from "react";
 import { rarities } from "@/lib/game";
 import { itemPriority, type Ranked, tierIds, tiers } from "@/lib/item-priority";
 import type { Item, Survivor } from "@/lib/types";
 import { ItemArt } from "./item-art";
+import type { Section } from "./item-bar";
 import { StackVerdict, stopLabel } from "./stack-verdict";
 
 type Named = Pick<Survivor, "slug" | "name">;
 type Place = Ranked & { place: number };
+
+/** Tiers that start open. The rest is folded, so the list stays short. */
+const openTiers = ["first", "great", "good"];
 
 const usePriority = (survivor: Named, items: Item[]) =>
   useMemo(() => {
@@ -23,6 +28,8 @@ export function PriorityList({
   survivor,
   items,
   shown,
+  filtering,
+  onSections,
   selected,
   onSelect,
 }: {
@@ -31,13 +38,17 @@ export function PriorityList({
   items: Item[];
   /** The ones that match the search and filters. */
   shown: Item[];
+  /** Whether a search or filter is on. Its matches are never folded away. */
+  filtering: boolean;
+  /** Told which sections there are to jump to. */
+  onSections: (sections: Section[]) => void;
   selected: string | null;
   onSelect: (slug: string) => void;
 }) {
   const priority = usePriority(survivor, items);
   const visible = new Set(shown.map((i) => i.slug));
   const grid = (list: { item: Item; place?: number; value?: Ranked["value"] }[]) => (
-    <ol className="grid grid-cols-[repeat(auto-fill,minmax(80px,1fr))] gap-x-2 gap-y-4">
+    <ol className="grid grid-cols-4 gap-x-2 gap-y-3 sm:grid-cols-[repeat(auto-fill,minmax(76px,1fr))]">
       {list.map(({ item, place, value }) => (
         <li key={item.slug} style={{ "--tier": rarities[item.rarity].color } as React.CSSProperties}>
           <Link
@@ -73,17 +84,25 @@ export function PriorityList({
       ))}
     </ol>
   );
-  const byTier = (list: Place[]) =>
+  const byTier = (ranked: Place[], jumps = false) =>
     tierIds.map((tier) => {
-      const inTier = list.filter((r) => r.tier === tier && visible.has(r.item.slug));
+      const inTier = ranked.filter((r) => r.tier === tier && visible.has(r.item.slug));
       return (
         inTier.length > 0 && (
-          <section key={tier} className="mt-6 bg-panel p-4 sm:p-5">
-            <h4 className="mb-4 flex items-baseline gap-3 font-display text-2xl">
-              {tiers[tier].name}
-              <span className="font-label text-lg text-mute">{inTier.length}</span>
-            </h4>
-            {grid(inTier)}
+          <section
+            key={tier}
+            data-jump={jumps ? tier : undefined}
+            tabIndex={jumps ? -1 : undefined}
+            className="mt-4 bg-panel outline-none"
+          >
+            <details open={filtering || openTiers.includes(tier)} className="group/tier">
+              <summary className="flex min-h-14 cursor-pointer list-none items-center gap-3 px-3 hover:text-ember sm:px-5 [&::-webkit-details-marker]:hidden">
+                <h4 className="font-display text-2xl">{tiers[tier].name}</h4>
+                <span className="font-label text-lg text-mute">{inTier.length}</span>
+                <ChevronDown aria-hidden className="ml-auto size-5 group-open/tier:rotate-180" />
+              </summary>
+              <div className="px-3 pt-1 pb-4 sm:px-5 sm:pb-5">{grid(inTier)}</div>
+            </details>
           </section>
         )
       );
@@ -92,8 +111,20 @@ export function PriorityList({
     .map((group) => ({ ...group, items: group.items.filter((i) => visible.has(i.slug)) }))
     .filter((group) => group.items.length > 0);
 
+  const ids = [
+    ...tierIds.filter((tier) => priority.items.some((r) => r.tier === tier && visible.has(r.item.slug))),
+    ...(priority.equipment.some((r) => visible.has(r.item.slug)) ? ["equipment"] : []),
+    ...(unranked.length ? ["unranked"] : []),
+  ].join();
+  useEffect(() => {
+    const names: Record<string, string> = { equipment: "Equipment", unranked: "Not ranked" };
+    onSections(
+      ids.split(",").map((id) => ({ id, label: names[id] ?? tiers[id as keyof typeof tiers].name })),
+    );
+  }, [ids, onSections]);
+
   return (
-    <div className="mt-6">
+    <div className="mt-2">
       <h2 className="text-4xl">Item priority for {survivor.name}</h2>
       <p className="mt-2 max-w-prose text-mute">
         Number 1 is what to take first. The orange number is how many copies to stop at, and ∞ means there&apos;s no need to stop. Press an item to see why.
@@ -120,26 +151,34 @@ export function PriorityList({
       {priority.items.some((r) => visible.has(r.item.slug)) && (
         <>
           <h3 className="mt-8 text-3xl">Items</h3>
-          {byTier(priority.items)}
+          {byTier(priority.items, true)}
         </>
       )}
       {priority.equipment.some((r) => visible.has(r.item.slug)) && (
-        <>
-          <h3 className="mt-10 text-3xl">Equipment</h3>
+        <section data-jump="equipment" tabIndex={-1} className="mt-10 outline-none">
+          <h3 className="text-3xl">Equipment</h3>
           <p className="mt-1 text-mute">Ranked by itself, because it has its own slot.</p>
           {byTier(priority.equipment)}
-        </>
+        </section>
       )}
       {unranked.length > 0 && (
-        <>
-          <h3 className="mt-10 text-3xl">Not ranked</h3>
-          {unranked.map((group) => (
-            <section key={group.why} className="mt-5">
-              <p className="mb-3 max-w-prose text-mute">{group.why}</p>
-              {grid(group.items.map((item) => ({ item })))}
-            </section>
-          ))}
-        </>
+        <section data-jump="unranked" tabIndex={-1} className="mt-10 outline-none">
+          <details open={filtering} className="group/tier">
+            <summary className="flex min-h-12 cursor-pointer list-none items-center gap-3 hover:text-ember [&::-webkit-details-marker]:hidden">
+              <h3 className="text-3xl">Not ranked</h3>
+              <span className="font-label text-lg text-mute">
+                {unranked.reduce((sum, group) => sum + group.items.length, 0)}
+              </span>
+              <ChevronDown aria-hidden className="ml-auto size-5 group-open/tier:rotate-180" />
+            </summary>
+            {unranked.map((group) => (
+              <section key={group.why} className="mt-3 mb-5">
+                <p className="mb-3 max-w-prose text-mute">{group.why}</p>
+                {grid(group.items.map((item) => ({ item })))}
+              </section>
+            ))}
+          </details>
+        </section>
       )}
     </div>
   );

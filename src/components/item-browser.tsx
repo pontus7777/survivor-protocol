@@ -4,7 +4,7 @@ import { X } from "lucide-react";
 import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useMemo, useState } from "react";
+import { useLayoutEffect, useMemo, useRef, useState } from "react";
 import {
   categories,
   categoryIds,
@@ -16,6 +16,7 @@ import {
 import { fold } from "@/lib/fold";
 import type { Category, ExpansionId, Item, RarityId, Survivor } from "@/lib/types";
 import { ItemArt } from "./item-art";
+import { ItemBar, type Section } from "./item-bar";
 import { ItemDescription } from "./item-description";
 import { SurvivorArt } from "./survivor-art";
 
@@ -63,6 +64,10 @@ export function Browser({
   const [category, setCategory] = useState<Category | null>(null);
   const [owned, setOwned] = useState<ExpansionId[]>(expansionIds);
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
+  /** The survivor list works out its own sections, because its data loads later. */
+  const [prioritySections, setPrioritySections] = useState<Section[]>([]);
+  const bar = useRef<HTMLDivElement>(null);
+  const list = useRef<HTMLDivElement>(null);
 
   const survivor = survivors.find((s) => s.slug === survivorSlug);
   /** The choice lives in the address, so a list can be linked to and the back button works. */
@@ -81,6 +86,28 @@ export function Browser({
       (!rarity || i.rarity === rarity) &&
       (!category || i.categories.includes(category)),
   );
+  const filterCount = Number(!!rarity) + Number(!!category) + Number(owned.length < expansionIds.length);
+  const filtering = filterCount > 0 || needle !== "";
+  const groups = rarityIds
+    .map((id) => ({ id, items: shown.filter((i) => i.rarity === id) }))
+    .filter((g) => g.items.length > 0);
+  const raritySections: Section[] = groups.map(({ id }) => ({
+    id,
+    label: rarities[id].name,
+    color: rarities[id].color,
+  }));
+
+  // A search made halfway down shortens the list, so go back to where the results start.
+  const search = [needle, rarity, category, ...owned].join();
+  const lastSearch = useRef(search);
+  useLayoutEffect(() => {
+    if (lastSearch.current === search) return;
+    lastSearch.current = search;
+    if (!bar.current || !list.current) return;
+    const hidden = bar.current.offsetHeight - list.current.getBoundingClientRect().top;
+    if (hidden > 0) window.scrollBy({ top: -hidden, behavior: "instant" });
+  }, [search]);
+
   const selected = items.find((i) => i.slug === selectedSlug);
   const reset = () => {
     setQuery("");
@@ -165,87 +192,92 @@ export function Browser({
           </div>
         </div>
 
-        <div className="space-y-4">
-          <input
-            type="search"
-            aria-label="Search items"
-            placeholder="Search by name or effect"
-            value={query}
-            onChange={(e) => setQuery(e.target.value)}
-            className="h-13 w-full border border-line bg-panel px-4 text-lg placeholder:text-mute"
-          />
-          {survivor ? (
-            // Folded, so the list is right below the survivors on a phone.
-            <details>
-              <summary className="chip w-fit cursor-pointer pt-1.5">Filters</summary>
-              <div className="mt-4 space-y-4">{filters}</div>
-            </details>
-          ) : (
-            filters
-          )}
-        </div>
+        <ItemBar
+          bar={bar}
+          list={list}
+          sections={survivor && shown.length > 0 ? prioritySections : raritySections}
+          query={query}
+          onQuery={setQuery}
+          filterCount={filterCount}
+          resultCount={shown.length}
+          filters={filters}
+        />
 
-        <p role="status" className="mt-6 text-mute">
-          Showing {shown.length} of {items.length}
-        </p>
-
-        {shown.length === 0 && (
-          <div className="frame mt-4 p-8">
-            <p className="mb-4 text-lg">No items match these filters.</p>
-            <button className="btn" onClick={reset}>
-              Clear filters
-            </button>
+        {/* The margins keep items clear of the bar when someone tabs through them. */}
+        <div ref={list} className="pt-4 [&_a]:scroll-mt-40">
+          <div className="flex min-h-10 flex-wrap items-center gap-x-4">
+            <p role="status" className="text-mute">
+              Showing {shown.length} of {items.length}
+            </p>
+            {filtering && shown.length > 0 && (
+              <button className="chip" onClick={reset}>
+                Clear filters
+              </button>
+            )}
           </div>
-        )}
 
-        {survivor && shown.length > 0 && (
-          <PriorityList
-            key={survivor.slug}
-            survivor={survivor}
-            items={available}
-            shown={shown}
-            selected={selectedSlug}
-            onSelect={setSelectedSlug}
-          />
-        )}
+          {shown.length === 0 && (
+            <div className="frame mt-4 p-8">
+              <p className="mb-4 text-lg">No items match these filters.</p>
+              <button className="btn" onClick={reset}>
+                Clear filters
+              </button>
+            </div>
+          )}
 
-        {!survivor && rarityIds.map((id) => {
-          const group = shown.filter((i) => i.rarity === id);
-          if (!group.length) return null;
-          return (
-            <section key={id} className="mt-8" style={{ "--tier": rarities[id].color } as React.CSSProperties}>
+          {survivor && shown.length > 0 && (
+            <PriorityList
+              key={survivor.slug}
+              survivor={survivor}
+              items={available}
+              shown={shown}
+              filtering={filtering}
+              onSections={setPrioritySections}
+              selected={selectedSlug}
+              onSelect={setSelectedSlug}
+            />
+          )}
+
+          {!survivor && groups.map(({ id, items: group }) => (
+            <section
+              key={id}
+              data-jump={id}
+              tabIndex={-1}
+              className="mt-4 mb-8 outline-none"
+              style={{ "--tier": rarities[id].color } as React.CSSProperties}
+            >
               <h2 className="mb-3 flex items-baseline gap-3 text-3xl" style={{ color: rarities[id].color }}>
                 {rarities[id].name}
                 <span className="font-label text-lg text-mute">{group.length}</span>
               </h2>
-              <ul className="grid grid-cols-[repeat(auto-fill,minmax(88px,1fr))] gap-x-2 gap-y-4">
+              <ul className="grid grid-cols-4 gap-x-2 gap-y-3 sm:grid-cols-[repeat(auto-fill,minmax(76px,1fr))]">
                 {group.map((item) => (
-                    <li key={item.slug}>
-                      {/* A real link, so search engines and "open in new tab" reach the item's page. */}
-                      <Link
-                        href={`/items/${item.slug}`}
-                        prefetch={false}
-                        className="group block w-full text-center"
-                        onClick={(e) => {
-                          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-                          e.preventDefault();
-                          setSelectedSlug(item.slug);
-                        }}
-                        aria-current={item.slug === selectedSlug || undefined}
-                      >
-                        <span className="tile group-aria-[current]:shadow-[0_0_0_2px_var(--tier)]">
-                          <ItemArt item={item} />
-                        </span>
-                        <span className="mt-1.5 block font-label text-base leading-tight text-mute group-hover:text-ink group-aria-[current]:text-ink">
-                          {item.name}
-                        </span>
-                      </Link>
-                    </li>
+                  <li key={item.slug}>
+                    {/* A real link, so search engines and "open in new tab" reach the item's page. */}
+                    <Link
+                      href={`/items/${item.slug}`}
+                      prefetch={false}
+                      className="group block w-full text-center"
+                      onClick={(e) => {
+                        if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+                        e.preventDefault();
+                        setSelectedSlug(item.slug);
+                      }}
+                      aria-current={item.slug === selectedSlug || undefined}
+                    >
+                      <span className="tile group-aria-[current]:shadow-[0_0_0_2px_var(--tier)]">
+                        <ItemArt item={item} />
+                      </span>
+                      <span className="mt-1.5 block font-label text-base leading-tight text-mute group-hover:text-ink group-aria-[current]:text-ink">
+                        {item.name}
+                      </span>
+                    </Link>
+                  </li>
                 ))}
               </ul>
             </section>
-          );
-        })}
+          ))}
+        </div>
       </div>
 
       <aside
