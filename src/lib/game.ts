@@ -3,13 +3,13 @@ import type { Category, ExpansionId, RarityId, Survivor } from "./types";
 /** Colors follow each expansion's logo, a little lighter so they work as text. */
 export const expansions: Record<
   ExpansionId,
-  { name: string; released: string; color: string; icon?: string }
+  { name: string; short: string; released: string; color: string; icon?: string }
 > = {
-  base: { name: "Base game", released: "2020", color: "#f5923a" },
-  sotv: { name: "Survivors of the Void", released: "2022", color: "#ff5ca8", icon: "/expansions/sotv.webp" },
-  sots: { name: "Seekers of the Storm", released: "2024", color: "#45c795", icon: "/expansions/sots.webp" },
-  ac: { name: "Alloyed Collective", released: "2025", color: "#2fc1e4", icon: "/expansions/ac.webp" },
-  hc: { name: "Hallowed Concepts", released: "2026", color: "#c275ff", icon: "/expansions/hc.webp" },
+  base: { name: "Base game", short: "Base", released: "2020", color: "#f5923a" },
+  sotv: { name: "Survivors of the Void", short: "Void", released: "2022", color: "#ff5ca8", icon: "/expansions/sotv.webp" },
+  sots: { name: "Seekers of the Storm", short: "Storm", released: "2024", color: "#45c795", icon: "/expansions/sots.webp" },
+  ac: { name: "Alloyed Collective", short: "Alloyed", released: "2025", color: "#2fc1e4", icon: "/expansions/ac.webp" },
+  hc: { name: "Hallowed Concepts", short: "Hallowed", released: "2026", color: "#c275ff", icon: "/expansions/hc.webp" },
 };
 export const expansionIds = Object.keys(expansions) as ExpansionId[];
 
@@ -57,9 +57,9 @@ export function statsAtLevel(s: Survivor, level: number) {
 export const armorReduction = (armor: number) => armor / (100 + armor);
 
 export const difficulties = {
-  drizzle: { name: "Drizzle", armor: 70, regen: 1.5, note: "+70 armor and 50% more health regen." },
-  rainstorm: { name: "Rainstorm", armor: 0, regen: 1, note: "The standard difficulty. Stats are unchanged." },
-  monsoon: { name: "Monsoon", armor: 0, regen: 0.6, note: "40% less health regen." },
+  drizzle: { name: "Drizzle", armor: 70, regen: 1.5, note: "+70 armor, +50% regen" },
+  rainstorm: { name: "Rainstorm", armor: 0, regen: 1, note: "No stat changes" },
+  monsoon: { name: "Monsoon", armor: 0, regen: 0.6, note: "40% less regen" },
 } as const;
 export type DifficultyId = keyof typeof difficulties;
 export const difficultyIds = Object.keys(difficulties) as DifficultyId[];
