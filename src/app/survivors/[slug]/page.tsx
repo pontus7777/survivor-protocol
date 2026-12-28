@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
 import { BestItems } from "@/components/best-items";
+import { PageTop } from "@/components/page-top";
 import { SkillIcon, SkillText } from "@/components/skill-text";
 import keywordData from "@/data/keywords.json";
 import { details, getItems, getSurvivors } from "@/lib/data";
@@ -38,98 +39,101 @@ export default async function SurvivorPage({ params }: PageProps<"/survivors/[sl
     .filter((s) => s.skills.length);
 
   return (
-    <article className="space-y-14">
-      <BestItems survivor={survivor} items={await getItems()} />
+    <>
+      <PageTop />
+      <article className="space-y-14">
+        <BestItems survivor={survivor} items={await getItems()} />
 
-      <section>
-        <h2 className="mb-5 text-4xl">All of {survivor.name}&apos;s skills</h2>
-        {groups.map(({ slot, skills }) => (
-          <div key={slot} className="grid gap-x-8 border-t border-line py-6 md:grid-cols-[9rem_minmax(0,1fr)]">
-            <h3 className="mb-3 text-2xl text-mute">{slot.replace(/^First beacon$/, "Beacons")}</h3>
-            <ul className="space-y-7">
-              {skills.map((skill) => (
-                <li key={skill.name}>
-                  <SkillEntry skill={skill} />
-                  {skill.forms && (
-                    <ul className="mt-4 space-y-4 border-l-2 border-line pl-4 sm:ml-7">
-                      {skill.forms.map((form) => (
-                        <li key={form.name}>
-                          <SkillEntry skill={form} />
-                        </li>
-                      ))}
-                    </ul>
-                  )}
-                  <Keywords skill={skill} />
+        <section>
+          <h2 className="mb-5 text-4xl">All of {survivor.name}&apos;s skills</h2>
+          {groups.map(({ slot, skills }) => (
+            <div key={slot} className="grid gap-x-8 border-t border-line py-6 md:grid-cols-[9rem_minmax(0,1fr)]">
+              <h3 className="mb-3 text-2xl text-mute">{slot.replace(/^First beacon$/, "Beacons")}</h3>
+              <ul className="space-y-7">
+                {skills.map((skill) => (
+                  <li key={skill.name}>
+                    <SkillEntry skill={skill} />
+                    {skill.forms && (
+                      <ul className="mt-4 space-y-4 border-l-2 border-line pl-4 sm:ml-7">
+                        {skill.forms.map((form) => (
+                          <li key={form.name}>
+                            <SkillEntry skill={form} />
+                          </li>
+                        ))}
+                      </ul>
+                    )}
+                    <Keywords skill={skill} />
+                  </li>
+                ))}
+              </ul>
+            </div>
+          ))}
+        </section>
+
+        <section>
+          <h2 className="mb-5 text-4xl">Stats by level</h2>
+          <div className="overflow-x-auto">
+            <table className="w-full min-w-xl text-left">
+              <thead className="font-label text-base text-mute">
+                <tr className="border-b border-line">
+                  <th className="py-2 pr-4 font-medium">Level</th>
+                  {levels.map((l) => (
+                    <th key={l} className="py-2 pr-4 font-medium">
+                      {l}
+                    </th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {(["health", "regen", "damage"] as const).map((key) => (
+                  <tr key={key} className="border-b border-line tabular-nums">
+                    <th scope="row" className="py-2.5 pr-4 font-normal">
+                      {{ health: "Health", regen: "Health regen (hp/s)", damage: "Damage" }[key]}
+                    </th>
+                    {growth.map((g, i) => (
+                      <td key={i} className="py-2.5 pr-4">
+                        {round(g[key])}
+                      </td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+          <p className="mt-3 text-mute">
+            Armor ({survivor.armor}) and move speed ({survivor.speed} m/s) don&apos;t change with level.
+          </p>
+        </section>
+
+        {skins.length > 1 && (
+          <section>
+            <h2 className="mb-5 text-4xl">Skins</h2>
+            <ul className="grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
+              {skins.map((s) => (
+                <li key={s.name} className="flex gap-3">
+                  {/* eslint-disable-next-line @next/next/no-img-element */}
+                  {s.icon && <img src={s.icon} alt="" className="size-12 shrink-0" />}
+                  <div>
+                    <h3 className="text-xl">{s.name}</h3>
+                    <p className="text-mute">
+                      {s.unlock?.how ?? (s.name === "Default" ? "Available from the start." : "We don't have the unlock for this one yet.")}
+                    </p>
+                  </div>
                 </li>
               ))}
             </ul>
-          </div>
-        ))}
-      </section>
+          </section>
+        )}
 
-      <section>
-        <h2 className="mb-5 text-4xl">Stats by level</h2>
-        <div className="overflow-x-auto">
-          <table className="w-full min-w-xl text-left">
-            <thead className="font-label text-base text-mute">
-              <tr className="border-b border-line">
-                <th className="py-2 pr-4 font-medium">Level</th>
-                {levels.map((l) => (
-                  <th key={l} className="py-2 pr-4 font-medium">
-                    {l}
-                  </th>
-                ))}
-              </tr>
-            </thead>
-            <tbody>
-              {(["health", "regen", "damage"] as const).map((key) => (
-                <tr key={key} className="border-b border-line tabular-nums">
-                  <th scope="row" className="py-2.5 pr-4 font-normal">
-                    {{ health: "Health", regen: "Health regen (hp/s)", damage: "Damage" }[key]}
-                  </th>
-                  {growth.map((g, i) => (
-                    <td key={i} className="py-2.5 pr-4">
-                      {round(g[key])}
-                    </td>
-                  ))}
-                </tr>
-              ))}
-            </tbody>
-          </table>
-        </div>
-        <p className="mt-3 text-mute">
-          Armor ({survivor.armor}) and move speed ({survivor.speed} m/s) don&apos;t change with level.
+        <p className="text-mute">
+          Facts and art from the{" "}
+          <a className="text-ink underline underline-offset-4" href={wikiUrl(survivor.name)}>
+            wiki page for {survivor.name}
+          </a>
+          .
         </p>
-      </section>
-
-      {skins.length > 1 && (
-        <section>
-          <h2 className="mb-5 text-4xl">Skins</h2>
-          <ul className="grid gap-x-8 gap-y-4 sm:grid-cols-2 lg:grid-cols-3">
-            {skins.map((s) => (
-              <li key={s.name} className="flex gap-3">
-                {/* eslint-disable-next-line @next/next/no-img-element */}
-                {s.icon && <img src={s.icon} alt="" className="size-12 shrink-0" />}
-                <div>
-                  <h3 className="text-xl">{s.name}</h3>
-                  <p className="text-mute">
-                    {s.unlock?.how ?? (s.name === "Default" ? "Available from the start." : "We don't have the unlock for this one yet.")}
-                  </p>
-                </div>
-              </li>
-            ))}
-          </ul>
-        </section>
-      )}
-
-      <p className="text-mute">
-        Facts and art from the{" "}
-        <a className="text-ink underline underline-offset-4" href={wikiUrl(survivor.name)}>
-          wiki page for {survivor.name}
-        </a>
-        .
-      </p>
-    </article>
+      </article>
+    </>
   );
 }
 
