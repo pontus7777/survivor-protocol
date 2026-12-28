@@ -1,19 +1,31 @@
 import type { Metadata } from "next";
-import { ComingSoon } from "@/components/coming-soon";
+import { PageTitle } from "@/components/page-title";
+import { StackLab } from "@/components/stack-lab";
+import { getItems } from "@/lib/data";
+import { hasCurve, stackTypes } from "@/lib/stacking";
 
 export const metadata: Metadata = { title: "Mechanics" };
 
-export default function MechanicsPage() {
+export default async function MechanicsPage() {
+  const items = (await getItems()).filter((i) => i.stats.some(hasCurve));
   return (
-    <ComingSoon
-      title="Mechanics"
-      intro="Calculators for the maths behind a run. None are ready yet."
-      plans={[
-        ["Stacking calculator", "What one more copy of an item really gives you."],
-        ["Proc coefficients", "How often each skill triggers your items."],
-        ["Soft caps", "The point where another copy stops being worth it."],
-      ]}
-      link={{ href: "/items", label: "Browse items" }}
-    />
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <PageTitle title="Mechanics">See what one more copy of an item really gives you.</PageTitle>
+      {items.length > 0 && <StackLab items={items} />}
+
+      <h2 className="mt-14 mb-3 text-4xl">How items stack</h2>
+      <dl className="border-t border-line">
+        {Object.entries(stackTypes)
+          .filter(([, t]) => t.formula)
+          .map(([id, t]) => (
+            <div key={id} className="grid gap-1 border-b border-line py-4 md:grid-cols-[12rem_1fr_1fr] md:gap-6">
+              <dt className="font-display text-2xl">{t.name}</dt>
+              <dd>{t.plain}</dd>
+              <dd className="text-mute">{t.formula}</dd>
+            </div>
+          ))}
+      </dl>
+      <p className="mt-6 text-mute">Proc coefficients and damage formulas are still to come.</p>
+    </div>
   );
 }
