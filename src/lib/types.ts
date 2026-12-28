@@ -237,8 +237,19 @@ export interface MonsterPage {
   /** One hit above this share of its health, in percent, interrupts it. */
   stagger: number | null;
   /** Hits are in percent of its base damage. An attack can belong to one of the forms. */
-  attacks: { name: string; text: string; form?: string; hits: { percent: number; note: string | null }[] }[];
+  attacks: {
+    name: string;
+    text: string;
+    form?: string;
+    hits: { percent: number; note: string | null }[];
+    /** Seconds until it can attack like this again, before Eclipse 7 halves it. */
+    cooldown?: number;
+  }[];
   beat: string[];
+  /** Fights for the void, so it gets no speed or cooldown bonus from Eclipse. */
+  voidTeam: boolean;
+  /** What changes in this fight from an Eclipse level on. */
+  eclipse: { level: number; text: string }[];
   /** Where it appears, for monsters that don't follow the environments' lists. */
   where: string | null;
   familyEvent: { name: string; when: string } | null;

@@ -5,7 +5,7 @@ import { EnvironmentText } from "@/components/environment-text";
 import { ExpansionLabel } from "@/components/expansion-legend";
 import { ItemArt } from "@/components/item-art";
 import { MonsterPicture } from "@/components/monster-browser";
-import { HitDamage, LevelProvider, LevelSlider, StatRow } from "@/components/monster-level";
+import { Cooldown, EclipsePicker, HitDamage, LevelProvider, LevelSlider, StatRow } from "@/components/monster-level";
 import { getItems } from "@/lib/data";
 import { effectKinds, effectSections } from "@/lib/effects";
 import { stageName } from "@/lib/environments";
@@ -50,7 +50,7 @@ export default async function MonsterPage({ params }: PageProps<"/monsters/[slug
       <Link href="/monsters" className="inline-flex min-h-11 items-center text-mute hover:text-ink">
         ← All monsters
       </Link>
-      <LevelProvider>
+      <LevelProvider voidTeam={monster.voidTeam}>
         <header className="mt-2 grid gap-x-10 gap-y-6 md:grid-cols-[minmax(0,340px)_minmax(0,1fr)]">
           <div className="max-w-xs self-start border border-(--tier)/60 md:max-w-none">
             <MonsterPicture monster={monster} />
@@ -68,6 +68,7 @@ export default async function MonsterPage({ params }: PageProps<"/monsters/[slug
             {stats && (
               <div className="mt-6 space-y-5 bg-panel p-5">
                 <LevelSlider />
+                <EclipsePicker />
                 <StatRow stats={stats} name={forms.length ? firstForm(monster) : undefined} />
                 {forms.map((f) => (
                   <StatRow key={f.name} name={f.name} stats={f.stats} />
@@ -93,6 +94,23 @@ export default async function MonsterPage({ params }: PageProps<"/monsters/[slug
             ))}
           </ul>
         </Section>
+
+        {monster.eclipse.length > 0 && (
+          <Section title="On Eclipse">
+            <ul className="grid gap-3 md:grid-cols-2">
+              {monster.eclipse.map(({ level, text }) => (
+                <li key={text} className="bg-panel px-4 py-3.5">
+                  <span className="font-label text-lg text-(--tier)">
+                    {level === 1 ? "Every Eclipse level" : `Eclipse ${level} and up`}
+                  </span>
+                  <span className="block">
+                    <EnvironmentText text={text} />
+                  </span>
+                </li>
+              ))}
+            </ul>
+          </Section>
+        )}
 
         <Section
           title="Attacks"
@@ -121,6 +139,11 @@ export default async function MonsterPage({ params }: PageProps<"/monsters/[slug
                   <p className="mt-2 max-w-prose">
                     <EnvironmentText text={a.text} />
                   </p>
+                  {a.cooldown && (
+                    <p className="mt-2 text-mute">
+                      Cooldown: <Cooldown seconds={a.cooldown} />
+                    </p>
+                  )}
                 </li>
               );
             })}
