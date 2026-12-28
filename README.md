@@ -1,5 +1,7 @@
 # Survivor Protocol
 
+Live at https://survivor-protocol.vercel.app
+
 A community database for Risk of Rain 2: items, survivors and, later, rankings built from real runs.
 Covers the base game and all four expansions.
 
@@ -19,7 +21,7 @@ Then open http://localhost:3000. The site works without a database, using the da
 ## Connect Supabase
 
 1. Create a project at https://supabase.com.
-2. In the SQL editor, run `supabase/migrations/20261228000000_initial_schema.sql`, then `supabase/seed.sql`.
+2. In the SQL editor, run `supabase/migrations/20261228152808_initial_schema.sql`, then `supabase/seed.sql`.
 3. Copy `.env.example` to `.env.local` and fill in the project URL and publishable key.
 
 The site then reads items and survivors from the database. Changes there show up within about an hour.
