@@ -1,3 +1,4 @@
+import doubtData from "@/data/status-effect-doubts.json";
 import effectData from "@/data/status-effects.json";
 import type { ExpansionId } from "./types";
 
@@ -39,6 +40,9 @@ export interface EffectSection {
 }
 
 export const effectSections = effectData as EffectSection[];
+
+/** Details the sources disagree on or don't state. Each points to the effect it is about. */
+export const effectDoubts: { effect: string; question: string; why: string }[] = doubtData;
 
 export const effectKinds: Record<EffectKind, { name: string; color: string }> = {
   buff: { name: "Buff", color: "#8fe05c" },

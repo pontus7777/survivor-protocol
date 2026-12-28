@@ -1065,7 +1065,7 @@
        }
       ],
       "what": "30% attack and movement speed near the banner.",
-      "how": "It only works inside the circle, and standing near two banners gives nothing extra.",
+      "how": "It only works inside the circle, so fight there. More copies make the circle bigger, not the bonus.",
       "expansion": "base",
       "items": [
        "warbanner"
@@ -1589,7 +1589,7 @@
        }
       ],
       "what": "Heals 20% of the damage you deal.",
-      "how": "Big hits heal the most. It does nothing while your healing is disabled.",
+      "how": "Big hits heal the most.",
       "expansion": "base",
       "lasts": "8 s",
       "items": [
@@ -2265,7 +2265,7 @@
        }
       ],
       "what": "Links to 5 allies and gives each 300 armor.",
-      "how": "Hitting linked allies charges a spike ball that flies at you after 10 hits. Attack the Twisted elite instead, because it is not protected itself.",
+      "how": "Hitting linked allies charges a spike ball that flies at you after 10 hits. Attack the Twisted elite instead.",
       "expansion": "sots",
       "items": [
        "his-spiteful-boon",
@@ -2392,6 +2392,7 @@
       "what": "Covered in fuel. Any fire makes you explode.",
       "how": "The blast hits everyone within 12 m and sets off others who have it. Stay away from burning things until it fades.",
       "expansion": "ac",
+      "lasts": "10 s",
       "from": [
        "Solus Scorcher"
       ]
@@ -2408,6 +2409,7 @@
       "what": "All your items and equipment stop working.",
       "how": "Your survivor's own skills still work. Play safe until it ends.",
       "expansion": "ac",
+      "lasts": "2.5 s",
       "from": [
        "Solus Invalidator",
        "Alloy Hunter",
@@ -2518,6 +2520,7 @@
       "what": "A shield as big as its whole health bar.",
       "how": "It is extra health you have to get through first.",
       "expansion": "base",
+      "lasts": "6 s",
       "from": [
        "Alloy Worship Unit"
       ]

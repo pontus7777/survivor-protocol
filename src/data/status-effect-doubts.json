@@ -1,0 +1,62 @@
+[
+ {
+  "effect": "dimensional-aura",
+  "question": "How much barrier it gives",
+  "why": "The wiki says 60% of your maximum health in one place and 75% in another. The game's own text gives no number."
+ },
+ {
+  "effect": "saving-grace",
+  "question": "Who comes back to life",
+  "why": "The wiki's Seeker page says only Seeker revives, and we went with that. Its list of status effects reads as if anyone holding it does."
+ },
+ {
+  "effect": "lunar-ruin",
+  "question": "How much healing you lose",
+  "why": "One wiki page says 20% less for each stack. Another says 20% less in total, however many stacks you have."
+ },
+ {
+  "effect": "soul-cost",
+  "question": "How much health it takes",
+  "why": "The wiki's shrine page says 30%. Its formula for 3 stacks works out to about 23%, which is the number we used."
+ },
+ {
+  "effect": "slows",
+  "question": "The exact loss from the 80% slow",
+  "why": "The wiki says 45.5%. Its own formula works out to 44%, which is the number we used."
+ },
+ {
+  "effect": "permanent-curse",
+  "question": "When one-hit protection turns off",
+  "why": "We say around 10 stacks. The wiki says it happens once you have lost 10% of your maximum health, and its formula puts that at 11 or 12."
+ },
+ {
+  "effect": "weakpoint-destroyed",
+  "question": "How much armor Solus Wing loses",
+  "why": "The wiki describes it as 1% per stack, 25 stacks for each module. It is unclear whether that means a share of its armor or 25 points."
+ },
+ {
+  "effect": "warbanner",
+  "question": "Standing near two banners",
+  "why": "We think two banners give no extra speed, because the effect doesn't stack. The wiki doesn't say so directly."
+ },
+ {
+  "effect": "twisted",
+  "question": "Whether the Twisted elite is protected",
+  "why": "The armor goes to the allies it links to. We assume the elite gets none, but two Twisted elites close together might protect each other."
+ },
+ {
+  "effect": "life-steal",
+  "question": "Using it while healing is disabled",
+  "why": "We expect it to heal nothing, because Healing Disabled stops every kind of healing. The wiki doesn't mention this pair."
+ },
+ {
+  "effect": "rally-point",
+  "question": "Whether the icon does anything",
+  "why": "The wiki only says that it appears to have no effect of its own."
+ },
+ {
+  "effect": "reincarnation-mark",
+  "question": "Whether the icon does anything",
+  "why": "The wiki only says that it appears to have no effect of its own."
+ }
+]
