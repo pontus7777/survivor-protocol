@@ -1,0 +1,468 @@
+[
+  {
+    "slug": "chaos",
+    "name": "Artifact of Chaos",
+    "effect": "Friendly fire is enabled for both survivors and monsters alike.",
+    "expansion": "base",
+    "code": [
+      "circle",
+      "triangle",
+      "circle",
+      "circle",
+      "triangle",
+      "circle",
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "places": [
+      {
+        "environment": "abandoned-aqueduct",
+        "where": "Top half: near the Ancient Gate.",
+        "picture": "/artifacts/slabs/abandoned-aqueduct-1.webp"
+      },
+      {
+        "environment": "abandoned-aqueduct",
+        "where": "Bottom half: in the boss room behind the gate.",
+        "picture": "/artifacts/slabs/abandoned-aqueduct-2.webp"
+      }
+    ]
+  },
+  {
+    "slug": "command",
+    "name": "Artifact of Command",
+    "effect": "Choose your items.",
+    "expansion": "base",
+    "code": [
+      "square",
+      "square",
+      "square",
+      "square",
+      "square",
+      "square",
+      "triangle",
+      "triangle",
+      "triangle"
+    ],
+    "places": [
+      {
+        "environment": "bazaar-between-time",
+        "where": "In the dark behind Newt.",
+        "picture": "/artifacts/slabs/bazaar-between-time.webp"
+      }
+    ]
+  },
+  {
+    "slug": "death",
+    "name": "Artifact of Death",
+    "effect": "When one player dies, everyone dies. Enable only if you want to truly put your teamwork and individual skill to the ultimate test.",
+    "expansion": "base",
+    "code": [
+      "circle",
+      "circle",
+      "circle",
+      "square",
+      "triangle",
+      "square",
+      "circle",
+      "triangle",
+      "circle"
+    ],
+    "places": [
+      {
+        "environment": "wetland-aspect",
+        "where": "Next to the Altar to N'kuhana.",
+        "picture": "/artifacts/slabs/wetland-aspect.webp"
+      }
+    ]
+  },
+  {
+    "slug": "delusion",
+    "name": "Artifact of Delusion",
+    "effect": "Risk your items after completing the teleporter event in a test of memory to gain more items.",
+    "expansion": "base",
+    "code": [
+      "square",
+      "circle",
+      "square",
+      "circle",
+      "circle",
+      "circle",
+      "square",
+      "triangle",
+      "square"
+    ],
+    "places": [
+      {
+        "environment": "verdant-falls",
+        "where": "On the ceiling of the small cave behind the waterfall, where a Newt Altar can be.",
+        "picture": "/artifacts/slabs/verdant-falls-cave.webp"
+      }
+    ]
+  },
+  {
+    "slug": "devotion",
+    "name": "Artifact of Devotion",
+    "effect": "Replace broken drones with Lemurian Eggs. Offer an item to gain followers.",
+    "expansion": "base",
+    "code": [
+      "triangle",
+      "diamond",
+      "triangle",
+      "square",
+      "diamond",
+      "square",
+      "diamond",
+      "triangle",
+      "diamond"
+    ],
+    "places": [
+      {
+        "environment": "abyssal-depths",
+        "where": "Not on the map itself. Open its Environment Log in the logbook and look at the underside of the model.",
+        "picture": "/artifacts/slabs/abyssal-depths-diorama.webp"
+      }
+    ]
+  },
+  {
+    "slug": "dissonance",
+    "name": "Artifact of Dissonance",
+    "effect": "Monsters can appear outside their usual environments.",
+    "expansion": "base",
+    "code": [
+      "circle",
+      "square",
+      "square",
+      "square",
+      "square",
+      "square",
+      "square",
+      "square",
+      "circle"
+    ],
+    "places": [
+      {
+        "environment": "abyssal-depths",
+        "where": "High up. The slab lies on its side, so the code here is already turned the right way.",
+        "picture": "/artifacts/slabs/abyssal-depths.webp"
+      }
+    ]
+  },
+  {
+    "slug": "enigma",
+    "name": "Artifact of Enigma",
+    "effect": "Spawn with a random equipment that changes every time it's activated.",
+    "expansion": "base",
+    "code": [
+      "diamond",
+      "square",
+      "square",
+      "triangle",
+      "square",
+      "triangle",
+      "circle",
+      "diamond",
+      "diamond"
+    ],
+    "places": [
+      {
+        "environment": "bulwarks-ambry",
+        "where": "On the back of the largest floating cube.",
+        "picture": "/artifacts/slabs/bulwarks-ambry.webp"
+      }
+    ]
+  },
+  {
+    "slug": "evolution",
+    "name": "Artifact of Evolution",
+    "effect": "Monsters gain items between stages.",
+    "expansion": "base",
+    "code": [
+      "diamond",
+      "diamond",
+      "diamond",
+      "square",
+      "square",
+      "square",
+      "circle",
+      "circle",
+      "circle"
+    ],
+    "places": [
+      {
+        "environment": "a-moment-whole",
+        "where": "Drawn on the Twisted Scavenger's body. Look before you start the fight.",
+        "picture": "/artifacts/slabs/a-moment-whole.webp"
+      }
+    ]
+  },
+  {
+    "slug": "frailty",
+    "name": "Artifact of Frailty",
+    "effect": "Fall damage is doubled and lethal.",
+    "expansion": "base",
+    "code": [
+      "circle",
+      "circle",
+      "circle",
+      "triangle",
+      "circle",
+      "triangle",
+      "triangle",
+      "triangle",
+      "triangle"
+    ],
+    "places": [
+      {
+        "environment": "sirens-call",
+        "where": "One half is here, lit by a probe near the crashed ship. The other half is in [[Void Fields]].",
+        "picture": "/artifacts/slabs/sirens-call.webp"
+      },
+      {
+        "environment": "void-fields",
+        "where": "Top left part, next to a few dead Void Reavers. The other half is in [[Siren's Call]].",
+        "picture": "/artifacts/slabs/void-fields.webp"
+      }
+    ]
+  },
+  {
+    "slug": "glass",
+    "name": "Artifact of Glass",
+    "effect": "Allies deal 500% damage, but have 10% health.",
+    "expansion": "base",
+    "code": [
+      "diamond",
+      "diamond",
+      "diamond",
+      "diamond",
+      "diamond",
+      "diamond",
+      "diamond",
+      "diamond",
+      "diamond"
+    ],
+    "places": [
+      {
+        "environment": "a-moment-fractured",
+        "where": "On the ground behind the Obelisk.",
+        "picture": "/artifacts/slabs/a-moment-fractured.webp"
+      }
+    ]
+  },
+  {
+    "slug": "honor",
+    "name": "Artifact of Honor",
+    "effect": "Enemies can only spawn as elites.",
+    "expansion": "base",
+    "code": [
+      "square",
+      "square",
+      "square",
+      "square",
+      "triangle",
+      "square",
+      "square",
+      "square",
+      "square"
+    ],
+    "places": [
+      {
+        "environment": "sky-meadow",
+        "where": "Right next to the Compound Generator.",
+        "picture": "/artifacts/slabs/sky-meadow.webp"
+      }
+    ]
+  },
+  {
+    "slug": "kin",
+    "name": "Artifact of Kin",
+    "effect": "Monsters will be of only one type per stage.",
+    "expansion": "base",
+    "code": [
+      "circle",
+      "triangle",
+      "triangle",
+      "diamond",
+      "circle",
+      "triangle",
+      "diamond",
+      "diamond",
+      "circle"
+    ],
+    "places": [
+      {
+        "environment": "distant-roost",
+        "where": "High up, between two fires.",
+        "picture": "/artifacts/slabs/distant-roost.webp"
+      }
+    ]
+  },
+  {
+    "slug": "metamorphosis",
+    "name": "Artifact of Metamorphosis",
+    "effect": "Players always spawn as a random survivor.",
+    "expansion": "base",
+    "code": [
+      "diamond",
+      "square",
+      "circle",
+      "diamond",
+      "square",
+      "circle",
+      "diamond",
+      "square",
+      "circle"
+    ],
+    "places": [
+      {
+        "environment": "titanic-plains",
+        "where": "Second layout only. It's carved into the stone pillar furthest to the right, far outside the map.",
+        "picture": "/artifacts/slabs/titanic-plains.webp"
+      }
+    ]
+  },
+  {
+    "slug": "prestige",
+    "name": "Artifact of Prestige",
+    "effect": "At least one Shrine of the Mountain spawns every stage. Shrine of the Mountain effects are permanent.",
+    "expansion": "ac",
+    "code": [
+      "triangle",
+      "circle",
+      "circle",
+      "square",
+      "circle",
+      "triangle",
+      "circle",
+      "circle",
+      "square"
+    ],
+    "places": [
+      {
+        "environment": "iron-alluvium",
+        "where": "In the deepest pit under the drill. The wiki only gives a hint for this one: look above the other side.",
+        "picture": null
+      }
+    ]
+  },
+  {
+    "slug": "sacrifice",
+    "name": "Artifact of Sacrifice",
+    "effect": "Monsters drop items on death, but Chests no longer spawn.",
+    "expansion": "base",
+    "code": [
+      "triangle",
+      "triangle",
+      "triangle",
+      "triangle",
+      "triangle",
+      "triangle",
+      "triangle",
+      "diamond",
+      "triangle"
+    ],
+    "places": [
+      {
+        "environment": "gilded-coast",
+        "where": "At the bottom of a pool of water.",
+        "picture": "/artifacts/slabs/gilded-coast.webp"
+      }
+    ]
+  },
+  {
+    "slug": "soul",
+    "name": "Artifact of Soul",
+    "effect": "Wisps emerge from defeated monsters.",
+    "expansion": "base",
+    "code": [
+      "circle",
+      "square",
+      "circle",
+      "circle",
+      "diamond",
+      "circle",
+      "square",
+      "diamond",
+      "square"
+    ],
+    "places": [
+      {
+        "environment": "scorched-acres",
+        "where": "On the island higher up. There's no slab. The objects on the ground in the circle make the pattern.",
+        "picture": "/artifacts/slabs/scorched-acres.webp"
+      }
+    ]
+  },
+  {
+    "slug": "spite",
+    "name": "Artifact of Spite",
+    "effect": "Enemies drop multiple exploding bombs on death.",
+    "expansion": "base",
+    "code": [
+      "triangle",
+      "circle",
+      "triangle",
+      "circle",
+      "circle",
+      "circle",
+      "triangle",
+      "circle",
+      "triangle"
+    ],
+    "places": [
+      {
+        "environment": null,
+        "where": "On the settings screen, half hidden behind the bush by the escape pod.",
+        "picture": "/artifacts/slabs/settings-menu.webp"
+      }
+    ]
+  },
+  {
+    "slug": "swarms",
+    "name": "Artifact of Swarms",
+    "effect": "Monster spawns are doubled, but monster maximum health is halved.",
+    "expansion": "base",
+    "code": [
+      "circle",
+      "circle",
+      "triangle",
+      "triangle",
+      "diamond",
+      "triangle",
+      "triangle",
+      "circle",
+      "circle"
+    ],
+    "places": [
+      {
+        "environment": "rallypoint-delta",
+        "where": "On the far island, across the freezing water.",
+        "picture": "/artifacts/slabs/rallypoint-delta.webp"
+      }
+    ]
+  },
+  {
+    "slug": "vengeance",
+    "name": "Artifact of Vengeance",
+    "effect": "Your relentless doppelganger will invade every 10 minutes.",
+    "expansion": "base",
+    "code": [
+      "diamond",
+      "square",
+      "square",
+      "diamond",
+      "circle",
+      "square",
+      "diamond",
+      "square",
+      "square"
+    ],
+    "places": [
+      {
+        "environment": "a-moment-fractured",
+        "where": "Not on the map itself. Open its Environment Log in the logbook and look at the underside of the model.",
+        "picture": "/artifacts/slabs/environment-log.webp"
+      }
+    ]
+  }
+]

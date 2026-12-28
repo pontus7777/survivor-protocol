@@ -33,8 +33,16 @@ The site then reads items and survivors from the database. Changes there show up
 | `src/config/site.ts` | Site name, address and navigation. Rename or move the site here. |
 | `src/data` | Item and survivor data. After an edit, run `npm run db:seed-file` to update the seed. |
 | `src/data/synergies.json` | Which items help or hurt each other, grouped by game mechanic, with a reason for each |
+| `src/data/status-effects.json` | Buffs and debuffs, grouped by what causes them, with how each one behaves |
+| `src/data/status-effect-doubts.json` | Details about those effects that could be wrong, and why |
 | `src/data/survivor-details.json` | Survivor skills, skins and unlocks. Not in the database yet. |
+| `src/data/environments.json` | Every environment: ways in, Newt Altars, secrets and monsters. Not in the database yet. |
+| `src/data/artifacts.json` | Artifact codes and where each slab is |
+| `src/data/environment-routes.json` | The paths shown on the environments page |
+| `public/environments`, `public/monsters` | Environment pictures, with small ones for the picker, `altars` and `finds`, and monster icons |
+| `public/artifacts` | Artifact icons, and pictures of their slabs |
 | `public/items`, `public/survivors` | Icons, named by slug. `public/survivors/full` has the character select pictures. |
+| `public/effects` | Buff and debuff icons |
 | `public/skills`, `public/skins` | Skill and skin icons |
 | `public/hero` | Front page background video, in two sizes, and its still. The stage names and their times are in `src/components/hero.tsx`. |
 | `src/data/game-ids.json` | The game's internal names for items, survivors and monsters, used to read run reports. Add new ones after a game update. |
