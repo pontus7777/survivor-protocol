@@ -9,7 +9,7 @@ import { hasSynergy } from "@/lib/synergies";
 export const metadata: Metadata = {
   title: "Risk of Rain 2 Item Stacking Calculator",
   description:
-    "See what each extra copy of an item gives you in Risk of Rain 2 (RoR2), and how linear, hyperbolic and other stacking types work.",
+    "See what each extra copy of an item gives you in Risk of Rain 2 (RoR2), how many are worth taking, and how the stacking types work.",
 };
 
 export default async function MechanicsPage() {
@@ -17,7 +17,7 @@ export default async function MechanicsPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <PageTitle title="Mechanics">
-        See what one more copy of an item really gives you, and which items go well with it.
+        See what one more copy of an item really gives you, when to stop taking more, and which items go well with it.
       </PageTitle>
       {items.length > 0 && (
         <Suspense fallback={<Lab items={items} slug={null} />}>
@@ -28,6 +28,25 @@ export default async function MechanicsPage() {
         Synergies come from how the items work in the game, according to the Risk of Rain 2 Wiki. They aren&apos;t
         based on win rates.
       </p>
+
+      <section id="when-to-stop" className="mt-14 max-w-prose scroll-mt-6 space-y-3">
+        <h2 className="text-4xl">When to stop taking more</h2>
+        <p>
+          Two items of the same rarity cost the same, so the question is which one helps more right now. Even an item
+          that adds the same amount every time helps less and less, because you already have more to begin with.
+        </p>
+        <p>
+          Soldier&apos;s Syringe adds 15% attack speed per copy. The first takes you from 100% to 115%, which is 15%
+          better. The seventh takes you from 190% to 205%, which is only 7.9% better. At that point the first copy of
+          another item usually does more for the same price.
+        </p>
+        <p>
+          <b className="font-medium">Best value</b> is the last copy that still gives at least half of what the first
+          one gave. It looks at one item at a time, and on-hit items assume an attack with 100% damage and a proc
+          coefficient of 1. Survivor pages use that survivor&apos;s own attack, so the number can be different there.
+        </p>
+        <p>More copies are never wasted before the hard limit. They&apos;re just no longer the best deal.</p>
+      </section>
 
       <h2 className="mt-14 mb-3 text-4xl">How items stack</h2>
       <dl className="border-t border-line">

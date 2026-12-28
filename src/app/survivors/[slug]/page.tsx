@@ -1,8 +1,9 @@
 import type { Metadata } from "next";
 import { notFound } from "next/navigation";
+import { BestItems } from "@/components/best-items";
 import { SkillIcon, SkillText } from "@/components/skill-text";
 import keywordData from "@/data/keywords.json";
-import { details, getSurvivors } from "@/lib/data";
+import { details, getItems, getSurvivors } from "@/lib/data";
 import { round, statsAtLevel, wikiUrl } from "@/lib/game";
 import { keywordsIn } from "@/lib/skill-text";
 import type { Skill } from "@/lib/types";
@@ -19,8 +20,8 @@ export async function generateMetadata({ params }: PageProps<"/survivors/[slug]"
   const survivor = (await getSurvivors()).find((s) => s.slug === slug);
   if (!survivor) return {};
   return {
-    title: `${survivor.name} - Risk of Rain 2 Skills, Stats and Unlocks`,
-    description: `Every ${survivor.name} skill, alternate skill, skin and unlock in Risk of Rain 2 (RoR2), with stats from level 1 to 30.`,
+    title: `${survivor.name} - Best Items, Skills and Stats in Risk of Rain 2`,
+    description: `The best items for ${survivor.name} in Risk of Rain 2 (RoR2) and how many to stack, plus every skill, skin and unlock.`,
   };
 }
 
@@ -38,6 +39,8 @@ export default async function SurvivorPage({ params }: PageProps<"/survivors/[sl
 
   return (
     <article className="space-y-14">
+      <BestItems survivor={survivor} items={await getItems()} />
+
       <section>
         <h2 className="mb-5 text-4xl">All of {survivor.name}&apos;s skills</h2>
         {groups.map(({ slot, skills }) => (
