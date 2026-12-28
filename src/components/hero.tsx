@@ -1,6 +1,6 @@
 "use client";
 
-import { Pause, Play } from "lucide-react";
+import { ChevronDown, Pause, Play } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
 
 /** Shots in public/hero/flyover-*.mp4, by the second each one starts. Update these with the video. */
@@ -69,7 +69,7 @@ export function Hero({ itemCount }: { itemCount: number }) {
       <div className="absolute inset-0 -z-10 bg-linear-to-r from-coal/80 via-coal/40 to-transparent to-65%" />
       <div className="absolute inset-0 -z-10 bg-linear-to-t from-coal via-coal/60 via-45% to-transparent to-80% sm:via-coal/20 sm:via-30% sm:to-60%" />
 
-      <div className="mx-auto flex min-h-[62svh] sm:min-h-[clamp(460px,100svh-290px,820px)] max-w-7xl flex-col justify-end px-4 pt-40 pb-8 sm:px-6 sm:pb-12">
+      <div className="mx-auto flex min-h-[calc(100svh-var(--header))] max-w-7xl flex-col justify-end px-4 pt-32 pb-4 sm:px-6">
         <h1 className="text-[clamp(1.375rem,7.4vw,2.625rem)] whitespace-nowrap text-shadow-lg">
           Your Risk of Rain 2 companion
         </h1>
@@ -103,6 +103,13 @@ export function Hero({ itemCount }: { itemCount: number }) {
             </button>
           </div>
         </div>
+        <a
+          href="#survivors"
+          className="mx-auto mt-6 grid min-h-11 justify-items-center px-4 font-label text-lg text-ink/85 hover:text-ink sm:mt-10"
+        >
+          Choose your survivor
+          <ChevronDown aria-hidden className="scroll-cue size-7 text-ember" />
+        </a>
       </div>
     </section>
   );

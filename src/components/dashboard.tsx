@@ -19,7 +19,7 @@ export function Dashboard({ items, survivors }: { items: Item[]; survivors: Surv
       <Hero itemCount={items.length} />
 
       <div className="mx-auto max-w-7xl space-y-16 px-4 pt-12 sm:px-6">
-        <section>
+        <section id="survivors" className="scroll-mt-8">
           <h2 className="mb-5 text-4xl">Choose your survivor</h2>
           <ul className="grid grid-cols-[repeat(auto-fill,minmax(84px,1fr))] gap-2 lg:grid-cols-11">
             {survivors.map((s) => (

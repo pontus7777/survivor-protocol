@@ -16,6 +16,14 @@
 
 :root {
   color-scheme: dark;
+  /* Height of the site header, so the hero can fill the rest of the screen. */
+  --header: 138px;
+  @media (min-width: 40rem) {
+    --header: 100px;
+  }
+  @media (min-width: 64rem) {
+    --header: 65px;
+  }
 }
 
 @layer base {
@@ -163,6 +171,11 @@
   }
 }
 
+@keyframes scroll-cue {
+  50% {
+    transform: translateY(6px);
+  }
+}
 /* The hero's stage name arrives the way the game announces a new stage. */
 @keyframes stage-name {
   from {
@@ -171,7 +184,13 @@
   }
 }
 @media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
   .stage-name {
     animation: stage-name 0.9s ease-out;
+  }
+  .scroll-cue {
+    animation: scroll-cue 1.8s ease-in-out infinite;
   }
 }
