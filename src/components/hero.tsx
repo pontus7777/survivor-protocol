@@ -69,7 +69,7 @@ export function Hero({ itemCount }: { itemCount: number }) {
       <div className="absolute inset-0 -z-10 bg-linear-to-r from-coal/80 via-coal/40 to-transparent to-65%" />
       <div className="absolute inset-0 -z-10 bg-linear-to-t from-coal via-coal/60 via-45% to-transparent to-80% sm:via-coal/20 sm:via-30% sm:to-60%" />
 
-      <div className="mx-auto flex min-h-[min(82svh,820px)] max-w-7xl flex-col justify-end px-4 pt-40 pb-8 sm:px-6 sm:pb-12">
+      <div className="mx-auto flex min-h-[62svh] sm:min-h-[clamp(460px,100svh-290px,820px)] max-w-7xl flex-col justify-end px-4 pt-40 pb-8 sm:px-6 sm:pb-12">
         <h1 className="text-[clamp(1.375rem,7.4vw,2.625rem)] whitespace-nowrap text-shadow-lg">
           Your Risk of Rain 2 companion
         </h1>
