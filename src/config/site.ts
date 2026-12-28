@@ -17,6 +17,7 @@ export const site = {
     {
       label: "Guides",
       pages: [
+        { label: "Build planner", href: "/planner", about: "Try out a build and share it" },
         { label: "Stacking calculator", href: "/mechanics", about: "What one more copy gives you" },
         { label: "Synergies", href: "/synergies", about: "Items that make each other better" },
         { label: "Status effects", href: "/status-effects", about: "What each buff and debuff does" },
