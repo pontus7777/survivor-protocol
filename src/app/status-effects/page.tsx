@@ -71,7 +71,7 @@ export default async function StatusEffectsPage() {
           Could be wrong
         </h2>
         <p className="mt-2 mb-5 max-w-prose text-mute">
-          We aren&apos;t sure about these details. The wiki disagrees with itself, or doesn&apos;t say, and we
+          We aren&apos;t sure about these details. The wikis disagree, or don&apos;t say, and we
           haven&apos;t tested them in the game.
         </p>
         <ul className="border-t border-line">
@@ -101,6 +101,11 @@ export default async function StatusEffectsPage() {
         <a className="text-ink underline underline-offset-4" href={wikiUrl("Status Effects")}>
           Risk of Rain 2 Wiki
         </a>
+        , checked against the{" "}
+        <a className="text-ink underline underline-offset-4" href="https://riskofrain2.fandom.com/wiki/Status_Effects">
+          Fandom wiki
+        </a>{" "}
+        where it was unclear
         . Many effects have no official name, so some names here are the wiki&apos;s or ours. Effects that are hidden or
         unused in the game are left out.
       </p>

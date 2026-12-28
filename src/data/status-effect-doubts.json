@@ -1,28 +1,8 @@
 [
  {
-  "effect": "dimensional-aura",
-  "question": "How much barrier it gives",
-  "why": "The wiki says 60% of your maximum health in one place and 75% in another. The game's own text gives no number."
- },
- {
-  "effect": "saving-grace",
-  "question": "Who comes back to life",
-  "why": "The wiki's Seeker page says only Seeker revives, and we went with that. Its list of status effects reads as if anyone holding it does."
- },
- {
   "effect": "lunar-ruin",
   "question": "How much healing you lose",
-  "why": "One wiki page says 20% less for each stack. Another says 20% less in total, however many stacks you have."
- },
- {
-  "effect": "soul-cost",
-  "question": "How much health it takes",
-  "why": "The wiki's shrine page says 30%. Its formula for 3 stacks works out to about 23%, which is the number we used."
- },
- {
-  "effect": "slows",
-  "question": "The exact loss from the 80% slow",
-  "why": "The wiki says 45.5%. Its own formula works out to 44%, which is the number we used."
+  "why": "The wikis' healing formulas take off 20% in total, however many stacks you have. Their skill and effect descriptions say 20% for each stack."
  },
  {
   "effect": "permanent-curse",
@@ -38,11 +18,6 @@
   "effect": "warbanner",
   "question": "Standing near two banners",
   "why": "We think two banners give no extra speed, because the effect doesn't stack. The wiki doesn't say so directly."
- },
- {
-  "effect": "twisted",
-  "question": "Whether the Twisted elite is protected",
-  "why": "The armor goes to the allies it links to. We assume the elite gets none, but two Twisted elites close together might protect each other."
  },
  {
   "effect": "life-steal",

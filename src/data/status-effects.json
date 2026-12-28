@@ -272,7 +272,7 @@
        }
       ],
       "what": "10% more damage taken per stack, and weaker healing.",
-      "how": "A new stack resets the timer on the old ones, so it snowballs if you keep getting hit. It fades after 5 seconds on enemies that False Son hits, but the False Son boss can leave it on you for minutes. Ben's Raincoat can block it.",
+      "how": "A new stack resets the timer on the old ones, so it snowballs if you keep getting hit. It fades after 5 seconds on enemies that False Son hits, but the False Son boss and the lightning in Prime Meridian can leave it on you for minutes. Ben's Raincoat can block it.",
       "expansion": "sots",
       "stacks": true,
       "from": [
@@ -973,7 +973,7 @@
        }
       ],
       "what": "Makes every Seeker skill stronger, up to 7 stacks.",
-      "how": "Meditate and Palm Blast build it. Reaching 7 revives dead players and gives everyone Saving Grace.",
+      "how": "Meditate and Palm Blast build it. At 7, finishing Meditate revives dead players and gives living ones Saving Grace.",
       "expansion": "sots",
       "stacks": true,
       "from": [
@@ -990,7 +990,7 @@
        }
       ],
       "what": "7% more of every stat.",
-      "how": "Living players all get the stats, but only Seeker comes back to life from it. When Seeker dies, it is used up and Seeker revives with 3 seconds of immunity.",
+      "how": "At 7 Tranquility, each finished Meditate revives dead players and gives this to living ones. Each player can be revived that way once per stage. The buff itself only saves Seeker, who comes back automatically once per stage.",
       "expansion": "sots",
       "from": [
        "Seeker: 7 stacks of Tranquility"
@@ -1622,7 +1622,7 @@
        }
       ],
       "what": "Ready to save you when you drop below 25% health.",
-      "how": "You get a barrier and an aura that teleports enemies away and makes them bleed for 8 seconds. It then stays used up until the next stage. Avoid Blast Shower during the aura, because a bug ends it early.",
+      "how": "You get a barrier worth 60% of your health, and an aura that teleports enemies away and makes them bleed for 8 seconds. It then stays used up until the next stage. Avoid Blast Shower during the aura, because a bug ends it early.",
       "expansion": "sots",
       "items": [
        "unstable-transmitter"
@@ -2265,7 +2265,7 @@
        }
       ],
       "what": "Links to 5 allies and gives each 300 armor.",
-      "how": "Hitting linked allies charges a spike ball that flies at you after 10 hits. Attack the Twisted elite instead.",
+      "how": "Hitting linked allies charges a spike ball that flies at you after 10 hits. Attack the Twisted elite instead. It never links to other elites, so it has no such armor itself.",
       "expansion": "sots",
       "items": [
        "his-spiteful-boon",
