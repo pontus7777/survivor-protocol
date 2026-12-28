@@ -5,7 +5,7 @@ import Link from "next/link";
 import { useState } from "react";
 import { parseReport, ReportError, type ParsedReport } from "@/lib/run-report";
 import { submitRun, type SubmitResult } from "@/lib/submit-run";
-import type { ExpansionId } from "@/lib/types";
+import type { ExpansionId, MonsterLinks } from "@/lib/types";
 import { RunDetails, type RunItemInfo, type RunSurvivorInfo } from "./run-details";
 import { RunRow } from "./run-row";
 
@@ -25,9 +25,11 @@ const maxBytes = 2_000_000;
 export function RunUploader({
   items,
   survivors,
+  monsters,
 }: {
   items: (RunItemInfo & { expansion: ExpansionId })[];
   survivors: RunSurvivorInfo[];
+  monsters: MonsterLinks;
 }) {
   const [entries, setEntries] = useState<Entry[]>([]);
   const [errors, setErrors] = useState<{ file: string; message: string }[]>([]);
@@ -171,7 +173,7 @@ export function RunUploader({
                     <span className="hidden group-open:inline">Hide details</span>
                   </summary>
                   <div className="py-4">
-                    <RunDetails run={run} items={items} survivors={survivors} />
+                    <RunDetails run={run} items={items} survivors={survivors} monsters={monsters} />
                   </div>
                 </details>
               </li>

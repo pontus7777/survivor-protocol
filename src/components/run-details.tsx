@@ -1,8 +1,9 @@
 import Link from "next/link";
+import { Fragment } from "react";
 import { expansions, rarities, rarityIds } from "@/lib/game";
-import { artifacts, difficultyNames, endings, formatDate, formatTime, killerName, modeNames, outcomes } from "@/lib/runs";
-import type { Pickup, PlayerUpload, Run, RunItem } from "@/lib/runs";
-import type { Item, Survivor } from "@/lib/types";
+import { artifacts, difficultyNames, endings, formatDate, formatTime, killerName, modeNames, outcomes, threats } from "@/lib/runs";
+import type { Pickup, PlayerUpload, Run, RunItem, Threat } from "@/lib/runs";
+import type { Item, MonsterLinks, Survivor } from "@/lib/types";
 import { ItemArt } from "./item-art";
 import { SurvivorArt } from "./survivor-art";
 
@@ -14,10 +15,12 @@ export function RunDetails({
   run,
   items,
   survivors,
+  monsters,
 }: {
   run: Run;
   items: RunItemInfo[];
   survivors: RunSurvivorInfo[];
+  monsters: MonsterLinks;
 }) {
   const active = run.artifacts.map((id) => artifacts[id]).filter(Boolean);
   const facts = [
@@ -49,7 +52,7 @@ export function RunDetails({
         ))}
       </dl>
       {run.players.map((p) => (
-        <Player key={p.player_number} player={p} solo={run.players.length === 1} items={items} survivors={survivors} />
+        <Player key={p.player_number} player={p} solo={run.players.length === 1} items={items} survivors={survivors} monsters={monsters} />
       ))}
     </div>
   );
@@ -62,11 +65,13 @@ function Player({
   solo,
   items,
   survivors,
+  monsters,
 }: {
   player: PlayerUpload;
   solo: boolean;
   items: RunItemInfo[];
   survivors: RunSurvivorInfo[];
+  monsters: MonsterLinks;
 }) {
   const survivor = survivors.find((s) => s.slug === p.survivor_slug);
   const bySlug = new Map(items.map((i) => [i.slug, i]));
@@ -119,11 +124,94 @@ function Player({
         ))}
       </dl>
 
+      <Threats player={p} survivors={survivors} monsters={monsters} />
+
       <ItemRow title="Items at the end" items={known.filter((r) => r.quantity > 0)} count={(r) => r.quantity} info={bySlug} />
       <ItemRow title="Used up" items={known.filter((r) => r.used_up > 0)} count={(r) => r.used_up} info={bySlug} />
 
       {pickups.length > 0 && <Pickups pickups={pickups} info={bySlug} />}
     </section>
+  );
+}
+
+const shownThreats = 5;
+
+function Threats({
+  player,
+  survivors,
+  monsters,
+}: {
+  player: PlayerUpload;
+  survivors: RunSurvivorInfo[];
+  monsters: MonsterLinks;
+}) {
+  const all = threats(player, survivors, monsters);
+  if (!all.length) return null;
+  const shown = all.filter((t, n) => n < shownThreats || t.killer);
+  const rest = all.filter((t) => !shown.includes(t));
+  const known = all.reduce((sum, t) => sum + t.damage, 0);
+  const total = Math.max(player.damage_taken ?? 0, known);
+  const percent = (damage: number) => {
+    const share = (100 * damage) / total;
+    return share < 1 ? "Under 1%" : `${Math.round(share)}%`;
+  };
+
+  return (
+    <>
+      <h3 className="mt-6 mb-3 text-2xl">What hurt most, and what to do about it</h3>
+      <ol className="grid gap-x-8 gap-y-5 lg:grid-cols-2">
+        {shown.map((t) => (
+          <li key={t.name}>
+            <div className="flex items-baseline justify-between gap-4 text-lg">
+              <span className="font-medium">
+                <ThreatName threat={t} />
+                {t.killer && <span className="ml-2 font-label text-base" style={{ color: outcomes.loss.color }}>Final blow</span>}
+              </span>
+              {t.damage > 0 && (
+                <span className="shrink-0 tabular-nums">
+                  {whole(t.damage)} <span className="text-mute">({percent(t.damage)})</span>
+                </span>
+              )}
+            </div>
+            {t.damage > 0 && (
+              <div className="mt-1 h-1.5 bg-line" aria-hidden>
+                <div className="h-full bg-ember" style={{ width: `${(100 * t.damage) / total}%` }} />
+              </div>
+            )}
+            {t.tip && <p className="mt-2 max-w-prose text-mute">{t.tip}</p>}
+          </li>
+        ))}
+      </ol>
+      {rest.length > 0 && (
+        <details className="mt-4">
+          <summary className="cursor-pointer text-lg hover:text-ember">
+            {rest.length} more, {whole(rest.reduce((sum, t) => sum + t.damage, 0))} damage together
+          </summary>
+          <p className="mt-2 max-w-prose text-mute">
+            {rest.map((t, n) => (
+              <Fragment key={t.name}>
+                {n > 0 && ", "}
+                <ThreatName threat={t} /> {whole(t.damage)}
+              </Fragment>
+            ))}
+          </p>
+        </details>
+      )}
+      {known < total && known > 0 && (
+        <p className="mt-4 text-mute">
+          The game didn&apos;t record what caused the other {whole(total - known)} ({percent(total - known)}) of the damage taken.
+        </p>
+      )}
+    </>
+  );
+}
+
+function ThreatName({ threat: { name, page } }: { threat: Threat }) {
+  if (!page) return name;
+  return (
+    <Link href={`/monsters/${page.slug}`} className="text-ink underline decoration-line underline-offset-4 hover:text-ember">
+      {name}
+    </Link>
   );
 }
 

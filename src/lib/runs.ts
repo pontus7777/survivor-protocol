@@ -1,5 +1,6 @@
+import enemyTips from "@/data/enemy-tips.json";
 import gameIds from "@/data/game-ids.json";
-import type { ExpansionId } from "./types";
+import type { ExpansionId, MonsterLinks } from "./types";
 
 export type Outcome = "win" | "loss" | "obliterated" | "other";
 export type GameMode = "classic" | "eclipse" | "simulacrum" | "prismatic-trials";
@@ -58,9 +59,17 @@ export interface Pickup {
   stage: number | null;
 }
 
+/** Damage a player took from one kind of enemy, or from themselves or an ally. */
+export interface DamageSource {
+  /** The game's own name, like killer. */
+  source: string;
+  damage: number;
+}
+
 export interface PlayerUpload extends PlayerStats {
   items: RunItem[];
   pickups: Pickup[];
+  damage_sources: DamageSource[];
 }
 
 /** A run as the pages show it. An uploaded report has these before it is sent, too. */
@@ -126,6 +135,9 @@ export const artifacts: Record<string, string> = {
 const monsters: Record<string, string> = gameIds.monsters;
 const survivorIds: Record<string, string> = gameIds.survivors;
 
+const tips: Record<string, string | undefined> = enemyTips;
+const selfTip = "Usually from their own abilities or items.";
+
 /** A readable name for what killed a player. */
 export function killerName(killer: string, survivors: { slug: string; name: string }[]) {
   return (
@@ -134,6 +146,43 @@ export function killerName(killer: string, survivors: { slug: string; name: stri
     // Not in the list yet: "FrostDragonBody" becomes "Frost Dragon".
     killer.replace(/Body$/, "").replace(/([a-z])([A-Z0-9])/g, "$1 $2")
   );
+}
+
+export interface Threat {
+  name: string;
+  damage: number;
+  /** Dealt the final blow. */
+  killer: boolean;
+  tip?: string;
+  /** Its own page, for monsters that have one. */
+  page?: MonsterLinks[string];
+}
+
+/** What hurt a player, most damage first. Several forms of one enemy count together. */
+export function threats(
+  player: PlayerUpload,
+  survivors: { slug: string; name: string }[],
+  pages: MonsterLinks,
+): Threat[] {
+  const found = new Map<string, Threat>();
+  const add = (source: string, damage: number, killer: boolean) => {
+    const own = survivorIds[source] === player.survivor_slug;
+    const name = own ? "Themselves" : killerName(source, survivors);
+    const monster = !own && source in monsters;
+    const threat = found.get(name) ?? {
+      name,
+      damage: 0,
+      killer: false,
+      tip: own ? selfTip : monster ? tips[name] : undefined,
+      page: monster ? (pages[source] ?? pages[name]) : undefined,
+    };
+    threat.damage += damage;
+    threat.killer ||= killer;
+    found.set(name, threat);
+  };
+  for (const { source, damage } of player.damage_sources) add(source, damage, false);
+  if (player.died && player.killer) add(player.killer, 0, true);
+  return [...found.values()].sort((a, b) => b.damage - a.damage);
 }
 
 export function formatTime(seconds: number) {
