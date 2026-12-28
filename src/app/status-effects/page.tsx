@@ -54,7 +54,7 @@ export default async function StatusEffectsPage() {
         <h2 id="rules" className="mb-4 text-3xl">
           Six rules that explain most of it
         </h2>
-        <dl className="grid gap-x-10 gap-y-5 border-t border-line pt-5 sm:grid-cols-2 lg:grid-cols-3">
+        <dl className="grid gap-x-10 gap-y-5 sm:grid-cols-2 lg:grid-cols-3">
           {rules.map(([rule, why]) => (
             <div key={rule}>
               <dt className="font-label text-xl font-medium">{rule}</dt>
@@ -66,20 +66,22 @@ export default async function StatusEffectsPage() {
 
       <EffectBrowser sections={effectSections} items={items} />
 
-      <section aria-labelledby="could-be-wrong" className="mt-16">
-        <h2 id="could-be-wrong" className="scroll-mt-4 text-4xl">
-          Could be wrong
-        </h2>
-        <p className="mt-2 mb-5 max-w-prose text-mute">
-          We aren&apos;t sure about these details. The wikis disagree, or don&apos;t say, and we
-          haven&apos;t tested them in the game.
-        </p>
-        <ul className="border-t border-line">
+      <section aria-labelledby="could-be-wrong" className="mt-20">
+        <div className="mb-4 bg-raised px-5 py-6 sm:px-6">
+          <h2 id="could-be-wrong" className="scroll-mt-10 text-5xl text-ember">
+            Could be wrong
+          </h2>
+          <p className="mt-2 max-w-prose">
+            We aren&apos;t sure about these details. The wikis disagree, or don&apos;t say, and we
+            haven&apos;t tested them in the game.
+          </p>
+        </div>
+        <ul className="space-y-3">
           {effectDoubts.map((d) => {
             const effect = effects.find((e) => e.id === d.effect);
             return (
               effect && (
-                <li key={d.effect} className="grid gap-x-6 gap-y-1 border-b border-line py-4 md:grid-cols-[16rem_1fr]">
+                <li key={d.effect} className="grid gap-x-6 gap-y-1 bg-panel p-4 sm:p-5 md:grid-cols-[16rem_1fr]">
                   <a href={`#${effect.id}`} className="flex items-center gap-3 self-start font-display text-2xl hover:text-ember">
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img src={effect.icons[0].image} alt="" loading="lazy" className="size-9 object-contain" />
