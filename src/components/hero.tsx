@@ -2,6 +2,7 @@
 
 import { ChevronDown, Pause, Play } from "lucide-react";
 import { useEffect, useRef, useState } from "react";
+import { openSearch } from "./site-search";
 
 /** Shots in public/hero/flyover-*.mp4, by the second each one starts. Update these with the video. */
 const shots = [
@@ -13,7 +14,7 @@ const shots = [
   { at: 23.9, name: "Sky Meadow" },
 ];
 
-export function Hero({ itemCount }: { itemCount: number }) {
+export function Hero() {
   const video = useRef<HTMLVideoElement>(null);
   const stopped = useRef(false);
   const [playing, setPlaying] = useState(false);
@@ -76,18 +77,14 @@ export function Hero({ itemCount }: { itemCount: number }) {
         <div className="mt-3 flex flex-wrap items-end justify-between gap-x-12 gap-y-8">
           <div className="w-full max-w-lg">
             <p className="text-lg text-balance text-shadow-md">
-              Look up any item or survivor, including all four expansions.
+              Look up any item, survivor, monster or stage, including all four expansions.
             </p>
-            <form action="/items" className="mt-5 flex">
-              <input
-                type="search"
-                name="q"
-                aria-label="Search items"
-                placeholder={`Search ${itemCount} items`}
-                className="h-12 min-w-0 grow border border-mute bg-coal/90 px-4 text-lg placeholder:text-mute"
-              />
-              <button className="btn">Search</button>
-            </form>
+            <button type="button" onClick={openSearch} className="group mt-5 flex w-full text-left">
+              <span className="flex h-12 min-w-0 grow items-center border border-mute bg-coal/90 px-4 text-lg text-mute group-hover:border-ink">
+                <span className="truncate">Items, monsters, stages…</span>
+              </span>
+              <span className="btn">Search</span>
+            </button>
           </div>
           <div className="flex items-center gap-4">
             <p key={stage} className="stage-name font-display text-3xl leading-none text-shadow-md">

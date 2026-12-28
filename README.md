@@ -36,11 +36,11 @@ See which items make each other better, which get in the way, and why.
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://survivor-protocol.vercel.app/mechanics"><img src="public/items/soldiers-syringe.webp" height="64" alt=""><br><b>Mechanics</b></a><br>
+<a href="https://survivor-protocol.vercel.app/mechanics"><img src="public/items/soldiers-syringe.webp" height="64" alt=""><br><b>Stacking calculator</b></a><br>
 Calculate what one more copy of an item gives you, and when to stop stacking.
 </td>
 <td width="50%" align="center" valign="top">
-<a href="https://survivor-protocol.vercel.app/environments"><img src="public/environments/small/titanic-plains.webp" height="64" alt=""><br><b>Environments</b></a><br>
+<a href="https://survivor-protocol.vercel.app/environments"><img src="public/environments/small/titanic-plains.webp" height="64" alt=""><br><b>Stages</b></a><br>
 Find every way into a stage, its Newt Altars, secrets and monsters.
 </td>
 </tr>

@@ -16,7 +16,7 @@ export default async function MechanicsPage() {
   const items = (await getItems()).filter((i) => i.stats.some(hasCurve) || hasSynergy(i.slug));
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
-      <PageTitle title="Mechanics">
+      <PageTitle title="Stacking calculator">
         See what one more copy of an item really gives you, when to stop taking more, and which items go well with it.
       </PageTitle>
       {items.length > 0 && (

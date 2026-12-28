@@ -15,7 +15,7 @@ import { expansionIds, expansions, rarities } from "@/lib/game";
 import type { ExpansionId, Item } from "@/lib/types";
 import { ExpansionLabel } from "./expansion-legend";
 import { ItemArt } from "./item-art";
-import { fold } from "./item-browser";
+import { fold } from "@/lib/fold";
 
 export type EffectItem = Pick<Item, "slug" | "name" | "image" | "rarity">;
 
