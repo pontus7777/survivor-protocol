@@ -49,6 +49,8 @@ The site then reads items and survivors from the database. Changes there show up
 | `src/data/game-ids.json` | The game's internal names for items, survivors and monsters, used to read run reports. Add new ones after a game update. |
 | `src/lib/run-report.ts` | Reads a run report file in the visitor's browser |
 | `src/lib/runs.ts` | What a stored run holds, and the names of endings and artifacts |
+| `src/lib/stats.ts` | How personal and community stats are counted, and how many runs a ranking needs |
+| `src/lib/saved-runs.ts` | Keeps a visitor's own runs in their browser for their stats |
 | `src/lib/stacking.ts` | Stacking formulas behind the calculators |
 | `src/lib/stack-value.ts` | How many copies of an item are worth taking, and the rule behind it |
 | `src/lib/seo.ts` | Item page titles and descriptions for search engines |

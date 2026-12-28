@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { PageTitle } from "@/components/page-title";
 import { RunRow } from "@/components/run-row";
+import { RunTabs } from "@/components/run-tabs";
 import { RunUploader } from "@/components/run-uploader";
 import { getItems, getSurvivors } from "@/lib/data";
 import { monsterLinks } from "@/lib/monsters";
@@ -30,6 +31,7 @@ export default async function RunsPage() {
   const survivorInfo = survivors.map(({ slug, name, expansion, image }) => ({ slug, name, expansion, image }));
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <RunTabs current="/runs" />
       <PageTitle title="Upload your runs">
         Risk of Rain 2 saves a report of your recent runs. Drop them here and each one gets its own page to share. No
         mod, account or typing needed.
