@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import { EffectBrowser } from "@/components/effect-browser";
 import { PageTitle } from "@/components/page-title";
 import { getItems } from "@/lib/data";
-import { effectSections } from "@/lib/effects";
+import { effectDoubts, effectSections } from "@/lib/effects";
 import { wikiUrl } from "@/lib/game";
 
 export const metadata: Metadata = {
@@ -39,7 +39,8 @@ const rules = [
 ];
 
 export default async function StatusEffectsPage() {
-  const used = new Set(effectSections.flatMap((s) => s.groups.flatMap((g) => g.effects.flatMap((e) => e.items ?? []))));
+  const effects = effectSections.flatMap((s) => s.groups.flatMap((g) => g.effects));
+  const used = new Set(effects.flatMap((e) => e.items ?? []));
   const items = (await getItems())
     .filter((i) => used.has(i.slug))
     .map(({ slug, name, image, rarity }) => ({ slug, name, image, rarity }));
@@ -64,6 +65,36 @@ export default async function StatusEffectsPage() {
       </section>
 
       <EffectBrowser sections={effectSections} items={items} />
+
+      <section aria-labelledby="could-be-wrong" className="mt-16">
+        <h2 id="could-be-wrong" className="scroll-mt-4 text-4xl">
+          Could be wrong
+        </h2>
+        <p className="mt-2 mb-5 max-w-prose text-mute">
+          We aren&apos;t sure about these details. The wiki disagrees with itself, or doesn&apos;t say, and we
+          haven&apos;t tested them in the game.
+        </p>
+        <ul className="border-t border-line">
+          {effectDoubts.map((d) => {
+            const effect = effects.find((e) => e.id === d.effect);
+            return (
+              effect && (
+                <li key={d.effect} className="grid gap-x-6 gap-y-1 border-b border-line py-4 md:grid-cols-[16rem_1fr]">
+                  <a href={`#${effect.id}`} className="flex items-center gap-3 self-start font-display text-2xl hover:text-ember">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img src={effect.icons[0].image} alt="" loading="lazy" className="size-9 object-contain" />
+                    {effect.name}
+                  </a>
+                  <div className="max-w-prose">
+                    <h3 className="font-label text-xl leading-snug font-medium">{d.question}</h3>
+                    <p className="mt-1 text-ink/80">{d.why}</p>
+                  </div>
+                </li>
+              )
+            );
+          })}
+        </ul>
+      </section>
 
       <p className="mt-10 text-mute">
         Numbers and icons from the{" "}

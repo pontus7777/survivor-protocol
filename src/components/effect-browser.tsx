@@ -8,6 +8,7 @@ import {
   effectKindIds,
   effectKinds,
   type EffectSection,
+  effectDoubts,
   type StatusEffect,
 } from "@/lib/effects";
 import { expansionIds, expansions, rarities } from "@/lib/game";
@@ -159,6 +160,9 @@ function GroupIndex({ sections }: { sections: EffectSection[] }) {
           </ul>
         </div>
       ))}
+      <a href="#could-be-wrong" className="block font-display text-xl hover:text-ember">
+        Could be wrong
+      </a>
     </nav>
   );
 }
@@ -226,6 +230,11 @@ function Effect({ effect, items }: { effect: StatusEffect; items: EffectItem[] }
         )}
         <p className="mt-2.5 font-medium">{what}</p>
         <p className="mt-1.5 text-ink/80">{how}</p>
+        {effectDoubts.some((d) => d.effect === id) && (
+          <a href="#could-be-wrong" className="mt-2 inline-block text-ember underline underline-offset-4">
+            We&apos;re not sure about one detail
+          </a>
+        )}
         {(from || items.length > 0) && (
           <div className="mt-3">
             <h5 className="sr-only">Comes from</h5>

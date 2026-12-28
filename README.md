@@ -34,6 +34,7 @@ The site then reads items and survivors from the database. Changes there show up
 | `src/data` | Item and survivor data. After an edit, run `npm run db:seed-file` to update the seed. |
 | `src/data/synergies.json` | Which items help or hurt each other, grouped by game mechanic, with a reason for each |
 | `src/data/status-effects.json` | Buffs and debuffs, grouped by what causes them, with how each one behaves |
+| `src/data/status-effect-doubts.json` | Details about those effects that could be wrong, and why |
 | `src/data/survivor-details.json` | Survivor skills, skins and unlocks. Not in the database yet. |
 | `public/items`, `public/survivors` | Icons, named by slug. `public/survivors/full` has the character select pictures. |
 | `public/effects` | Buff and debuff icons |
