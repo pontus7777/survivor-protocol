@@ -14,7 +14,8 @@ export function SurvivorSelect({ survivors }: { survivors: Survivor[] }) {
   return <Select key={initial} survivors={survivors} initial={initial} />;
 }
 
-function Select({ survivors, initial }: { survivors: Survivor[]; initial: string | null }) {
+/** Also used on its own as the loading state, which is the version search engines read. */
+export function Select({ survivors, initial = null }: { survivors: Survivor[]; initial?: string | null }) {
   const [slug, setSlug] = useState(initial);
   const [level, setLevel] = useState(1);
   const selected = survivors.find((s) => s.slug === slug) ?? survivors[0];

@@ -1,8 +1,10 @@
-/** The site name lives here and nowhere else. Change it once to rebrand. */
+/** The site name and address live here and nowhere else. Change them once to rebrand or move. */
 export const site = {
   name: "Survivor Protocol",
+  /** No slash at the end. Page links, the sitemap and link previews are built from this. */
+  url: "https://survivor-protocol.vercel.app",
   description:
-    "A community database for Risk of Rain 2: every item, every survivor, and rankings built from real runs.",
+    "Look up every item, piece of equipment and survivor in Risk of Rain 2 (RoR2), with stats, stacking numbers and all four expansions.",
   nav: [
     { href: "/", label: "Dashboard" },
     { href: "/items", label: "Items" },

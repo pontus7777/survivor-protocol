@@ -2,9 +2,11 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ItemArt } from "@/components/item-art";
+import { ItemDescription } from "@/components/item-description";
 import { StackCalculator } from "@/components/stack-calculator";
 import { getItem, getItems } from "@/lib/data";
 import { categories, expansions, rarities, wikiUrl } from "@/lib/game";
+import { itemDescription, itemTitle } from "@/lib/seo";
 import { formatValue, hasCurve, stackTypes, valueAt } from "@/lib/stacking";
 
 const samples = [1, 2, 5, 10];
@@ -15,7 +17,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/items/[slug]">): Promise<Metadata> {
   const item = await getItem((await params).slug);
-  return item ? { title: item.name, description: item.description ?? undefined } : {};
+  return item ? { title: itemTitle(item), description: itemDescription(item) } : {};
 }
 
 export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
@@ -65,9 +67,11 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
       <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <section>
           <h2 className="mb-3 text-3xl">What it does</h2>
-          <p className="max-w-prose text-lg whitespace-pre-line">
-            {item.description ?? "We don't have the effect for this one yet."}
-          </p>
+          {item.description ? (
+            <ItemDescription item={item} legend className="max-w-prose text-lg" />
+          ) : (
+            <p className="text-lg">We don&apos;t have the effect for this one yet.</p>
+          )}
           <Related label="Replaces" items={replaces} />
           <Related label="Turned into" items={replacedBy} />
         </section>
