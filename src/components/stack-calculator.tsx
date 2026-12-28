@@ -10,7 +10,7 @@ const MAX = 20;
 const counts = Array.from({ length: MAX }, (_, i) => i + 1);
 
 /**
- * How many copies are worth it, and one slider for every stat that has a stacking formula.
+ * When to stop taking more, and one slider for every stat that has a stacking formula.
  * Set --tier on a parent for the bar color. The count stays when the item changes, so items can be compared at the same number of copies.
  */
 export function StackCalculator({ item }: { item: Item }) {
@@ -38,7 +38,7 @@ export function StackCalculator({ item }: { item: Item }) {
       </label>
       <div className="mt-4 grid gap-x-10 gap-y-8 md:grid-cols-2">
         {usable.map((stat) => (
-          <StatChart key={stat.label} stat={stat} copies={copies} best={value?.capOnly ? undefined : value?.copies} onPick={setCopies} />
+          <StatChart key={stat.label} stat={stat} copies={copies} best={value?.stop || undefined} onPick={setCopies} />
         ))}
       </div>
     </div>
@@ -95,7 +95,7 @@ function StatChart({
       </div>
       <div aria-hidden className="mt-1 flex justify-between font-label text-mute">
         <span>1 copy</span>
-        {best < MAX && <span>Darker bars are past the best value</span>}
+        {best < MAX && <span>Darker bars are past where we stop</span>}
         <span>{MAX} copies</span>
       </div>
       <p className="mt-2 text-mute">{stackTypes[stat.stack].plain}</p>
