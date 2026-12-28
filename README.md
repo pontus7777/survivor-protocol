@@ -27,7 +27,7 @@ Pick one of 21 on a screen like the game's, with stats, skills, skins, unlocks a
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/runs"><img src="public/items/delicate-watch.webp" height="64" alt=""><br><b>Runs</b></a><br>
-Upload the run reports the game saves on your PC and share a page for each. No mod or account needed.
+Upload the run reports the game saves on your PC to share each run and see your win rates and what kills you most. No mod or account needed.
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/synergies"><img src="public/artifacts/kin.webp" height="64" alt=""><br><b>Synergies</b></a><br>
