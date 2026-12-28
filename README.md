@@ -33,6 +33,7 @@ The site then reads items and survivors from the database. Changes there show up
 | `src/config/site.ts` | Site name and navigation. Rename the site here. |
 | `src/data` | Item and survivor data. After an edit, run `npm run db:seed-file` to update the seed. |
 | `public/items`, `public/survivors` | Icons, named by slug |
+| `public/hero` | Front page background video, in two sizes, and its still. The stage names and their times are in `src/components/hero.tsx`. |
 | `src/lib/stacking.ts` | Stacking formulas behind the calculators |
 | `src/lib/game.ts` | Rarity colors, expansions and stat formulas |
 | `src/components` | Page sections and interface parts |
@@ -48,5 +49,8 @@ The icons are the game's artwork and belong to its owners. An item without one f
 [Lucide](https://lucide.dev) symbol. [2K's policy](https://support.2k.com/hc/articles/201335153) says it
 generally doesn't object to non-commercial fan use, which rules out ads, paid memberships and
 merchandise. Keep the site free and ad-free while it uses this artwork.
+
+The front page video is a camera move through still images of the game from the wiki, including the
+publisher's store screenshots. No player's recording is used in it.
 
 This is an unofficial fan project, not affiliated with Gearbox, 2K or Hopoo Games.

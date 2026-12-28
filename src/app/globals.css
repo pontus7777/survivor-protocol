@@ -123,13 +123,15 @@
   }
 }
 
-@keyframes rain {
-  to {
-    transform: translate(-40px, 160px);
+/* The hero's stage name arrives the way the game announces a new stage. */
+@keyframes stage-name {
+  from {
+    opacity: 0;
+    letter-spacing: 0.12em;
   }
 }
 @media (prefers-reduced-motion: no-preference) {
-  .rain {
-    animation: rain 0.9s linear infinite;
+  .stage-name {
+    animation: stage-name 0.9s ease-out;
   }
 }
