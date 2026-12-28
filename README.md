@@ -32,6 +32,7 @@ The site then reads items and survivors from the database. Changes there show up
 | --- | --- |
 | `src/config/site.ts` | Site name and navigation. Rename the site here. |
 | `src/data` | Item and survivor data. After an edit, run `npm run db:seed-file` to update the seed. |
+| `src/data/synergies.json` | Which items help or hurt each other, grouped by game mechanic, with a reason for each |
 | `public/items`, `public/survivors` | Icons, named by slug |
 | `src/lib/stacking.ts` | Stacking formulas behind the calculators |
 | `src/lib/game.ts` | Rarity colors, expansions and stat formulas |

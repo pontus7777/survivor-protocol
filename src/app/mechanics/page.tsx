@@ -1,17 +1,29 @@
 import type { Metadata } from "next";
+import { Suspense } from "react";
 import { PageTitle } from "@/components/page-title";
-import { StackLab } from "@/components/stack-lab";
+import { Lab, StackLab } from "@/components/stack-lab";
 import { getItems } from "@/lib/data";
 import { hasCurve, stackTypes } from "@/lib/stacking";
+import { hasSynergy } from "@/lib/synergies";
 
 export const metadata: Metadata = { title: "Mechanics" };
 
 export default async function MechanicsPage() {
-  const items = (await getItems()).filter((i) => i.stats.some(hasCurve));
+  const items = (await getItems()).filter((i) => i.stats.some(hasCurve) || hasSynergy(i.slug));
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
-      <PageTitle title="Mechanics">See what one more copy of an item really gives you.</PageTitle>
-      {items.length > 0 && <StackLab items={items} />}
+      <PageTitle title="Mechanics">
+        See what one more copy of an item really gives you, and which items go well with it.
+      </PageTitle>
+      {items.length > 0 && (
+        <Suspense fallback={<Lab items={items} slug={null} />}>
+          <StackLab items={items} />
+        </Suspense>
+      )}
+      <p className="mt-4 text-mute">
+        Synergies come from how the items work in the game, according to the Risk of Rain 2 Wiki. They aren&apos;t
+        based on win rates.
+      </p>
 
       <h2 className="mt-14 mb-3 text-4xl">How items stack</h2>
       <dl className="border-t border-line">
