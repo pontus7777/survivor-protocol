@@ -76,7 +76,13 @@ export interface StackValue {
   /** Limits come from the game, calculated counts from our rule, and suggested ones are our own judgment. */
   source: "limit" | "calculated" | "suggested";
   /** What the first copy and the last good one each improve, in percent. */
-  gain?: { first: number; last: number; to: string };
+  gain?: {
+    first: number;
+    last: number;
+    to: string;
+    /** What you have at the stop, if you have 100 without the item. */
+    total: number;
+  };
   /** The copy count where the item stops doing more. */
   cap?: number;
   why: string;
@@ -119,14 +125,16 @@ export function stackValue(item: Item, attack = plainAttack): StackValue | null 
   // The largest n where improves(n) is still at least the bar. The first copy always counts.
   const worth = Math.max(1, Math.floor(1 + 100 / least - 1 / each + 1e-9));
   const stop = Math.min(worth, cap ?? worth);
-  const result = { stop, cap, gain: { first: improves(1), last: improves(stop), to: gain.to } };
+  const total = Math.round(100 + 100 * each * stop);
+  const result = { stop, cap, gain: { first: improves(1), last: improves(stop), to: gain.to, total } };
   if (stop === cap) return { ...result, source: "limit", why: lastOne(cap) };
   const next = formatValue(improves(stop + 1), "%");
+  const nextTotal = formatValue(Math.round(100 + 100 * each * (stop + 1)));
   return {
     ...result,
     source: "calculated",
     why:
-      `Copy ${stop + 1} would only add ${next}, and we stop below ${least}%` +
+      `One more would make it ${nextTotal}, which is only ${next} better. We stop below ${least}%` +
       (gain.when ? `, because it only helps ${gain.when}.` : ` for ${rarity} items.`),
   };
 }

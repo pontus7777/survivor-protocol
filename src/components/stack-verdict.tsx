@@ -2,8 +2,6 @@ import Link from "next/link";
 import { formatValue } from "@/lib/stacking";
 import type { StackValue } from "@/lib/stack-value";
 
-const percent = (n: number) => formatValue(n, "%");
-
 /** The answer in a few words, such as "Stop at 5 copies". */
 export function stopLabel(stop: StackValue["stop"]) {
   if (stop === null) return "No need to stop";
@@ -20,14 +18,8 @@ export function StackVerdict({ value, note }: { value: StackValue | null; note?:
       <h3 className="text-2xl">{value ? stopLabel(value.stop) : "When to stop"}</h3>
       {value && (
         <p className="mt-1.5 max-w-prose">
-          {gain && (
-            <>
-              The first copy gives +{percent(gain.first)} {gain.to}.{" "}
-              {value.stop !== null &&
-                value.stop > 1 &&
-                `Copy ${value.stop} adds ${percent(gain.last)} to what you have with ${value.stop - 1}. `}
-            </>
-          )}
+          {gain &&
+            `Say your ${gain.to} is 100 without this item. With ${value.stop === 1 ? "1 copy" : `${value.stop} copies`}, it's ${formatValue(gain.total)}. `}
           {value.why}
         </p>
       )}

@@ -98,7 +98,9 @@ function StatChart({
         {best < MAX && <span>Darker bars are past where we stop</span>}
         <span>{MAX} copies</span>
       </div>
-      <p className="mt-2 text-mute">{stackTypes[stat.stack].plain}</p>
+      <p className="mt-2 text-mute">
+        <b className="font-medium text-ink">{stackTypes[stat.stack].name}.</b> {stackTypes[stat.stack].plain}
+      </p>
     </figure>
   );
 }

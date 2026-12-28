@@ -5,6 +5,7 @@ import { ItemArt } from "@/components/item-art";
 import { ItemDescription } from "@/components/item-description";
 import { ItemSynergies } from "@/components/item-synergies";
 import { StackCalculator } from "@/components/stack-calculator";
+import { StackTypes } from "@/components/stack-types";
 import { StackVerdict } from "@/components/stack-verdict";
 import { SurvivorArt } from "@/components/survivor-art";
 import { recommendedOn } from "@/lib/best-items";
@@ -85,7 +86,7 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
         </div>
       </header>
 
-      <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="mt-10 grid grid-cols-1 gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <section>
           <h2 className="mb-3 text-3xl">What it does</h2>
           {item.description ? (
@@ -99,7 +100,8 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
 
         {(item.stats.length > 0 || item.stacking || item.softCap) && (
           <section>
-            <h2 className="mb-3 text-3xl">Stacking</h2>
+            <h2 className="mb-3 text-3xl">How it stacks</h2>
+            <StackTypes stats={item.stats} />
             {item.stats.length > 0 && (
               <div className="overflow-x-auto">
                 <table className="w-full text-left">
