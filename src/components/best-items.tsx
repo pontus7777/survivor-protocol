@@ -1,5 +1,5 @@
 import Link from "next/link";
-import { bestItems, recommendations } from "@/lib/best-items";
+import { bestItems, purposes, recommendations } from "@/lib/best-items";
 import { expansions, rarities } from "@/lib/game";
 import { chestPrice, type StackValue } from "@/lib/stack-value";
 import { formatValue } from "@/lib/stacking";
@@ -10,11 +10,16 @@ import { ItemArt } from "./item-art";
 export function BestItems({ survivor, items }: { survivor: Survivor; items: Item[] }) {
   const picks = recommendations(survivor.slug, items);
   if (!picks.length) return null;
-  const { attack, avoid = [] } = bestItems[survivor.slug];
-  const careful = avoid.flatMap(({ item: slug, why }) => {
-    const item = items.find((i) => i.slug === slug);
-    return item ? [{ item, why }] : [];
-  });
+  const { attack, more, avoid, unsure = [] } = bestItems[survivor.slug];
+  const topNames = picks.map((p) => p.item.name);
+  const withItems = (notes: { item: string; why: string }[]): Entry[] =>
+    notes.flatMap(({ item: slug, why }) => {
+      const item = items.find((i) => i.slug === slug);
+      return item ? [{ item, why }] : [];
+    });
+  /** Void items worth taking can cost you a top pick, so say which. */
+  const withLosses = (entries: Entry[]) =>
+    entries.map((e) => ({ ...e, replaces: e.item.corrupts.filter((name) => topNames.includes(name)) }));
   return (
     <section id="best-items" className="scroll-mt-6">
       <h2 className="text-4xl">Best items for {survivor.name}</h2>
@@ -49,30 +54,6 @@ export function BestItems({ survivor, items }: { survivor: Survivor; items: Item
           </li>
         ))}
       </ol>
-      {careful.length > 0 && (
-        <div className="mt-6">
-          <h3 className="text-2xl">Be careful with</h3>
-          <ul className="mt-3 grid gap-x-10 gap-y-4 md:grid-cols-2">
-            {careful.map(({ item, why }) => (
-              <li
-                key={item.slug}
-                className="flex gap-3"
-                style={{ "--tier": rarities[item.rarity].color } as React.CSSProperties}
-              >
-                <span className="tile size-12 shrink-0">
-                  <ItemArt item={item} />
-                </span>
-                <p>
-                  <Link href={`/items/${item.slug}`} prefetch={false} className="font-medium text-(--tier) hover:underline">
-                    {item.name}
-                  </Link>
-                  <span className="block">{why}</span>
-                </p>
-              </li>
-            ))}
-          </ul>
-        </div>
-      )}
       <p className="mt-6 max-w-prose text-mute">
         <b className="font-medium text-ink">Calculated</b> counts stop at the last copy that gives at least half of
         what the first one gave. They look at one item at a time and use {attack.name}
@@ -84,7 +65,68 @@ export function BestItems({ survivor, items }: { survivor: Survivor; items: Item
           How we work out when to stop
         </Link>
       </p>
+
+      <h3 className="mt-14 text-3xl">Also good</h3>
+      <p className="mt-2 max-w-prose text-mute">
+        Worth taking when you find them. These aren&apos;t ranked, but they suit {survivor.name} too.
+      </p>
+      <div className="mt-5 grid gap-x-10 gap-y-8 lg:grid-cols-3">
+        {(Object.keys(purposes) as (keyof typeof purposes)[]).map((id) => (
+          <div key={id}>
+            <h4 className="mb-3 font-label text-xl font-medium">{purposes[id]}</h4>
+            <Entries entries={withLosses(withItems(more[id]))} />
+          </div>
+        ))}
+      </div>
+
+      <div className="mt-12 bg-panel p-5 sm:p-6">
+        <h3 className="text-3xl">Not worth it</h3>
+        <p className="mt-2 mb-5 max-w-prose text-mute">
+          These do little for {survivor.name} or get in the way, even if they are good on others.
+        </p>
+        <Entries entries={withItems(avoid)} className="md:grid-cols-2" />
+      </div>
+
+      {unsure.length > 0 && (
+        <div className="mt-3 bg-panel p-5 sm:p-6">
+          <h3 className="text-3xl">Could be wrong</h3>
+          <p className="mt-2 mb-5 max-w-prose text-mute">We couldn&apos;t confirm how well this works.</p>
+          <Entries entries={withItems(unsure)} className="md:grid-cols-2" />
+        </div>
+      )}
     </section>
+  );
+}
+
+interface Entry {
+  item: Item;
+  why: string;
+  /** Names of top picks this item would turn into copies of itself. */
+  replaces?: string[];
+}
+
+function Entries({ entries, className = "" }: { entries: Entry[]; className?: string }) {
+  return (
+    <ul className={`grid gap-x-10 gap-y-4 ${className}`}>
+      {entries.map(({ item, why, replaces = [] }) => (
+        <li
+          key={item.slug}
+          className="flex gap-3"
+          style={{ "--tier": rarities[item.rarity].color } as React.CSSProperties}
+        >
+          <Link href={`/items/${item.slug}`} prefetch={false} tabIndex={-1} aria-hidden className="tile size-12 shrink-0">
+            <ItemArt item={item} />
+          </Link>
+          <div className="min-w-0">
+            <Link href={`/items/${item.slug}`} prefetch={false} className="font-medium text-(--tier) hover:underline">
+              {item.name}
+            </Link>
+            <p>{why}</p>
+            {replaces.length > 0 && <p className="text-mute">Replaces your {replaces.join(" and ")}.</p>}
+          </div>
+        </li>
+      ))}
+    </ul>
   );
 }
 
