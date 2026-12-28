@@ -20,6 +20,7 @@ import { fallbackIcon as Box, interactableIcons } from "./interactable-icons";
 import { ItemArt } from "./item-art";
 import { ItemBar, type Section } from "./item-bar";
 import { PriceCalculator } from "./price-calculator";
+import { WikiLink } from "./wiki-link";
 
 type ShownItem = Pick<Item, "slug" | "name" | "image" | "rarity">;
 
@@ -190,7 +191,7 @@ export function InteractableBrowser({
 }
 
 function Card({
-  entry: { id, name, icon, image, rarity, expansion, gold: prices, cost, gives, pay, what, chances, table, stages, from },
+  entry: { id, name, wiki, icon, image, rarity, expansion, gold: prices, cost, gives, pay, what, chances, table, stages, from },
   notes,
   items,
   stageNames,
@@ -249,6 +250,7 @@ function Card({
             </p>
           )}
         </div>
+        <WikiLink name={name} page={wiki} />
       </div>
       <p className="mt-3">{what}</p>
       {chances?.map((c, i) => (

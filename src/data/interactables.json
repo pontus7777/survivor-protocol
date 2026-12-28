@@ -3,6 +3,7 @@
     {
       "id": "small-chest",
       "name": "Chest",
+      "wiki": "Chests#Small Chest",
       "group": "chests",
       "expansion": "base",
       "icon": "package",
@@ -80,6 +81,7 @@
     {
       "id": "large-chest",
       "name": "Large Chest",
+      "wiki": "Chests#Large Chest",
       "group": "chests",
       "expansion": "base",
       "icon": "package-plus",
@@ -150,6 +152,7 @@
     {
       "id": "category-chest",
       "name": "Category Chests",
+      "wiki": "Chests#Category Chest",
       "group": "chests",
       "expansion": "base",
       "icon": "swatch-book",
@@ -208,6 +211,7 @@
     {
       "id": "large-category-chest",
       "name": "Large Category Chests",
+      "wiki": "Chests#Large Category Chest",
       "group": "chests",
       "expansion": "sotv",
       "icon": "swatch-book",
@@ -272,6 +276,7 @@
     {
       "id": "legendary-chest",
       "name": "Legendary Chest",
+      "wiki": "Chests#Legendary Chest",
       "group": "chests",
       "expansion": "base",
       "icon": "crown",
@@ -336,6 +341,7 @@
     {
       "id": "adaptive-chest",
       "name": "Adaptive Chest",
+      "wiki": "Chests#Adaptive Chest",
       "group": "chests",
       "expansion": "base",
       "icon": "refresh-cw",
@@ -395,6 +401,7 @@
     {
       "id": "cloaked-chest",
       "name": "Cloaked Chest",
+      "wiki": "Chests#Cloaked Chest",
       "group": "chests",
       "expansion": "base",
       "icon": "eye-off",
@@ -464,6 +471,7 @@
     {
       "id": "multishop",
       "name": "Multishop Terminal",
+      "wiki": "Chests#Multishop Terminal",
       "group": "chests",
       "expansion": "base",
       "icon": "store",
@@ -526,6 +534,7 @@
     {
       "id": "equipment-barrel",
       "name": "Equipment Barrel",
+      "wiki": "Chests#Equipment Barrel",
       "group": "chests",
       "expansion": "base",
       "icon": "cylinder",
@@ -588,6 +597,7 @@
     {
       "id": "equipment-multishop",
       "name": "Equipment Multishop Terminal",
+      "wiki": "Chests#Equipment Multishop Terminal",
       "group": "chests",
       "expansion": "base",
       "icon": "store",
@@ -739,6 +749,7 @@
     {
       "id": "rusty-lockbox",
       "name": "Rusty Lockbox",
+      "wiki": "Chests#Rusty Lockbox",
       "group": "chests",
       "expansion": "base",
       "icon": "key-round",
@@ -770,6 +781,7 @@
     {
       "id": "encrusted-cache",
       "name": "Encrusted Cache",
+      "wiki": "Chests#Encrusted Cache",
       "group": "chests",
       "expansion": "sotv",
       "icon": "key-round",
@@ -809,6 +821,7 @@
     {
       "id": "crashed-multishop",
       "name": "Crashed Multishop “Delivery”",
+      "wiki": "Chests#Crashed Multishop \"Delivery\"",
       "group": "chests",
       "expansion": "sotv",
       "icon": "truck",
@@ -863,6 +876,7 @@
     {
       "id": "scavenger-backpack",
       "name": "Scavenger's Backpack",
+      "wiki": "Scavenger",
       "group": "chests",
       "expansion": "base",
       "icon": "backpack",
@@ -1253,6 +1267,7 @@
     {
       "id": "newt-altar",
       "name": "Newt Altar",
+      "wiki": "Newt Altars",
       "group": "shrines",
       "expansion": "base",
       "icon": "moon-star",
@@ -1782,6 +1797,7 @@
     {
       "id": "printer",
       "name": "3D Printer",
+      "wiki": "3D Printers#3D Printer",
       "group": "printers",
       "expansion": "base",
       "icon": "printer",
@@ -1836,6 +1852,7 @@
     {
       "id": "mili-tech-printer",
       "name": "Mili-Tech Printer",
+      "wiki": "3D Printers#Mili-Tech Printer",
       "group": "printers",
       "expansion": "base",
       "icon": "printer",
@@ -1889,6 +1906,7 @@
     {
       "id": "overgrown-printer",
       "name": "Overgrown 3D Printer",
+      "wiki": "3D Printers#Overgrown 3D Printer",
       "group": "printers",
       "expansion": "base",
       "icon": "printer",
@@ -2978,6 +2996,7 @@
     {
       "id": "vending-machine",
       "name": "Vending Machine",
+      "wiki": "Remote Caffeinator",
       "group": "other",
       "expansion": "sotv",
       "icon": "cup-soda",
@@ -2998,6 +3017,7 @@
     {
       "id": "quantum-tunnel",
       "name": "Quantum Tunnel",
+      "wiki": "Eccentric Vase",
       "group": "other",
       "expansion": "base",
       "icon": "move-right",
@@ -3013,6 +3033,7 @@
     {
       "id": "lunar-shop-refresher",
       "name": "Lunar Shop Refresher",
+      "wiki": "Bazaar Between Time#Lunar Shop Refresher",
       "group": "bazaar",
       "expansion": "base",
       "icon": "refresh-cw",
@@ -3029,6 +3050,7 @@
     {
       "id": "lunar-seer",
       "name": "Lunar Seer",
+      "wiki": "Bazaar Between Time#Lunar Seer",
       "group": "bazaar",
       "expansion": "base",
       "icon": "telescope",
@@ -3069,6 +3091,7 @@
     {
       "id": "halcyon-beacon",
       "name": "Halcyon Beacon",
+      "wiki": "Gilded Coast#Halcyon Beacons & Aurelionite",
       "group": "bazaar",
       "expansion": "base",
       "icon": "lightbulb",
@@ -3087,6 +3110,7 @@
     {
       "id": "fan",
       "name": "Fan",
+      "wiki": "Launch Pads#Fan",
       "group": "bazaar",
       "expansion": "base",
       "icon": "fan",
@@ -3105,6 +3129,7 @@
     {
       "id": "timed-security-chest",
       "name": "Timed Security Chest",
+      "wiki": "Rallypoint Delta#Timed Security Chest",
       "group": "bazaar",
       "expansion": "base",
       "icon": "alarm-clock",
@@ -3122,6 +3147,7 @@
     {
       "id": "glass-frog",
       "name": "Glass Frog",
+      "wiki": "Commencement#Glass Frog",
       "group": "bazaar",
       "expansion": "sotv",
       "icon": "squirrel",
@@ -3137,6 +3163,7 @@
   "portals": [
     {
       "name": "Blue Portal",
+      "wiki": "Bazaar Between Time#Blue Portal",
       "expansion": "base",
       "color": "#5aa2ff",
       "to": "[[Bazaar Between Time]]",
@@ -3144,6 +3171,7 @@
     },
     {
       "name": "Gold Portal",
+      "wiki": "Gilded Coast#Gold Portal",
       "expansion": "base",
       "color": "#f2d53c",
       "to": "[[Gilded Coast]]",
@@ -3151,6 +3179,7 @@
     },
     {
       "name": "Celestial Portal",
+      "wiki": "A Moment, Fractured#Celestial Portal",
       "expansion": "base",
       "color": "#a9d8f5",
       "to": "[[A Moment, Fractured]]",
@@ -3158,6 +3187,7 @@
     },
     {
       "name": "Null Portal",
+      "wiki": "Void Fields#Null Portal",
       "image": "/interactables/null-portal.webp",
       "expansion": "base",
       "color": "#b06be0",
@@ -3166,6 +3196,7 @@
     },
     {
       "name": "Void Portal",
+      "wiki": "Void Fields#Void Portal",
       "expansion": "sotv",
       "color": "#e480c8",
       "to": "[[Void Locus]]",
@@ -3173,6 +3204,7 @@
     },
     {
       "name": "Deep Void Portal",
+      "wiki": "The Planetarium",
       "expansion": "sotv",
       "color": "#ff5ca8",
       "to": "[[The Planetarium]]",
@@ -3180,6 +3212,7 @@
     },
     {
       "name": "Green Portal",
+      "wiki": "Halcyon Shrine#Green Portal",
       "expansion": "sots",
       "color": "#45c795",
       "to": "[[Reformed Altar]], [[Treeborn Colony]] or [[Prime Meridian]]",
@@ -3187,6 +3220,7 @@
     },
     {
       "name": "Destination Portal",
+      "wiki": "Prime Meridian#Destination Portal",
       "expansion": "sots",
       "color": "#cfd6e6",
       "to": "A random Stage 4",
@@ -3194,6 +3228,7 @@
     },
     {
       "name": "Encrypted Portal",
+      "wiki": "Access Node",
       "expansion": "ac",
       "color": "#2fc1e4",
       "to": "[[Conduit Canyon]] or [[Solutional Haunt]]",
@@ -3201,6 +3236,7 @@
     },
     {
       "name": "Virtual Portal",
+      "wiki": "Computational Exchange",
       "expansion": "ac",
       "color": "#2fc1e4",
       "to": "[[Computational Exchange]]",
@@ -3215,6 +3251,7 @@
     },
     {
       "name": "Ritual Portal",
+      "wiki": "Soulbound Threshold#Ritual Portal",
       "expansion": "hc",
       "color": "#c275ff",
       "to": "[[Soulbound Threshold]]",

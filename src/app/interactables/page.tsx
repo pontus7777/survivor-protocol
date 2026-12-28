@@ -4,6 +4,7 @@ import { ExpansionLabel } from "@/components/expansion-legend";
 import { InteractableBrowser } from "@/components/interactable-browser";
 import { PageTitle } from "@/components/page-title";
 import { Spoiler } from "@/components/spoiler";
+import { WikiLink } from "@/components/wiki-link";
 import { getItems } from "@/lib/data";
 import { environments } from "@/lib/environments";
 import { wikiUrl } from "@/lib/game";
@@ -112,6 +113,7 @@ export default async function InteractablesPage() {
                   <EnvironmentText text={p.how} />
                 </p>
               </div>
+              <WikiLink name={p.name} page={p.wiki} />
             </li>
           ))}
         </ul>

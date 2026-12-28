@@ -23,6 +23,8 @@ export interface Interactable {
   aliases?: string[];
   group: InteractableGroup;
   expansion: ExpansionId;
+  /** Wiki page or "Page#Section", when it isn't simply the name. */
+  wiki?: string;
   /** Lucide symbol, used when there is no picture. */
   icon: string;
   image?: string;
@@ -49,6 +51,8 @@ export interface Portal {
   name: string;
   expansion: ExpansionId;
   color: string;
+  /** Wiki page or "Page#Section", when it isn't simply the name. */
+  wiki?: string;
   /** Shown in an oval frame instead of the drawn portal. */
   image?: string;
   to: string;

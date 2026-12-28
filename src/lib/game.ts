@@ -38,8 +38,9 @@ export const categories: Record<Category, string> = {
 };
 export const categoryIds = Object.keys(categories) as Category[];
 
+/** Takes a page name, or "Page#Section". */
 export const wikiUrl = (name: string) =>
-  `https://riskofrain2.wiki.gg/wiki/${encodeURIComponent(name.replaceAll(" ", "_"))}`;
+  `https://riskofrain2.wiki.gg/wiki/${name.replaceAll(" ", "_").split("#").map(encodeURIComponent).join("#")}`;
 
 /** Base stats grow by a fixed amount for each level after the first. */
 export function statsAtLevel(s: Survivor, level: number) {
