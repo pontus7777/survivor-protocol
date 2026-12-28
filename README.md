@@ -1,11 +1,30 @@
 # Survivor Protocol
 
-Live at https://survivor-protocol.vercel.app
-
-A community database for Risk of Rain 2: items, survivors and, later, rankings built from real runs.
+A free Risk of Rain 2 companion: look up items, survivors, monsters and stages, and share your runs.
 Covers the base game and all four expansions.
 
-Built with Next.js, TypeScript, Tailwind CSS and Supabase (PostgreSQL).
+**[Open the site](https://survivor-protocol.vercel.app)**
+
+[![Front page of Survivor Protocol, with a search box over a view of Titanic Plains](docs/screenshots/front-page.jpg)](https://survivor-protocol.vercel.app)
+
+## What you can do
+
+- **[Items](https://survivor-protocol.vercel.app/items):** look up all 257 items and pieces of equipment, and hide the expansions you don't own.
+- **[Survivors](https://survivor-protocol.vercel.app/survivors):** pick one of 21 on a screen like the game's. See stats by level, skills, skins, unlocks and the best items for them.
+- **[Runs](https://survivor-protocol.vercel.app/runs):** upload the run reports the game saves on your PC. Each run gets a page to share, with items, damage and what hurt you most. No mod or account needed.
+- **[Synergies](https://survivor-protocol.vercel.app/synergies):** see which items make each other better, which get in the way, and why.
+- **[Mechanics](https://survivor-protocol.vercel.app/mechanics):** calculate what one more copy of an item gives you, and when to stop stacking.
+- **[Environments](https://survivor-protocol.vercel.app/environments):** find every way into a stage, its Newt Altars, secrets and monsters.
+- **[Monsters](https://survivor-protocol.vercel.app/monsters):** see health, attacks and how to beat all 73 monsters and bosses, at any Eclipse level.
+- **[Status effects](https://survivor-protocol.vercel.app/status-effects):** find out what each buff and debuff icon means and how it behaves.
+
+| Survivors | Mechanics | Monsters |
+| --- | --- | --- |
+| ![Railgunner on the survivor select screen](docs/screenshots/survivor.jpg) | ![Stacking calculator for Soldier's Syringe](docs/screenshots/mechanics.jpg) | ![Mithrix's page with level and Eclipse pickers](docs/screenshots/monster.jpg) |
+
+## Built with
+
+Next.js, TypeScript, Tailwind CSS and Supabase (PostgreSQL). Hosted on Vercel.
 
 ## Run it
 
@@ -16,7 +35,7 @@ npm install
 npm run dev
 ```
 
-Then open http://localhost:3000. The site works without a database, using the data in `src/data`.
+Then open http://localhost:3000. The site works without a database, using the data in `src/data`. Only run uploads need one.
 
 ## Connect Supabase
 
@@ -24,7 +43,7 @@ Then open http://localhost:3000. The site works without a database, using the da
 2. In the SQL editor, run each file in `supabase/migrations` in name order, then `supabase/seed.sql`.
 3. Copy `.env.example` to `.env.local` and fill in the project URL and publishable key.
 
-The site then reads items and survivors from the database. Changes there show up within about an hour.
+The site then reads items and survivors from the database, and stores uploaded runs there. Changes there show up within about an hour.
 
 ## Where things are
 
@@ -38,6 +57,8 @@ The site then reads items and survivors from the database. Changes there show up
 | `src/data/status-effect-doubts.json` | Details about those effects that could be wrong, and why |
 | `src/data/survivor-details.json` | Survivor skills, skins and unlocks. Not in the database yet. |
 | `src/data/environments.json` | Every environment: ways in, Newt Altars, secrets and monsters. Not in the database yet. |
+| `src/data/monsters.json` | Monsters and bosses: stats, attacks and how to beat them. Not in the database yet. |
+| `src/data/enemy-tips.json` | Tips on run pages for the enemies that hurt a player most |
 | `src/data/artifacts.json` | Artifact codes and where each slab is |
 | `src/data/environment-routes.json` | The paths shown on the environments page |
 | `public/environments`, `public/monsters` | Environment pictures, with small ones for the picker, `altars` and `finds`, and monster icons |
@@ -56,6 +77,7 @@ The site then reads items and survivors from the database. Changes there show up
 | `src/app/sitemap.ts` | List of pages for search engines |
 | `src/lib/game.ts` | Rarity colors, expansions and stat formulas |
 | `src/components` | Page sections and interface parts |
+| `docs/screenshots` | Pictures used in this file |
 | `supabase` | Database schema and seed data |
 
 ## Data and artwork
