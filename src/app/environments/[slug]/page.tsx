@@ -20,6 +20,7 @@ import {
   waysTo,
 } from "@/lib/environments";
 import { expansions, wikiUrl } from "@/lib/game";
+import { earliestStage, getMonsterByName } from "@/lib/monsters";
 import type { Environment, Monster } from "@/lib/types";
 
 const groups: Record<Monster["group"], string> = { boss: "Bosses", tough: "Tough monsters", common: "Common monsters" };
@@ -234,32 +235,45 @@ function Monsters({
   environment: Environment;
 }) {
   if (!monsters.length) return null;
-  // Looped environments can't come up before stage 6 of a run.
-  const earliest = (Number(environment.stage) || 1) + (environment.loop?.role === "after" ? 5 : 0);
+  const earliest = earliestStage(environment);
   return (
     <div>
       <h3 className="mb-2 font-label text-lg text-mute">{title}</h3>
       <ul className="grid grid-cols-[repeat(auto-fill,minmax(92px,1fr))] gap-x-2 gap-y-4">
-        {monsters.map((m) => (
-          <li key={m.name} className="text-center">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src={`/monsters/${monsterSlug(m.name)}.webp`}
-              alt=""
-              width={112}
-              height={112}
-              loading="lazy"
-              className="mx-auto size-16 object-contain"
-            />
-            <span className="mt-1.5 block font-label text-base leading-tight">{m.name}</span>
-            {m.expansion && (
-              <span className="flex justify-center text-sm">
-                <ExpansionLabel id={m.expansion} short />
-              </span>
-            )}
-            {m.stage > earliest && <span className="block text-sm text-mute">from stage {m.stage}</span>}
-          </li>
-        ))}
+        {monsters.map((m) => {
+          const page = getMonsterByName(m.name);
+          const picture = (
+            <>
+              {/* eslint-disable-next-line @next/next/no-img-element */}
+              <img
+                src={`/monsters/${monsterSlug(m.name)}.webp`}
+                alt=""
+                width={112}
+                height={112}
+                loading="lazy"
+                className="mx-auto size-16 object-contain"
+              />
+              <span className="mt-1.5 block font-label text-base leading-tight">{m.name}</span>
+            </>
+          );
+          return (
+            <li key={m.name} className="text-center">
+              {page ? (
+                <Link href={`/monsters/${page.slug}`} prefetch={false} className="block hover:text-ember">
+                  {picture}
+                </Link>
+              ) : (
+                picture
+              )}
+              {m.expansion && (
+                <span className="flex justify-center text-sm">
+                  <ExpansionLabel id={m.expansion} short />
+                </span>
+              )}
+              {m.stage > earliest && <span className="block text-sm text-mute">from stage {m.stage}</span>}
+            </li>
+          );
+        })}
       </ul>
     </div>
   );

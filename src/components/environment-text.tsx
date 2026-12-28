@@ -1,14 +1,21 @@
 import Link from "next/link";
 import { Fragment } from "react";
 import items from "@/data/items.json";
+import { effectSections } from "@/lib/effects";
 import { environments } from "@/lib/environments";
+import { monsters } from "@/lib/monsters";
 
+/** Items come after effects, because a few share a name and the item page says more. */
 const pages = new Map([
+  ...effectSections.flatMap((s) =>
+    s.groups.flatMap((g) => g.effects.map((e) => [e.name, `/status-effects#${e.id}`] as const)),
+  ),
   ...items.map((i) => [i.name, `/items/${i.slug}`] as const),
   ...environments.map((e) => [e.name, `/environments/${e.slug}`] as const),
+  ...monsters.map((m) => [m.name, `/monsters/${m.slug}`] as const),
 ]);
 
-/** Turns [[Name]] and [[Name|other words]] into links to that environment or item. */
+/** Turns [[Name]] and [[Name|other words]] into links to that environment, monster, item or status effect. */
 export function EnvironmentText({ text }: { text: string }) {
   return text.split(/\[\[(.+?)\]\]/).map((part, i) => {
     if (i % 2 === 0) return <Fragment key={i}>{part}</Fragment>;
