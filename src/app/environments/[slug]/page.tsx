@@ -5,6 +5,7 @@ import { ArtifactCodes, ArtifactSlabs } from "@/components/artifact-slabs";
 import { EnvironmentText } from "@/components/environment-text";
 import { ExpansionLabel } from "@/components/expansion-legend";
 import { Pictures } from "@/components/pictures";
+import { Spoiler } from "@/components/spoiler";
 import {
   artifacts,
   environmentDescription,
@@ -129,9 +130,15 @@ export default async function EnvironmentPage({ params }: PageProps<"/environmen
               <div key={find.name} className={find.pictures.length > 2 ? "md:col-span-2" : undefined}>
                 <dt className="font-display text-xl">{find.name}</dt>
                 <dd className="mt-0.5">
-                  <p className="max-w-prose">
-                    <EnvironmentText text={find.text} />
-                  </p>
+                  {find.spoiler ? (
+                    <Spoiler label="the artifact">
+                      <EnvironmentText text={find.text} />
+                    </Spoiler>
+                  ) : (
+                    <p className="max-w-prose">
+                      <EnvironmentText text={find.text} />
+                    </p>
+                  )}
                   <Pictures pictures={find.pictures} />
                 </dd>
               </div>
@@ -142,13 +149,17 @@ export default async function EnvironmentPage({ params }: PageProps<"/environmen
 
       {slabs.length > 0 && (
         <Section title="Artifact slabs">
-          <ArtifactSlabs artifacts={slabs} environment={slug} />
+          <Spoiler label={slabs.length > 1 ? "the artifacts" : "the artifact"}>
+            <ArtifactSlabs artifacts={slabs} environment={slug} />
+          </Spoiler>
         </Section>
       )}
 
       {slug === "bulwarks-ambry" && (
         <Section title="All artifact codes">
-          <ArtifactCodes artifacts={artifacts} />
+          <Spoiler label="all codes">
+            <ArtifactCodes artifacts={artifacts} />
+          </Spoiler>
         </Section>
       )}
 

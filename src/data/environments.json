@@ -3641,8 +3641,9 @@
         "pictures": []
       },
       {
-        "name": "Artifact of Rebirth",
-        "text": "Give an item to the Shrine of Rebirth. That ends the run and unlocks the artifact.",
+        "name": "Hidden artifact",
+        "spoiler": true,
+        "text": "Artifact of Rebirth. Give an item to the Shrine of Rebirth. That ends the run and unlocks the artifact.",
         "pictures": []
       },
       {
