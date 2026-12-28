@@ -16,7 +16,7 @@ import type { Category, ExpansionId, Item, RarityId } from "@/lib/types";
 import { ItemArt } from "./item-art";
 import { ItemDescription } from "./item-description";
 
-const fold = (s: string) =>
+export const fold = (s: string) =>
   s
     .normalize("NFD")
     .replace(/[\u0300-\u036f'’.-]/g, "")
