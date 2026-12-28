@@ -1,8 +1,7 @@
-import { Box } from "lucide-react";
 import Link from "next/link";
 import { expansionIds, expansions, rarities, rarityIds } from "@/lib/game";
 import type { Item, Survivor } from "@/lib/types";
-import { survivorIcons } from "./survivor-icons";
+import { SurvivorArt } from "./survivor-art";
 import { TeleporterScene } from "./teleporter-scene";
 
 const waiting = [
@@ -44,17 +43,14 @@ export function Dashboard({ items, survivors }: { items: Item[]; survivors: Surv
             className="grid grid-cols-[repeat(auto-fill,minmax(84px,1fr))] gap-2 lg:grid-cols-11"
             style={{ "--tier": "#f5923a" } as React.CSSProperties}
           >
-            {survivors.map((s) => {
-              const Icon = survivorIcons[s.slug] ?? Box;
-              return (
+            {survivors.map((s) => (
                 <li key={s.slug}>
                   <Link href={`/survivors?s=${s.slug}`} className="tile content-center gap-2">
-                    <Icon aria-hidden className="size-9" strokeWidth={1.5} />
+                    <SurvivorArt survivor={s} className="size-14" />
                     <span className="font-label text-base leading-none text-ink">{s.name}</span>
                   </Link>
                 </li>
-              );
-            })}
+            ))}
           </ul>
         </section>
 

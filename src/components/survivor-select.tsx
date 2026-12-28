@@ -1,11 +1,10 @@
 "use client";
 
-import { Box } from "lucide-react";
 import { useSearchParams } from "next/navigation";
 import { useState } from "react";
 import { armorReduction, expansionIds, expansions, statsAtLevel, wikiUrl } from "@/lib/game";
 import type { Survivor } from "@/lib/types";
-import { survivorIcons } from "./survivor-icons";
+import { SurvivorArt } from "./survivor-art";
 
 const round = (n: number) => String(Math.round(n * 100) / 100);
 
@@ -19,7 +18,6 @@ function Select({ survivors, initial }: { survivors: Survivor[]; initial: string
   const [slug, setSlug] = useState(initial);
   const [level, setLevel] = useState(1);
   const selected = survivors.find((s) => s.slug === slug) ?? survivors[0];
-  const Icon = survivorIcons[selected.slug] ?? Box;
 
   const now = statsAtLevel(selected, level);
   const best = (key: "health" | "damage" | "armor") =>
@@ -40,21 +38,18 @@ function Select({ survivors, initial }: { survivors: Survivor[]; initial: string
             <ul className="grid grid-cols-[repeat(auto-fill,minmax(80px,1fr))] gap-2">
               {survivors
                 .filter((s) => s.expansion === id)
-                .map((s) => {
-                  const Emblem = survivorIcons[s.slug] ?? Box;
-                  return (
+                .map((s) => (
                     <li key={s.slug}>
                       <button
                         className="tile w-full content-center gap-1.5"
                         aria-pressed={s.slug === selected.slug}
                         onClick={() => setSlug(s.slug)}
                       >
-                        <Emblem aria-hidden className="size-8" strokeWidth={1.5} />
+                        <SurvivorArt survivor={s} className="size-14" />
                         <span className="font-label text-base leading-none text-ink">{s.name}</span>
                       </button>
                     </li>
-                  );
-                })}
+                ))}
             </ul>
           </section>
         ))}
@@ -64,12 +59,14 @@ function Select({ survivors, initial }: { survivors: Survivor[]; initial: string
         aria-label={`${selected.name} stats`}
         className="frame order-first overflow-hidden p-6 sm:p-8 lg:sticky lg:top-6 lg:order-none"
       >
-        <Icon aria-hidden className="absolute -top-6 -right-8 size-64 text-ember/10" strokeWidth={1} />
+        <SurvivorArt survivor={selected} className="absolute top-4 right-4 size-28 sm:size-40" />
         <div className="relative">
-          <h2 className="text-5xl sm:text-6xl">{selected.name}</h2>
-          <p className="mt-1 text-lg text-ember">{selected.title}</p>
+          <div className="min-h-28 pr-28 sm:min-h-32 sm:pr-40">
+            <h2 className="text-4xl sm:text-6xl">{selected.name}</h2>
+            <p className="mt-1 text-lg text-ember">{selected.title}</p>
+          </div>
 
-          <label className="mt-8 block">
+          <label className="mt-4 block">
             <span className="flex items-baseline justify-between font-label text-lg text-mute">
               Level <span className="font-display text-3xl text-ink">{level}</span>
             </span>
