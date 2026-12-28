@@ -1,0 +1,4794 @@
+[
+  {
+    "slug": "distant-roost",
+    "name": "Distant Roost",
+    "subtitle": "Ground Zero",
+    "stage": "1",
+    "expansion": "base",
+    "about": "Foggy cliffs over the sea. There are two layouts, and each has a stone door that is open on some visits and shut on others.",
+    "dream": "You dream of waves, crashing on cliffsides.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Stone door",
+        "text": "When it's open, chests, a Newt Altar and even the teleporter can be behind it."
+      }
+    ],
+    "altars": {
+      "note": "The first layout can have no altar at all. The second always has one. The spots past the stone door are out of reach while it's shut.",
+      "spots": [
+        "Below the way into the side area",
+        "At the back of the side area, behind a rock",
+        "Past the stone door, behind a fallen pillar",
+        "Second layout: on the stone arch at the top of the cave ramp",
+        "Second layout: past the stone door, at the left edge",
+        "Second layout: at the bottom, under the land bridges"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 2
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": "sots",
+        "stage": 5
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "titanic-plains",
+    "name": "Titanic Plains",
+    "subtitle": "Ground Zero",
+    "stage": "1",
+    "expansion": "base",
+    "about": "Open grassland under giant stone arches. There are two layouts.",
+    "dream": "You dream of rolling hills.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [],
+    "altars": {
+      "note": "One altar on every visit.",
+      "spots": [
+        "Behind the bottom of the rightmost arch",
+        "On top of the spire in the higher area",
+        "On top of one of the arches",
+        "Second layout: on a ledge below a stone bridge by the cliff",
+        "Second layout: on a small plateau in the corner of the map",
+        "Second layout: on the lowest ledge of the arch over the middle",
+        "Second layout: on top of one of the arches"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 2
+      },
+      {
+        "name": "Hermit Crab",
+        "group": "common",
+        "expansion": null,
+        "stage": 2
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Xi Construct",
+        "group": "boss",
+        "expansion": "sotv",
+        "stage": 3
+      },
+      {
+        "name": "Alpha Construct",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 3
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": "sots",
+        "stage": 5
+      },
+      {
+        "name": "Solus Invalidator",
+        "group": "tough",
+        "expansion": "ac",
+        "stage": 2
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "siphoned-forest",
+    "name": "Siphoned Forest",
+    "subtitle": "Ground Zero",
+    "stage": "1",
+    "expansion": "sotv",
+    "about": "A snowy forest of huge trees with platforms around them. You slide on the frozen rivers.",
+    "dream": "You dream of fire and ice.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Outer cave",
+        "text": "A shallow cave runs through the outer cliff. When it's open, chests and the teleporter can be inside."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit. The cave can be blocked off.",
+      "spots": [
+        "At the end of a frozen river",
+        "Inside the cave",
+        "On a platform high up one of the trees"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Reaver",
+        "group": "tough",
+        "expansion": null,
+        "stage": 5
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Blind Pest",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Blind Vermin",
+        "group": "common",
+        "expansion": null,
+        "stage": 2
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": "sots",
+        "stage": 5
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "tough",
+        "expansion": "sots",
+        "stage": 4
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "verdant-falls",
+    "name": "Verdant Falls",
+    "subtitle": "Ground Zero",
+    "stage": "1",
+    "expansion": "base",
+    "about": "Misty cliffs with waterfalls and giant flowers, littered with pieces of a crashed ship.",
+    "dream": "You dream of sweet fruits, and bitter promises.",
+    "path": null,
+    "loop": {
+      "role": "before",
+      "other": "viscous-falls",
+      "needs": "sots"
+    },
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Ship wreck",
+        "text": "One spot on top of the big wreck always has a Scrapper or a Large Chest."
+      }
+    ],
+    "altars": {
+      "note": null,
+      "spots": [
+        "In the small cavern near one of the flowers",
+        "In a small hole behind the waterfall at the edge of the map",
+        "In a dent in the wall as you climb the main plant stalk"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Parent",
+        "group": "tough",
+        "expansion": null,
+        "stage": 5
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Geep",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Gip",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": "sots",
+        "stage": 5
+      },
+      {
+        "name": "Child",
+        "group": "common",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Solus Scorcher",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Lynx Totem",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 2
+      },
+      {
+        "name": "Lynx Assassin",
+        "group": "common",
+        "expansion": "hc",
+        "stage": 2
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "viscous-falls",
+    "name": "Viscous Falls",
+    "subtitle": "Seeker's Setback",
+    "stage": "1",
+    "expansion": "sots",
+    "about": "Verdant Falls at night. The map is mostly the same, but a secret cave is open.",
+    "dream": "You dream of falls, erupting from the flora.",
+    "path": null,
+    "loop": {
+      "role": "after",
+      "other": "verdant-falls",
+      "needs": "sots"
+    },
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Secret cave",
+        "text": "Its entrance is only open in this night version."
+      }
+    ],
+    "altars": {
+      "note": null,
+      "spots": [
+        "In a small hole behind the waterfall at the edge of the map",
+        "In a dent in the wall as you climb the main plant stalk"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Grandparent",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Grovetender",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp Overlord",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Parent",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Reaver",
+        "group": "tough",
+        "expansion": null,
+        "stage": 5
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Child",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Gup",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Geep",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Lynx Totem",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 2
+      },
+      {
+        "name": "Lynx Assassin",
+        "group": "common",
+        "expansion": "hc",
+        "stage": 2
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "shattered-abodes",
+    "name": "Shattered Abodes",
+    "subtitle": "Ground Zero",
+    "stage": "1",
+    "expansion": "sots",
+    "about": "The ruins of a Lemurian town around a crater full of crystal spikes.",
+    "dream": "You dream of lost poetry.",
+    "path": null,
+    "loop": {
+      "role": "before",
+      "other": "disturbed-impact",
+      "needs": "sots"
+    },
+    "ways": [],
+    "after": null,
+    "finds": [],
+    "altars": {
+      "note": "The one in the biggest building is always there.",
+      "spots": [
+        "Inside the biggest building, on a small ledge above the first floor",
+        "Behind a building at the edge of the map",
+        "Behind a rock at the edge of the map"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Bighorn Bison",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Child",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Solus Prospector",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "disturbed-impact",
+    "name": "Disturbed Impact",
+    "subtitle": "Meter of the Restless",
+    "stage": "1",
+    "expansion": "sots",
+    "about": "Shattered Abodes at night, with some of the closed houses open.",
+    "dream": "You dream of stabbing shards.",
+    "path": null,
+    "loop": {
+      "role": "after",
+      "other": "shattered-abodes",
+      "needs": "sots"
+    },
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Open houses",
+        "text": "Each house that opened up has an extra Large Chest in it."
+      }
+    ],
+    "altars": {
+      "note": null,
+      "spots": [
+        "Inside the biggest building",
+        "Behind a building at the edge of the map",
+        "Outside the first floor of the biggest building",
+        "Behind a rock on the same side as the big torch"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Bighorn Bison",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Child",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Grandparent",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Grovetender",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Parent",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "abandoned-aqueduct",
+    "name": "Abandoned Aqueduct",
+    "subtitle": "Origin of Tar",
+    "stage": "2",
+    "expansion": "base",
+    "about": "A desert of skeletons and tar pools, with an aqueduct towering over it.",
+    "dream": "You dream of sand beneath your feet.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Kjaro and Runald",
+        "text": "Find the two pressure plates and hold both down at once, with teammates, turrets or tar pots. That opens the Ancient Gate behind the big tar pit. The two Elder Lemurians inside drop [[Kjaro's Band]] and [[Runald's Band]]."
+      },
+      {
+        "name": "Finding the plates",
+        "text": "A [[Radar Scanner]] marks both plates with a question mark. Roll the tar pots after the teleporter is done, because monsters blow them up."
+      }
+    ],
+    "altars": {
+      "note": "The one in the skull is always there. Up to two more can appear.",
+      "spots": [
+        "On a small cliff in the open desert",
+        "On top of an aqueduct wall",
+        "On a high ledge, inside the fossil skull"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Clay Dunestrider",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Guard",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 3
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Clay Apothecary",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 3
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": "sots",
+        "stage": 5
+      },
+      {
+        "name": "Solus Invalidator",
+        "group": "tough",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Solus Distributor",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "wetland-aspect",
+    "name": "Wetland Aspect",
+    "subtitle": "Rehabilitation Zone",
+    "stage": "2",
+    "expansion": "base",
+    "about": "A swamp with stone ruins standing in shallow water.",
+    "dream": "You dream of twisting roots.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Altar to N'kuhana",
+        "text": "A gap under the cliff leads through a tunnel to a hanging yellow skeleton. Destroy it to unlock [[N'kuhana's Opinion]]."
+      },
+      {
+        "name": "Hidden page",
+        "text": "With Hallowed Concepts, and N'kuhana's Opinion unlocked, the altar also holds a random page of the N'tormat."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit. The cliff is hard to reach on visits without its geyser.",
+      "spots": [
+        "In the deep water, behind a large wall",
+        "On top of a pillar near the middle of the map",
+        "Behind a rock at the end of the cliff that looks over the map"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Gup",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": "sots",
+        "stage": 5
+      },
+      {
+        "name": "Solus Transporter",
+        "group": "tough",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Lynx Totem",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 1
+      },
+      {
+        "name": "Lynx Deadeye",
+        "group": "common",
+        "expansion": "hc",
+        "stage": 2
+      },
+      {
+        "name": "Lynx Berserker",
+        "group": "tough",
+        "expansion": "hc",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "aphelian-sanctuary",
+    "name": "Aphelian Sanctuary",
+    "subtitle": "Cleansing Center",
+    "stage": "2",
+    "expansion": "sotv",
+    "about": "Tall temple buildings in the middle of a large forest. The towers stand in different places from visit to visit.",
+    "dream": "You dream of clarity.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [],
+    "altars": {
+      "note": "One altar on every visit.",
+      "spots": [
+        "Under one of the bridges",
+        "In a corner below ground level",
+        "On top of one of the big pillars"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Clay Dunestrider",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Apothecary",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Blind Pest",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Blind Vermin",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Lynx Totem",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 2
+      },
+      {
+        "name": "Lynx Assassin",
+        "group": "common",
+        "expansion": "hc",
+        "stage": 2
+      },
+      {
+        "name": "Lynx Deadeye",
+        "group": "common",
+        "expansion": "hc",
+        "stage": 2
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "pretenders-precipice",
+    "name": "Pretender's Precipice",
+    "subtitle": "Den of Debris",
+    "stage": "2",
+    "expansion": "ac",
+    "about": "A snowy cliff covered in wrecked ships and machines that Alloy Vultures use as nests.",
+    "dream": "You dream of frost and metal.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Free drone",
+        "text": "The small cave with the third altar spot also has a free drone."
+      }
+    ],
+    "altars": {
+      "note": null,
+      "spots": [
+        "On the tree growing out of a broken Solus core",
+        "Inside the crashed transport ship near the middle",
+        "In a small cave off the side of the map"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Bighorn Bison",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Invalidator",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Scorcher",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Child",
+        "group": "common",
+        "expansion": "sots",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "reformed-altar",
+    "name": "Reformed Altar",
+    "subtitle": "Shadow of the Savior",
+    "stage": "2",
+    "expansion": "sots",
+    "about": "Sandy temple ruins at the feet of a giant statue.",
+    "dream": "You dream of refuge.",
+    "path": "colossus",
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through a Green Portal",
+        "steps": [
+          "On a Stage 1 environment, find the Halcyon Shrine and stand near it while it drains your gold.",
+          "Stop it once it lets you, or let it fill up for a better reward. Then kill the Halcyonite that appears.",
+          "Take the Green Portal it leaves behind. You don't need to finish the teleporter first."
+        ]
+      },
+      {
+        "title": "From the Bazaar",
+        "steps": [
+          "Go to the [[Bazaar Between Time]] after Stage 1.",
+          "If the chat says “You hear thunder rumbling”, find and break the three small geodes hidden around the shop.",
+          "Take the Green Portal that opens on the stone path."
+        ]
+      }
+    ],
+    "after": "Finish the teleporter event and a Green Portal to [[Treeborn Colony]] opens. The teleporter itself takes you to a normal Stage 3 environment instead.",
+    "finds": [
+      {
+        "name": "Unlock CHEF",
+        "text": "Left of the statue's feet is a room with a wok. Give it a [[Cautious Slug]], a [[Bison Steak]] and an [[Infusion]] to unlock CHEF. You can bring them over several runs."
+      }
+    ],
+    "altars": {
+      "note": "Two altars on every visit. The high platform always has one.",
+      "spots": [
+        "Behind a plant between the statue's legs",
+        "In a corner at the side of the main area",
+        "Under a branch on top of the big arch",
+        "On a platform high up"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Blind Pest",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Blind Vermin",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "rallypoint-delta",
+    "name": "Rallypoint Delta",
+    "subtitle": "'Contact Light' Survivor Camp",
+    "stage": "3",
+    "expansion": "base",
+    "about": "A snowed-in camp that the crew of the Contact Light built from cargo containers.",
+    "dream": "You dream of quiet snowfall.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Timed Security Chest",
+        "text": "Reach it before the run timer hits 10 minutes to get a [[Preon Accumulator]]. It's by the radar tower on the hill, in a half-buried container, or in a container on top of the stack. Red lamps mark the right spot."
+      }
+    ],
+    "altars": {
+      "note": "The one at the top of the mountain is always there, plus one more.",
+      "spots": [
+        "On the left side of the beach",
+        "Behind a rock near the stacked containers",
+        "By a container at the top of the mountain"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Clay Dunestrider",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Magma Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp Overlord",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Overloading Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Bighorn Bison",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Reaver",
+        "group": "tough",
+        "expansion": null,
+        "stage": 5
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Blind Vermin",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Blind Pest",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "tough",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Solus Transporter",
+        "group": "tough",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Solus Extractor",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "scorched-acres",
+    "name": "Scorched Acres",
+    "subtitle": "Wisp Installation",
+    "stage": "3",
+    "expansion": "base",
+    "about": "Round floating platforms joined by bridges and geysers, with embers in the air.",
+    "dream": "You dream of wind, blowing through trees.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Crashed ship",
+        "text": "On some visits the island with the crashed ship is joined to the map, with chests and monsters on it."
+      }
+    ],
+    "altars": {
+      "note": "The last one is always there. Up to two more can appear.",
+      "spots": [
+        "On the left ledge behind the wall of the lowest island",
+        "At the very top of the mountain area that is only sometimes open",
+        "At the end of the path on the larger mountain outside the map"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Clay Dunestrider",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Grovetender",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp Overlord",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Guard",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 5
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "common",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Lynx Totem",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 2
+      },
+      {
+        "name": "Lynx Assassin",
+        "group": "common",
+        "expansion": "hc",
+        "stage": 2
+      },
+      {
+        "name": "Lynx Berserker",
+        "group": "tough",
+        "expansion": "hc",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "sulfur-pools",
+    "name": "Sulfur Pools",
+    "subtitle": "Pungent Spring",
+    "stage": "3",
+    "expansion": "sotv",
+    "about": "Stepped yellow pools joined by arched bridges and caves.",
+    "dream": "You dream of brimstone.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Sulfur bubbles",
+        "text": "They poison you when they pop. They can also drop Lunar Coins."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit.",
+      "spots": [
+        "Behind one of the broken rock spheres",
+        "On a ledge behind two sulfur pools",
+        "On a ledge below one of the bridges"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Clay Dunestrider",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Xi Construct",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Guard",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 3
+      },
+      {
+        "name": "Alpha Construct",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Blind Pest",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Solus Prospector",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Solus Distributor",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "iron-alluvium",
+    "name": "Iron Alluvium",
+    "subtitle": "Abandoned Operation",
+    "stage": "3",
+    "expansion": "ac",
+    "about": "A ruined Solus mine in the desert, with a massive drill in the middle.",
+    "dream": "You dream of attracting forces.",
+    "path": null,
+    "loop": {
+      "role": "before",
+      "other": "iron-auroras",
+      "needs": "ac"
+    },
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Artifact of Prestige",
+        "text": "The tablet with its code is on this map."
+      }
+    ],
+    "altars": {
+      "note": null,
+      "spots": [
+        "On the side of the cliff near the cave",
+        "In the cave, on broken parts of the drill",
+        "At the outer tip of the big drill over the middle of the map"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Magma Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Control Unit",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Overloading Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Solus Amalgamator",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Guard",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Transporter",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Prospector",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Scorcher",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Distributor",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Clay Apothecary",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Larva",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 4
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "common",
+        "expansion": "sots",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "iron-auroras",
+    "name": "Iron Auroras",
+    "subtitle": "Abandoned Operation",
+    "stage": "3",
+    "expansion": "ac",
+    "about": "Iron Alluvium at night, under a sky full of auroras.",
+    "dream": "You dream of repelling forces.",
+    "path": null,
+    "loop": {
+      "role": "after",
+      "other": "iron-alluvium",
+      "needs": "ac"
+    },
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "The drill",
+        "text": "The inside of the drill is open in this version."
+      }
+    ],
+    "altars": {
+      "note": "We don't have directions for the altars here yet.",
+      "spots": []
+    },
+    "monsters": [
+      {
+        "name": "Magma Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Grandparent",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Control Unit",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Overloading Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Solus Amalgamator",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Parent",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Transporter",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Prospector",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Scorcher",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Distributor",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Extractor",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Clay Apothecary",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Larva",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 4
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "common",
+        "expansion": "sots",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "damp-caverns",
+    "name": "Damp Caverns",
+    "subtitle": "Fungal Haven",
+    "stage": "3",
+    "expansion": "hc",
+    "about": "A tall, humid cave full of giant mushrooms. Ten of them work as jump pads.",
+    "dream": "You dream of a vast underground cavern.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Spore Bulbs",
+        "text": "Break one and it bursts into a cloud that hurts and slows anyone inside, monsters included."
+      },
+      {
+        "name": "Ritual Gong",
+        "text": "There is always one here. It leads to the [[Winnowing of Predation|Trials of N'kuhana]]."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit.",
+      "spots": [
+        "Inside a bridge on the left side, under glowing green plants",
+        "On top of a big mushroom far out on the map, below a yellow launch mushroom",
+        "On top of a wall on the right side"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Shruum",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Totem",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Magma Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Overloading Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Berserker",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Mini Mushrum",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Assassin",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Deadeye",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "tenebrous-quagmire",
+    "name": "Tenebrous Quagmire",
+    "subtitle": "Sunken Hamlet",
+    "stage": "3",
+    "expansion": "hc",
+    "about": "A dark swamp with sunken temples. Parts of the map change between visits.",
+    "dream": "You dream of a mire.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Hidden page",
+        "text": "A page of the N'tormat can lie on a skull in a building near the edge, or on the unfinished statue under the crane, among other places. Some visits have none."
+      },
+      {
+        "name": "Ritual Gong",
+        "text": "There is always one here. It leads to the [[Winnowing of Predation|Trials of N'kuhana]]."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit.",
+      "spots": [
+        "Behind a waterfall near the ruins in the upper half",
+        "On a pillar above the side temple",
+        "Between a tree and a ruined building"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Shruum",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Totem",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Grovetender",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Berserker",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Hermit Crab",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Deadeye",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Assassin",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "treeborn-colony",
+    "name": "Treeborn Colony",
+    "subtitle": "Path of the Protector",
+    "stage": "3",
+    "expansion": "sots",
+    "about": "A village in the treetops, with round platforms joined by branches.",
+    "dream": "You dream of vines, cutting through the sky.",
+    "path": "colossus",
+    "loop": {
+      "role": "before",
+      "other": "golden-dieback",
+      "needs": "sots"
+    },
+    "ways": [
+      {
+        "title": "Through a Green Portal",
+        "steps": [
+          "Finish the teleporter event on [[Reformed Altar]]. The Green Portal opens next to the teleporter.",
+          "Or charge a Halcyon Shrine on any Stage 2 environment and kill the Halcyonite."
+        ]
+      },
+      {
+        "title": "From the Bazaar",
+        "steps": [
+          "Go to the [[Bazaar Between Time]] after Stage 2.",
+          "If the chat says “You hear thunder rumbling”, find and break the three small geodes hidden around the shop.",
+          "Take the Green Portal that opens on the stone path."
+        ]
+      }
+    ],
+    "after": "Finish the teleporter event and a Green Portal to [[Prime Meridian]] opens. The teleporter itself takes you to a normal Stage 4 environment instead.",
+    "finds": [],
+    "altars": {
+      "note": null,
+      "spots": [
+        "On a branch behind one of the buildings",
+        "On top of one of the buildings",
+        "On a branch behind another building"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Clay Dunestrider",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Grovetender",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Guard",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Xi Construct",
+        "group": "boss",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Clay Apothecary",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Alpha Construct",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Lynx Totem",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 2
+      },
+      {
+        "name": "Lynx Deadeye",
+        "group": "common",
+        "expansion": "hc",
+        "stage": 2
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "golden-dieback",
+    "name": "Golden Dieback",
+    "subtitle": "March of the Fallen",
+    "stage": "3",
+    "expansion": "sots",
+    "about": "Treeborn Colony at sunset, with orange leaves and mushrooms on the trees.",
+    "dream": "You dream of golden leaves.",
+    "path": "colossus",
+    "loop": {
+      "role": "after",
+      "other": "treeborn-colony",
+      "needs": "sots"
+    },
+    "ways": [
+      {
+        "title": "Through a Green Portal",
+        "steps": [
+          "Finish the teleporter event on [[Reformed Altar]]. The Green Portal opens next to the teleporter.",
+          "Or charge a Halcyon Shrine on any Stage 2 environment and kill the Halcyonite."
+        ]
+      },
+      {
+        "title": "From the Bazaar",
+        "steps": [
+          "Go to the [[Bazaar Between Time]] after Stage 2.",
+          "If the chat says “You hear thunder rumbling”, find and break the three small geodes hidden around the shop.",
+          "Take the Green Portal that opens on the stone path."
+        ]
+      }
+    ],
+    "after": "Finish the teleporter event and a Green Portal to [[Prime Meridian]] opens. The teleporter itself takes you to a normal Stage 4 environment instead.",
+    "finds": [],
+    "altars": {
+      "note": null,
+      "spots": [
+        "On a branch behind one of the buildings",
+        "On top of one of the buildings",
+        "On a branch behind another building"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Clay Dunestrider",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Grovetender",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Guard",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Xi Construct",
+        "group": "boss",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Imp Overlord",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Control Unit",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Apothecary",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Imp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alpha Construct",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Lynx Totem",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 2
+      },
+      {
+        "name": "Lynx Deadeye",
+        "group": "common",
+        "expansion": "hc",
+        "stage": 2
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "abyssal-depths",
+    "name": "Abyssal Depths",
+    "subtitle": "Tectonic Relics",
+    "stage": "4",
+    "expansion": "base",
+    "about": "Burning hot caves deep underground, with crystals and huge chains.",
+    "dream": "You dream of fire.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Legendary Chest",
+        "text": "Always in the middle of the map, in a nook between the rocks behind some plants."
+      },
+      {
+        "name": "Unlock REX",
+        "text": "Bring a [[Fuel Array]] to the broken robot on the high platforms."
+      },
+      {
+        "name": "Vault doors",
+        "text": "When both are open, the map has more chests to find."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit. The cave spot is out of reach while the vault doors are shut.",
+      "spots": [
+        "On the orange crystal hanging in the middle of the map",
+        "In a gap above the left way into the cave",
+        "In the cave, under some crystals"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp Overlord",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Magma Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Overloading Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Hermit Crab",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Gup",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": "sots",
+        "stage": 5
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "tough",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Solus Scorcher",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Solus Extractor",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Shruum",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "sirens-call",
+    "name": "Siren's Call",
+    "subtitle": "Ship Graveyard",
+    "stage": "4",
+    "expansion": "base",
+    "about": "Windy cliffs full of shipwrecks and Alloy Vulture nests.",
+    "dream": "You dream of wind.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Alloy Worship Unit",
+        "text": "Break six vulture nests to call this boss. It drops a legendary item for every player. With Alloyed Collective it also opens a way to [[Solutional Haunt]]."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit.",
+      "spots": [
+        "Behind the stone arch near where the Alloy Worship Unit appears",
+        "In the cave, on a spike of rock",
+        "On top of the hanging crate"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Magma Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Control Unit",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Reaver",
+        "group": "tough",
+        "expansion": null,
+        "stage": 5
+      },
+      {
+        "name": "Beetle",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 2
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Larva",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "tough",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Solus Invalidator",
+        "group": "tough",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Solus Extractor",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Alloy Worship Unit",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "sundered-grove",
+    "name": "Sundered Grove",
+    "subtitle": "Dormant Locus",
+    "stage": "4",
+    "expansion": "base",
+    "about": "A thick jungle of roots and mushrooms with a deep underground layer.",
+    "dream": "You dream of violent growth.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Legendary Chest",
+        "text": "Always here, in one of five places. Follow the small glowing pink mushrooms."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit.",
+      "spots": [
+        "High on the big tree in the middle, up the twisting roots",
+        "Inside the fallen tree near the middle",
+        "Underground, on a big root"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Clay Dunestrider",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Mini Mushrum",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Gup",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Larva",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Halcyonite",
+        "group": "boss",
+        "expansion": "sots",
+        "stage": 5
+      },
+      {
+        "name": "Solus Extractor",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Shruum",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "repurposed-crater",
+    "name": "Repurposed Crater",
+    "subtitle": "Constructed Polestar",
+    "stage": "4",
+    "expansion": "ac",
+    "about": "A desert crater that the Solus turned into a fortress.",
+    "dream": "You dream of an oasis.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Legendary Chest",
+        "text": "Always here, in one of three places. Look for the golden trees, which only grow next to it."
+      },
+      {
+        "name": "Access Node",
+        "text": "One can appear here, even though this is Stage 4. Its portal goes straight to [[Solutional Haunt]]."
+      }
+    ],
+    "altars": {
+      "note": "Three possible spots. We don't have directions for them yet.",
+      "spots": []
+    },
+    "monsters": [
+      {
+        "name": "Imp Overlord",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Control Unit",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Magma Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Amalgamator",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Transporter",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Prospector",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Extractor",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Xi Construct",
+        "group": "boss",
+        "expansion": "sotv",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "lurid-basilica",
+    "name": "Lurid Basilica",
+    "subtitle": "Occulted Edifice",
+    "stage": "4",
+    "expansion": "hc",
+    "about": "A crumbling temple to N'kuhana in a deep chasm, with little solid ground. Its large bridge is broken on about half of all visits.",
+    "dream": "You dream of great vaulted halls.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Hidden Scavenger",
+        "text": "Hit all six Ritual Sconces so they turn green. A Scavenger appears, and it drops a legendary item for every player."
+      },
+      {
+        "name": "Ritual Gong",
+        "text": "There is always one here. It leads to the [[Winnowing of Predation|Trials of N'kuhana]]."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit.",
+      "spots": [
+        "Behind the leftmost waterfall, on the wall across from the temple's arms",
+        "In the middle arena, in a wooden hand on the back of a statue",
+        "Under the tower at the edge of the cliff"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Shruum",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Dunestrider",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Parent",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Reaver",
+        "group": "tough",
+        "expansion": null,
+        "stage": 5
+      },
+      {
+        "name": "Lynx Berserker",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Assassin",
+        "group": "common",
+        "expansion": null,
+        "stage": 2
+      },
+      {
+        "name": "Mini Mushrum",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 2
+      },
+      {
+        "name": "Lynx Deadeye",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Xi Construct",
+        "group": "boss",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Alpha Construct",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Solus Transporter",
+        "group": "tough",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Solus Extractor",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "prime-meridian",
+    "name": "Prime Meridian",
+    "subtitle": "Relic of the False Son",
+    "stage": "4",
+    "expansion": "sots",
+    "about": "Floating temple ruins held up by a giant statue. False Son waits at the top. The run timer stops here.",
+    "dream": "You dream of rebirth.",
+    "path": "colossus",
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through a Green Portal",
+        "steps": [
+          "Finish the teleporter event on [[Treeborn Colony]] or [[Golden Dieback]]. The Green Portal opens next to the teleporter.",
+          "Or charge a Halcyon Shrine on any Stage 3 environment and kill the Halcyonite."
+        ]
+      },
+      {
+        "title": "From the Bazaar",
+        "steps": [
+          "Go to the [[Bazaar Between Time]] after Stage 3 or Stage 5.",
+          "If the chat says “You hear thunder rumbling”, find and break the three small geodes hidden around the shop.",
+          "Take the Green Portal that opens on the stone path."
+        ]
+      }
+    ],
+    "after": "Beat False Son and use the Shrine of Rebirth once. A portal to a normal Stage 4 environment opens. With Alloyed Collective, a second portal to [[Conduit Canyon]] opens 15 seconds later. Give the shrine an item and the run ends there.",
+    "finds": [
+      {
+        "name": "Aurelionite Geodes",
+        "text": "Break one and stand in the glow to clear debuffs and gain barrier. Break all six on the way up for a bonus reward in the Cauldron room."
+      },
+      {
+        "name": "Artifact of Rebirth",
+        "text": "Give an item to the Shrine of Rebirth. That ends the run and unlocks the artifact."
+      }
+    ],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Grovetender",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Beetle Queen",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 5
+      },
+      {
+        "name": "Halcyonite",
+        "group": "tough",
+        "expansion": null,
+        "stage": 5
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Child",
+        "group": "common",
+        "expansion": null,
+        "stage": 2
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "False Son",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "conduit-canyon",
+    "name": "Conduit Canyon",
+    "subtitle": "Logistics Vein",
+    "stage": "4",
+    "expansion": "ac",
+    "about": "A Solus base hung over a forest canyon. You ride its energy lines to get around.",
+    "dream": "You dream of flowing power.",
+    "path": "collective",
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through an Access Node",
+        "steps": [
+          "On a normal Stage 3 environment, find and use the Access Node before you start the teleporter.",
+          "Finish the teleporter event. A Solus Amalgamator joins the boss fight.",
+          "Take the Encrypted Portal that opens."
+        ]
+      },
+      {
+        "title": "From Prime Meridian",
+        "steps": [
+          "Beat False Son in [[Prime Meridian]] and use the Shrine of Rebirth once.",
+          "Wait 15 seconds for the Encrypted Portal."
+        ]
+      }
+    ],
+    "after": "Finish the teleporter event. It only goes to [[Solutional Haunt]], so you can't turn back.",
+    "finds": [
+      {
+        "name": "Sentry Keys",
+        "text": "Collective elites drop them. Use three to power the teleporter at the end. The rest open force fields with loot behind them."
+      },
+      {
+        "name": "Legendary Chest",
+        "text": "On a ship on the right side, early in the stage, behind a force field."
+      },
+      {
+        "name": "Free item",
+        "text": "A free Temporary Item Distributor is on a ledge on the left side, below the cliff with the Shrine of Order."
+      }
+    ],
+    "altars": {
+      "note": "There are no altars here, so you can't reach the Bazaar from this stage.",
+      "spots": []
+    },
+    "monsters": [
+      {
+        "name": "Alloy Hunter",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp Overlord",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Overloading Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Amalgamator",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Clay Templar",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Transporter",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Invalidator",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Parent",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Prospector",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Extractor",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Scorcher",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "sky-meadow",
+    "name": "Sky Meadow",
+    "subtitle": "Sprite Fields",
+    "stage": "5",
+    "expansion": "base",
+    "about": "A purple meadow high in the sky, with the moon in full view.",
+    "dream": "You dream of serenity.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Artifact codes",
+        "text": "The Compound Generator is on an island below the map. Drop through a floor door to reach it. The right code opens a portal to [[Bulwark's Ambry]]."
+      }
+    ],
+    "altars": {
+      "note": "One altar on every visit.",
+      "spots": [
+        "In a corner near one of the floor doors",
+        "On the big slope in the middle, under the round rock",
+        "Near the other floor door",
+        "On the high part at one end of the map, up a geyser",
+        "In a corner under the big land bridges"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Solus Control Unit",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Magma Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Overloading Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Grandparent",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Parent",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Reaver",
+        "group": "tough",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Mini Mushrum",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "tough",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Child",
+        "group": "common",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Xi Construct",
+        "group": "boss",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Gup",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Alpha Construct",
+        "group": "common",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Solus Invalidator",
+        "group": "tough",
+        "expansion": "ac",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "helminth-hatchery",
+    "name": "Helminth Hatchery",
+    "subtitle": "A Brother's Respite",
+    "stage": "5",
+    "expansion": "sots",
+    "about": "A ruined city inside a volcano, with glassy tunnels left by giant wurms. You run faster on the glass.",
+    "dream": "You dream of worms.",
+    "path": null,
+    "loop": null,
+    "ways": [],
+    "after": null,
+    "finds": [
+      {
+        "name": "Artifact codes",
+        "text": "The Compound Generator is at the very top of the map. The right code opens a portal to [[Bulwark's Ambry]]."
+      }
+    ],
+    "altars": {
+      "note": "The one in the wurm's mouth is always there, plus one more.",
+      "spots": [
+        "In the wurm's mouth at the very top",
+        "On the upper floor of the rightmost building",
+        "On the upper floor of the outer tower",
+        "In the room by the glassy tunnel to the ruined bridge",
+        "Under the wurm's tail",
+        "Down the slope from the glass tunnel below the bridge"
+      ]
+    },
+    "monsters": [
+      {
+        "name": "Solus Control Unit",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Imp Overlord",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Overloading Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Magma Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Parent",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Mini Mushrum",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Scorch Worm",
+        "group": "tough",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Child",
+        "group": "common",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Solus Invalidator",
+        "group": "tough",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Solus Scorcher",
+        "group": "common",
+        "expansion": "ac",
+        "stage": 1
+      },
+      {
+        "name": "Shruum",
+        "group": "boss",
+        "expansion": "hc",
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "solutional-haunt",
+    "name": "Solutional Haunt",
+    "subtitle": "Terminal Installation",
+    "stage": "5",
+    "expansion": "ac",
+    "about": "A base deep underground, and the home of the Solus Wing.",
+    "dream": "You dream of cavernous depths.",
+    "path": "collective",
+    "loop": null,
+    "ways": [
+      {
+        "title": "From Conduit Canyon",
+        "steps": [
+          "Finish the teleporter event on [[Conduit Canyon]]."
+        ]
+      },
+      {
+        "title": "From Repurposed Crater",
+        "steps": [
+          "Use the Access Node on [[Repurposed Crater]], if there is one, before you start the teleporter.",
+          "Finish the teleporter event and take the Encrypted Portal."
+        ]
+      },
+      {
+        "title": "From Siren's Call",
+        "steps": [
+          "Break six vulture nests on [[Siren's Call]] and beat the Alloy Worship Unit.",
+          "Finish the teleporter event and take the portal that opens."
+        ]
+      }
+    ],
+    "after": "Beat the Solus Wing, pick up the [[Encrypted Cerebellum]] and take the Virtual Portal to [[Computational Exchange]].",
+    "finds": [
+      {
+        "name": "TC-280 Prototype",
+        "text": "In the right cave. Buying it calls a swarm of Solus machines."
+      },
+      {
+        "name": "Loot vault",
+        "text": "Right of the entrance. A [[Prison Matrix]] opens it, and you get those from the Solus Coffers in the left cave."
+      },
+      {
+        "name": "Unlock Drifter",
+        "text": "Drifter is locked up in the vault. A second Prison Matrix frees them."
+      }
+    ],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Solus Wing",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "MUL-T",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Alloy Vulture",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Transporter",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Extractor",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Invalidator",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Prospector",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Solus Probe",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "commencement",
+    "name": "Commencement",
+    "subtitle": "Moon of Petrichor V",
+    "stage": "final",
+    "expansion": "base",
+    "about": "The shattered moon, and the home of Mithrix. Gravity is lower here, so you jump higher and fall slower.",
+    "dream": "You dream of glass and dirt.",
+    "path": null,
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through the Primordial Teleporter",
+        "steps": [
+          "Reach [[Sky Meadow]] or [[Helminth Hatchery]].",
+          "Leave the outer ring of the teleporter as it is. It points at the moon by default.",
+          "Finish the teleporter event and step through."
+        ]
+      }
+    ],
+    "after": "Charge four pillars to turn on the launch pads, then beat Mithrix. You then have 3 minutes to get back to the rescue ship and hold out next to it. That wins the run.",
+    "finds": [
+      {
+        "name": "Glass Frog",
+        "text": "After you beat Mithrix, go back to the teleporter ring where you arrived. Pet the frog there 10 times, for 1 Lunar Coin each. With Survivors of the Void, that opens a portal to [[The Planetarium]]."
+      }
+    ],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Lunar Chimera (Exploder)",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lunar Chimera (Golem)",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lunar Chimera (Wisp)",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Reaver",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Mithrix",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "the-planetarium",
+    "name": "The Planetarium",
+    "subtitle": "Cell V",
+    "stage": "final",
+    "expansion": "sotv",
+    "about": "A collection of stolen planets, and the home of the Voidling.",
+    "dream": null,
+    "path": "void",
+    "loop": null,
+    "ways": [
+      {
+        "title": "From Void Locus",
+        "steps": [
+          "Charge all four Deep Void Signals in [[Void Locus]].",
+          "Take the portal that opens near the top."
+        ]
+      },
+      {
+        "title": "From Commencement",
+        "steps": [
+          "Beat Mithrix on [[Commencement]].",
+          "Go back to the teleporter ring where you arrived and pet the Glass Frog 10 times. It costs 1 Lunar Coin each time.",
+          "Take the portal that opens."
+        ]
+      }
+    ],
+    "after": "Beat the Voidling to win the run.",
+    "finds": [
+      {
+        "name": "Unlock Void Fiend",
+        "text": "Beat the Voidling to unlock Void Fiend."
+      }
+    ],
+    "altars": null,
+    "monsters": [],
+    "monsterNote": "You fight the Voidling. In its later phases, monsters from the stage it copies join in."
+  },
+  {
+    "slug": "neural-sanctum",
+    "name": "Neural Sanctum",
+    "subtitle": "Mind of the Machine",
+    "stage": "final",
+    "expansion": "ac",
+    "about": "The heart of the machine, and the home of the Solus Heart.",
+    "dream": null,
+    "path": "collective",
+    "loop": null,
+    "ways": [
+      {
+        "title": "From Computational Exchange",
+        "steps": [
+          "Bring the [[Encrypted Cerebellum]] from [[Solutional Haunt]] to [[Computational Exchange]].",
+          "Use it at the Wandering CHEF there to make an [[Exposed Cerebellum]].",
+          "Offer that to SPEX and take the Decrypted Portal."
+        ]
+      }
+    ],
+    "after": "Beat the Solus Heart, then choose. Accept the offer to end the run, or refuse it to carry on. With Survivors of the Void, refusing also opens a portal to [[Void Locus]].",
+    "finds": [],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Solus Heart",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "bazaar-between-time",
+    "name": "Bazaar Between Time",
+    "subtitle": null,
+    "stage": "hidden",
+    "expansion": "base",
+    "about": "Newt's shop. The run timer stops while you're here.",
+    "dream": null,
+    "path": null,
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through a Newt Altar",
+        "steps": [
+          "Find a Newt Altar and give it 1 Lunar Coin before you finish the teleporter event. A blue orb circles the teleporter.",
+          "Finish the teleporter event and take the Blue Portal."
+        ]
+      },
+      {
+        "title": "By luck",
+        "steps": [
+          "Every stage has a small chance, 5% at first, to open a Blue Portal without an altar."
+        ]
+      }
+    ],
+    "after": "The Blue Portal takes you to the next stage. After Stage 5 it always takes you back to Stage 1.",
+    "finds": [
+      {
+        "name": "Lunar Seer",
+        "text": "For 3 Lunar Coins you pick the next environment. Each pedestal shows a hint, and every environment page here has its line."
+      },
+      {
+        "name": "Cauldrons",
+        "text": "Trade 3 common items for an uncommon one, or 5 uncommon for a legendary."
+      },
+      {
+        "name": "Way to Void Fields",
+        "text": "Drop below the platform and into the green, misty cave in the wall."
+      },
+      {
+        "name": "Ritual Gong",
+        "text": "With Hallowed Concepts, there is always one far below the Blue Portal, by two bright blue flames."
+      }
+    ],
+    "altars": null,
+    "monsters": [],
+    "monsterNote": "Only Newt. Hurt Newt too much and you get thrown out of the shop."
+  },
+  {
+    "slug": "gilded-coast",
+    "name": "Gilded Coast",
+    "subtitle": null,
+    "stage": "hidden",
+    "expansion": "base",
+    "about": "A golden beach in an endless sea, and the prison of Aurelionite.",
+    "dream": "You dream of wealth.",
+    "path": null,
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through an Altar of Gold",
+        "steps": [
+          "Find an Altar of Gold and pay for it.",
+          "Finish the teleporter event and take the Gold Portal."
+        ]
+      },
+      {
+        "title": "Through a Halcyon Shrine",
+        "steps": [
+          "With Seekers of the Storm, charge a Halcyon Shrine on Stage 4 or 5 and kill the Halcyonite.",
+          "Any stage works once you've used a Green Portal in the run."
+        ]
+      },
+      {
+        "title": "From the Bazaar",
+        "steps": [
+          "A Lunar Seer in the [[Bazaar Between Time]] sometimes offers it. Look for “You dream of wealth.”"
+        ]
+      }
+    ],
+    "after": "Beat Aurelionite and a portal to the next stage opens. With Seekers of the Storm you also get a Green Portal to the Path of the Colossus.",
+    "finds": [
+      {
+        "name": "Halcyon Beacons",
+        "text": "Aurelionite can't be hurt until all seven beacons are on. They cost gold, so save up before you turn on the fourth, which wakes the boss."
+      },
+      {
+        "name": "Reward",
+        "text": "Beat Aurelionite for a [[Halcyon Seed]] per player."
+      }
+    ],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Child",
+        "group": "common",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Halcyonite",
+        "group": "tough",
+        "expansion": "sots",
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Aurelionite",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "bulwarks-ambry",
+    "name": "Bulwark's Ambry",
+    "subtitle": null,
+    "stage": "hidden",
+    "expansion": "base",
+    "about": "The realm where you unlock artifacts. It has four versions, three of them from Seekers of the Storm.",
+    "dream": null,
+    "path": null,
+    "loop": null,
+    "ways": [
+      {
+        "title": "With an artifact code",
+        "steps": [
+          "Reach [[Sky Meadow]] or [[Helminth Hatchery]] and find the Compound Generator.",
+          "Set its nine switches to the code of the artifact you want and use the computer.",
+          "Take the Artifact Portal. You can skip the teleporter event."
+        ]
+      }
+    ],
+    "after": "Break the Artifact Reliquary to unlock the artifact. The portal back then loops you to Stage 1.",
+    "finds": [],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Wandering Vagrant",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Titan",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Overloading Worm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Elder Lemurian",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lemurian",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Scavenger",
+        "group": "boss",
+        "expansion": null,
+        "stage": 6
+      },
+      {
+        "name": "Gup",
+        "group": "tough",
+        "expansion": "sotv",
+        "stage": 1
+      },
+      {
+        "name": "Artifact Reliquary",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "void-fields",
+    "name": "Void Fields",
+    "subtitle": "Cosmic Prison",
+    "stage": "hidden",
+    "expansion": "base",
+    "about": "A prison of nine cells filled with fog that hurts you outside the safe zones.",
+    "dream": null,
+    "path": null,
+    "loop": null,
+    "ways": [
+      {
+        "title": "From the Bazaar",
+        "steps": [
+          "Go to the [[Bazaar Between Time]].",
+          "Drop below the Blue Portal platform and into the green, misty cave in the wall.",
+          "Take the purple portal at the end. It works once per run."
+        ]
+      }
+    ],
+    "after": "You can leave through the exit portal whenever you like, but you can't come back. With Survivors of the Void, finishing all nine cells opens a portal to [[Void Locus]].",
+    "finds": [
+      {
+        "name": "Nine cells",
+        "text": "Stand in each cell while it charges. You get four common items, four uncommon and one legendary."
+      },
+      {
+        "name": "Unlock Acrid",
+        "text": "Finish all nine cells."
+      }
+    ],
+    "altars": null,
+    "monsters": [],
+    "monsterNote": "A new random monster joins on every other cell, so they're different every time."
+  },
+  {
+    "slug": "a-moment-fractured",
+    "name": "A Moment, Fractured",
+    "subtitle": null,
+    "stage": "hidden",
+    "expansion": "base",
+    "about": "Floating islands in the dark, with an Obelisk on the last one.",
+    "dream": null,
+    "path": null,
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through a Celestial Portal",
+        "steps": [
+          "Loop at least once, then reach Stage 3 again.",
+          "Finish the teleporter event and take the Celestial Portal."
+        ]
+      }
+    ],
+    "after": "Use the Obelisk to end the run for 5 Lunar Coins, or take the portal below it to carry on. With [[Beads of Fealty]], the Obelisk sends you to [[A Moment, Whole]] instead.",
+    "finds": [
+      {
+        "name": "Unlock Mercenary",
+        "text": "Obliterate yourself at the Obelisk for the first time. That also unlocks [[Beads of Fealty]]."
+      }
+    ],
+    "altars": null,
+    "monsters": [],
+    "monsterNote": "Nothing attacks you here."
+  },
+  {
+    "slug": "a-moment-whole",
+    "name": "A Moment, Whole",
+    "subtitle": null,
+    "stage": "hidden",
+    "expansion": "base",
+    "about": "A bleak arena where one of four Twisted Scavengers waits for you.",
+    "dream": null,
+    "path": null,
+    "loop": null,
+    "ways": [
+      {
+        "title": "From A Moment, Fractured",
+        "steps": [
+          "Have at least one player carry [[Beads of Fealty]].",
+          "Use the Obelisk in [[A Moment, Fractured]]."
+        ]
+      }
+    ],
+    "after": "Beating the Twisted Scavenger ends the run. A player with the [[Reincarnation]] page can use it in the middle of the arena to go on to [[Commencement]].",
+    "finds": [
+      {
+        "name": "Lunar Coins",
+        "text": "Open the sack that the scavenger drops and grab the 10 coins before the screen goes black."
+      }
+    ],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Kipkip the Gentle",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Wipwip the Wild",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Twiptwip the Devotee",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Guragura the Lucky",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": "You fight one of these four."
+  },
+  {
+    "slug": "void-locus",
+    "name": "Void Locus",
+    "subtitle": "Cell IIIVIIIIIILVIIIVLVILIVLLLVVVILIVLI",
+    "stage": "hidden",
+    "expansion": "sotv",
+    "about": "A cell of the Void, with Void Cradles and Potentials in place of chests. Time keeps running here, and it counts as a stage.",
+    "dream": "You dream of potential.",
+    "path": "void",
+    "loop": null,
+    "ways": [
+      {
+        "title": "From Void Fields",
+        "steps": [
+          "Finish all nine cells in [[Void Fields]] and take the Void Portal."
+        ]
+      },
+      {
+        "title": "By luck",
+        "steps": [
+          "From Stage 7 on, finishing a teleporter event has a 10% chance to open a Void Portal.",
+          "From Stage 5 on, a Lunar Seer in the [[Bazaar Between Time]] can also offer it. Look for “You dream of potential.”"
+        ]
+      },
+      {
+        "title": "From Neural Sanctum",
+        "steps": [
+          "Beat the Solus Heart in [[Neural Sanctum]] and refuse its offer. This also needs Alloyed Collective."
+        ]
+      }
+    ],
+    "after": "Charge all four signals and a portal to [[The Planetarium]] opens near the top.",
+    "finds": [
+      {
+        "name": "Deep Void Signals",
+        "text": "There are four. Fog fills the map while one charges, so stay inside its bubble until it's done."
+      }
+    ],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Void Barnacle",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Reaver",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Jailer",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Void Devastator",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "the-simulacrum",
+    "name": "The Simulacrum",
+    "subtitle": "Threat Simulation",
+    "stage": "hidden",
+    "expansion": "sotv",
+    "about": "An endless wave mode that borrows seven maps from the normal game.",
+    "dream": null,
+    "path": null,
+    "loop": null,
+    "ways": [
+      {
+        "title": "From the main menu",
+        "steps": [
+          "Pick Simulacrum under the alternate game modes. It's open as soon as you own the expansion, and it isn't part of a normal run."
+        ]
+      }
+    ],
+    "after": "Waves keep coming until you die. Its maps are based on [[Titanic Plains]], [[Abandoned Aqueduct]], [[Aphelian Sanctuary]], [[Rallypoint Delta]], [[Abyssal Depths]], [[Sky Meadow]] and [[Commencement]].",
+    "finds": [
+      {
+        "name": "Unlock Void Fiend",
+        "text": "Finish wave 50. Beating the Voidling in [[The Planetarium]] works too."
+      }
+    ],
+    "altars": null,
+    "monsters": [],
+    "monsterNote": "Each map has its own monsters, and every fifth wave is a boss wave."
+  },
+  {
+    "slug": "computational-exchange",
+    "name": "Computational Exchange",
+    "subtitle": "Virtual Cache",
+    "stage": "hidden",
+    "expansion": "ac",
+    "about": "A shop inside the Solus network, run by SPEX.",
+    "dream": null,
+    "path": "collective",
+    "loop": null,
+    "ways": [
+      {
+        "title": "From Solutional Haunt",
+        "steps": [
+          "Beat the Solus Wing in [[Solutional Haunt]] and take the Virtual Portal."
+        ]
+      },
+      {
+        "title": "Again in the same run",
+        "steps": [
+          "Once the Solus Wing is beaten, portals that would lead to [[Conduit Canyon]] or [[Solutional Haunt]] come here instead."
+        ]
+      }
+    ],
+    "after": "Offer SPEX an [[Exposed Cerebellum]] to open the way to [[Neural Sanctum]], or take the portal behind you to carry on with the run.",
+    "finds": [
+      {
+        "name": "Wandering CHEF",
+        "text": "Behind the waterfall left of SPEX, next to a free vending machine."
+      },
+      {
+        "name": "Drone station",
+        "text": "Right of SPEX, with a drone scrapper, a drone combiner and a 3D printer."
+      },
+      {
+        "name": "Keep SPEX happy",
+        "text": "Hurt SPEX and you lose a random item and get thrown out."
+      }
+    ],
+    "altars": null,
+    "monsters": [],
+    "monsterNote": "Nothing attacks you here, unless you attack SPEX."
+  },
+  {
+    "slug": "soulbound-threshold",
+    "name": "Soulbound Threshold",
+    "subtitle": "Edge of Insight",
+    "stage": "hidden",
+    "expansion": "hc",
+    "about": "A timed ritual in five arenas that ends in a fight with the Anima Harvester.",
+    "dream": null,
+    "path": "ritual",
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through a Shrine of Descent",
+        "steps": [
+          "Collect at least as many N'tormat pages as there are players. Shredded Pages don't count.",
+          "Pray at the Shrine of Descent, then start the teleporter.",
+          "Survive the overcharge to 667% and kill the extra boss.",
+          "Take the Ritual Portal near the teleporter. This works once per run."
+        ]
+      },
+      {
+        "title": "From Neural Sanctum",
+        "steps": [
+          "Use the [[Reincarnation]] page inside the ritual zone in [[Neural Sanctum]]. The player with the N'tormat must stand in the circle."
+        ]
+      }
+    ],
+    "after": "Beat the Anima Harvester and a portal back to the run opens. Use [[Reincarnation]] at the altar to open the door to [[Terminal Lucidity]] instead.",
+    "finds": [
+      {
+        "name": "The timer",
+        "text": "You start with 210 seconds and gain 65 for each of the four challenges. If it runs out everyone dies, and Dio's Best Friend won't save you."
+      },
+      {
+        "name": "Unlock Acolyte",
+        "text": "After the boss dies, revive the fallen Acolyte with a healing or food item."
+      }
+    ],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Lynx Deadeye",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Assassin",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Berserker",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Anima Harvester",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "terminal-lucidity",
+    "name": "Terminal Lucidity",
+    "subtitle": "The Last Breath",
+    "stage": "hidden",
+    "expansion": "hc",
+    "about": "A dreamlike arena with a four-phase fight against the Echo of Providence.",
+    "dream": null,
+    "path": "ritual",
+    "loop": null,
+    "ways": [
+      {
+        "title": "From Soulbound Threshold",
+        "steps": [
+          "Finish the ritual in [[Soulbound Threshold]] and beat the Anima Harvester.",
+          "Use the [[Reincarnation]] page at the altar and walk through the door that opens."
+        ]
+      },
+      {
+        "title": "From other environments",
+        "steps": [
+          "Use [[Reincarnation]] inside the ritual zone in [[Bulwark's Ambry]], [[Helminth Hatchery]], [[Reformed Altar]] or [[Prime Meridian]].",
+          "The player with the N'tormat must stand in the circle, or the circle kills everyone in it and nobody moves on."
+        ]
+      }
+    ],
+    "after": "A Primordial Teleporter appears. It needs no charging, and you choose between going on with the run and [[Commencement]].",
+    "finds": [
+      {
+        "name": "Reward",
+        "text": "Each player gets to keep two items out of five: one legendary, two hallowed and two uncommon."
+      }
+    ],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Echo of Providence",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Corroded Wurm",
+        "group": "boss",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "winnowing-of-predation",
+    "name": "Winnowing of Predation",
+    "subtitle": "Trial of the Hunt",
+    "stage": "hidden",
+    "expansion": "hc",
+    "about": "Glowing ruins among giant branches. The three trials here test how well you gather loot.",
+    "dream": null,
+    "path": "trials",
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through a Ritual Gong",
+        "steps": [
+          "Find a Ritual Gong and hit it. The [[Bazaar Between Time]], [[Damp Caverns]], [[Tenebrous Quagmire]] and [[Lurid Basilica]] always have one.",
+          "[[Wetland Aspect]], [[Aphelian Sanctuary]], [[Scorched Acres]], [[Abyssal Depths]], [[Sundered Grove]] and [[Helminth Hatchery]] have one on half of all visits.",
+          "Take the portal. It leads to a random trial you haven't finished in this run."
+        ]
+      },
+      {
+        "title": "With Reincarnation",
+        "steps": [
+          "Use the [[Reincarnation]] page inside the ritual zone in [[Wetland Aspect]] or [[Tenebrous Quagmire]]. The trial is random here too."
+        ]
+      }
+    ],
+    "after": "Finish the trial to get a page of the N'tormat. Then leave for a normal stage, or ring the next gong for another trial. If the shared timer runs out, the run is over.",
+    "finds": [
+      {
+        "name": "Scavenger's Dream",
+        "text": "Open enough chests or lockboxes."
+      },
+      {
+        "name": "Broken Glass",
+        "text": "Break all but five of the lanterns."
+      },
+      {
+        "name": "Infernal Greed",
+        "text": "Earn enough gold."
+      },
+      {
+        "name": "Your items",
+        "text": "They're taken away during a trial. You pick up to five to keep using, and get the rest back after."
+      }
+    ],
+    "altars": null,
+    "monsters": [
+      {
+        "name": "Stone Golem",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Greater Wisp",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Brass Contraption",
+        "group": "tough",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Jellyfish",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lesser Wisp",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Assassin",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Berserker",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      },
+      {
+        "name": "Lynx Deadeye",
+        "group": "common",
+        "expansion": null,
+        "stage": 1
+      }
+    ],
+    "monsterNote": null
+  },
+  {
+    "slug": "winnowing-of-mortality",
+    "name": "Winnowing of Mortality",
+    "subtitle": "Trial of Speed",
+    "stage": "hidden",
+    "expansion": "hc",
+    "about": "A line of ruined buildings with a portal at the far end. The three trials here are obstacle courses.",
+    "dream": null,
+    "path": "trials",
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through a Ritual Gong",
+        "steps": [
+          "Find a Ritual Gong and hit it. The [[Bazaar Between Time]], [[Damp Caverns]], [[Tenebrous Quagmire]] and [[Lurid Basilica]] always have one.",
+          "[[Wetland Aspect]], [[Aphelian Sanctuary]], [[Scorched Acres]], [[Abyssal Depths]], [[Sundered Grove]] and [[Helminth Hatchery]] have one on half of all visits.",
+          "Take the portal. It leads to a random trial you haven't finished in this run."
+        ]
+      },
+      {
+        "title": "With Reincarnation",
+        "steps": [
+          "Use the [[Reincarnation]] page inside the ritual zone in [[Wetland Aspect]] or [[Tenebrous Quagmire]]. The trial is random here too."
+        ]
+      }
+    ],
+    "after": "Finish the trial to get a page of the N'tormat. Then leave for a normal stage, or ring the next gong for another trial. If the shared timer runs out, the run is over.",
+    "finds": [
+      {
+        "name": "The Agile",
+        "text": "Reach the end over jump pads."
+      },
+      {
+        "name": "The Fleet-Footed",
+        "text": "Reach the end on foot, past hazards."
+      },
+      {
+        "name": "The Conduit",
+        "text": "Reach the end on ziprails."
+      },
+      {
+        "name": "Your items",
+        "text": "They're taken away during a trial. You pick up to five to keep using, and get the rest back after."
+      }
+    ],
+    "altars": null,
+    "monsters": [],
+    "monsterNote": "These trials are about movement, not fighting."
+  },
+  {
+    "slug": "winnowing-of-survival",
+    "name": "Winnowing of Survival",
+    "subtitle": "Trial of Annihilation",
+    "stage": "hidden",
+    "expansion": "hc",
+    "about": "An arena around a big island. The three trials here are all about fighting.",
+    "dream": null,
+    "path": "trials",
+    "loop": null,
+    "ways": [
+      {
+        "title": "Through a Ritual Gong",
+        "steps": [
+          "Find a Ritual Gong and hit it. The [[Bazaar Between Time]], [[Damp Caverns]], [[Tenebrous Quagmire]] and [[Lurid Basilica]] always have one.",
+          "[[Wetland Aspect]], [[Aphelian Sanctuary]], [[Scorched Acres]], [[Abyssal Depths]], [[Sundered Grove]] and [[Helminth Hatchery]] have one on half of all visits.",
+          "Take the portal. It leads to a random trial you haven't finished in this run."
+        ]
+      },
+      {
+        "title": "With Reincarnation",
+        "steps": [
+          "Use the [[Reincarnation]] page inside the ritual zone in [[Wetland Aspect]] or [[Tenebrous Quagmire]]. The trial is random here too."
+        ]
+      }
+    ],
+    "after": "Finish the trial to get a page of the N'tormat. Then leave for a normal stage, or ring the next gong for another trial. If the shared timer runs out, the run is over.",
+    "finds": [
+      {
+        "name": "Causality",
+        "text": "Deal enough damage with items and equipment, not skills."
+      },
+      {
+        "name": "The Lesser Echoes",
+        "text": "Kill 30 weak copies of Commando."
+      },
+      {
+        "name": "The Abyss",
+        "text": "Knock 20 enemies off the map. Normal damage can't kill them."
+      },
+      {
+        "name": "Your items",
+        "text": "They're taken away during a trial. You pick up to five to keep using, and get the rest back after."
+      }
+    ],
+    "altars": null,
+    "monsters": [],
+    "monsterNote": "Which monsters you fight depends on the trial."
+  }
+]
