@@ -1,6 +1,6 @@
 import monsterData from "@/data/monsters.json";
 import { environments } from "./environments";
-import type { Environment, Monster, MonsterKind, MonsterPage } from "./types";
+import type { Environment, Monster, MonsterKind, MonsterLinks, MonsterPage } from "./types";
 
 export const monsters = monsterData as MonsterPage[];
 
@@ -30,6 +30,14 @@ export const getMonsterByName = (name: string) => byName.get(name);
 const byBody = new Map(monsters.flatMap((m) => m.bodies.map((body) => [body, m] as const)));
 /** Finds a monster by the game's internal name, such as "BeetleGuardBody" in a run report. */
 export const getMonsterByBody = (body: string) => byBody.get(body);
+
+/**
+ * Page and picture of each monster, by internal and shown name. Small enough for the browser,
+ * which reads run reports before they are sent.
+ */
+export const monsterLinks: MonsterLinks = Object.fromEntries(
+  [...byName, ...byBody].map(([name, { slug, icon }]) => [name, { slug, icon }]),
+);
 
 export const monsterIcon = ({ icon }: Pick<MonsterPage, "icon">) => `/monsters/${icon}.webp`;
 export const monsterArt = ({ slug }: Pick<MonsterPage, "slug">, small = false) =>

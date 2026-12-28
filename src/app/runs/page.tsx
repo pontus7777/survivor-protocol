@@ -4,6 +4,7 @@ import { PageTitle } from "@/components/page-title";
 import { RunRow } from "@/components/run-row";
 import { RunUploader } from "@/components/run-uploader";
 import { getItems, getSurvivors } from "@/lib/data";
+import { monsterLinks } from "@/lib/monsters";
 import { getRecentRuns } from "@/lib/run-data";
 
 export const metadata: Metadata = {
@@ -36,6 +37,7 @@ export default async function RunsPage() {
       <div className="grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_340px]">
         <div className="min-w-0">
           <RunUploader
+            monsters={monsterLinks}
             items={items.map(({ slug, name, rarity, expansion, image }) => ({ slug, name, rarity, expansion, image }))}
             survivors={survivorInfo}
           />
