@@ -1,36 +1,79 @@
-# Survivor Protocol
+<div align="center">
 
-A free Risk of Rain 2 companion: look up items, survivors, monsters and stages, and share your runs.
-Covers the base game and all four expansions.
+<a href="https://survivor-protocol.vercel.app"><img src="docs/banner.jpg" alt="Survivor Protocol, your Risk of Rain 2 companion" width="100%"></a>
 
-**[Open the site](https://survivor-protocol.vercel.app)**
+Look up items, survivors, monsters and stages, and share your runs.<br>
+Free, and covers the base game and all four expansions.
 
-[![Front page of Survivor Protocol, with a search box over a view of Titanic Plains](docs/screenshots/front-page.jpg)](https://survivor-protocol.vercel.app)
+<h3><a href="https://survivor-protocol.vercel.app">Open the site →</a></h3>
+
+<sub>Built with Next.js, TypeScript, Tailwind CSS and Supabase. Hosted on Vercel.</sub>
+
+</div>
 
 ## What you can do
 
-- **[Items](https://survivor-protocol.vercel.app/items):** look up all 257 items and pieces of equipment, and hide the expansions you don't own.
-- **[Survivors](https://survivor-protocol.vercel.app/survivors):** pick one of 21 on a screen like the game's. See stats by level, skills, skins, unlocks and the best items for them.
-- **[Runs](https://survivor-protocol.vercel.app/runs):** upload the run reports the game saves on your PC. Each run gets a page to share, with items, damage and what hurt you most. No mod or account needed.
-- **[Synergies](https://survivor-protocol.vercel.app/synergies):** see which items make each other better, which get in the way, and why.
-- **[Mechanics](https://survivor-protocol.vercel.app/mechanics):** calculate what one more copy of an item gives you, and when to stop stacking.
-- **[Environments](https://survivor-protocol.vercel.app/environments):** find every way into a stage, its Newt Altars, secrets and monsters.
-- **[Monsters](https://survivor-protocol.vercel.app/monsters):** see health, attacks and how to beat all 73 monsters and bosses, at any Eclipse level.
-- **[Status effects](https://survivor-protocol.vercel.app/status-effects):** find out what each buff and debuff icon means and how it behaves.
+<table>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/items"><img src="public/items/crowbar.webp" height="64" alt=""><br><b>Items</b></a><br>
+Look up all 257 items and pieces of equipment. Hide the expansions you don't own.
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/survivors"><img src="public/survivors/railgunner.webp" height="64" alt=""><br><b>Survivors</b></a><br>
+Pick one of 21 on a screen like the game's, with stats, skills, skins, unlocks and best items.
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/runs"><img src="public/items/delicate-watch.webp" height="64" alt=""><br><b>Runs</b></a><br>
+Upload the run reports the game saves on your PC and share a page for each. No mod or account needed.
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/synergies"><img src="public/artifacts/kin.webp" height="64" alt=""><br><b>Synergies</b></a><br>
+See which items make each other better, which get in the way, and why.
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/mechanics"><img src="public/items/soldiers-syringe.webp" height="64" alt=""><br><b>Mechanics</b></a><br>
+Calculate what one more copy of an item gives you, and when to stop stacking.
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/environments"><img src="public/environments/small/titanic-plains.webp" height="64" alt=""><br><b>Environments</b></a><br>
+Find every way into a stage, its Newt Altars, secrets and monsters.
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/monsters"><img src="public/monsters/mithrix.webp" height="64" alt=""><br><b>Monsters</b></a><br>
+Health, attacks and how to beat all 73 monsters and bosses, at any Eclipse level.
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/status-effects"><img src="public/effects/bleeding.webp" height="64" alt=""><br><b>Status effects</b></a><br>
+Find out what each buff and debuff icon means and how it behaves.
+</td>
+</tr>
+</table>
 
-| Survivors | Mechanics | Monsters |
-| --- | --- | --- |
-| ![Railgunner on the survivor select screen](docs/screenshots/survivor.jpg) | ![Stacking calculator for Soldier's Syringe](docs/screenshots/mechanics.jpg) | ![Mithrix's page with level and Eclipse pickers](docs/screenshots/monster.jpg) |
+## Screenshots
 
-## Built with
-
-Next.js, TypeScript, Tailwind CSS and Supabase (PostgreSQL). Hosted on Vercel.
+<table>
+<tr>
+<td width="50%"><a href="https://survivor-protocol.vercel.app"><img src="docs/screenshots/front-page.jpg" alt="Front page with a search box over a view of Titanic Plains"></a></td>
+<td width="50%"><a href="https://survivor-protocol.vercel.app/survivors/railgunner"><img src="docs/screenshots/survivor.jpg" alt="Railgunner on the survivor select screen"></a></td>
+</tr>
+<tr>
+<td width="50%"><a href="https://survivor-protocol.vercel.app/mechanics"><img src="docs/screenshots/mechanics.jpg" alt="Stacking calculator for Soldier's Syringe"></a></td>
+<td width="50%"><a href="https://survivor-protocol.vercel.app/monsters/mithrix"><img src="docs/screenshots/monster.jpg" alt="Mithrix's page with level and Eclipse pickers"></a></td>
+</tr>
+</table>
 
 ## Run it
 
 You need Node.js 22 or newer.
 
-```
+```bash
 npm install
 npm run dev
 ```
@@ -46,6 +89,9 @@ Then open http://localhost:3000. The site works without a database, using the da
 The site then reads items and survivors from the database, and stores uploaded runs there. Changes there show up within about an hour.
 
 ## Where things are
+
+<details>
+<summary>Show the file guide</summary>
 
 | Path | What it holds |
 | --- | --- |
@@ -77,8 +123,10 @@ The site then reads items and survivors from the database, and stores uploaded r
 | `src/app/sitemap.ts` | List of pages for search engines |
 | `src/lib/game.ts` | Rarity colors, expansions and stat formulas |
 | `src/components` | Page sections and interface parts |
-| `docs/screenshots` | Pictures used in this file |
+| `docs` | Banner and screenshots used in this file |
 | `supabase` | Database schema and seed data |
+
+</details>
 
 ## Data and artwork
 
@@ -94,4 +142,5 @@ merchandise. Keep the site free and ad-free while it uses this artwork.
 The front page video is a camera move through still images of the game from the wiki, including the
 publisher's store screenshots. No player's recording is used in it.
 
-This is an unofficial fan project, not affiliated with Gearbox, 2K or Hopoo Games.
+> [!NOTE]
+> This is an unofficial fan project, not affiliated with Gearbox, 2K or Hopoo Games.
