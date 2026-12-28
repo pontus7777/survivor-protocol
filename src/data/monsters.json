@@ -60,7 +60,9 @@
         "why": "The wiki describes them but gives no numbers."
       }
     ],
-    "wiki": "Alloy Hunter"
+    "wiki": "Alloy Hunter",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "alloy-worship-unit",
@@ -111,7 +113,8 @@
       {
         "name": "Probe Launch",
         "text": "Calls 3 Solus Probes.",
-        "hits": []
+        "hits": [],
+        "cooldown": 45
       }
     ],
     "beat": [
@@ -134,7 +137,14 @@
         "why": "The wiki gives a number for the circles but not for the orbs. It does warn that a few orbs can kill you."
       }
     ],
-    "wiki": "Alloy Worship Unit"
+    "wiki": "Alloy Worship Unit",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 7,
+        "text": "Its shield is up almost all the time once it falls below half health. Save your strongest attacks for that moment."
+      }
+    ]
   },
   {
     "slug": "anima-harvester",
@@ -212,7 +222,8 @@
             "percent": 300,
             "note": "per bramble"
           }
-        ]
+        ],
+        "cooldown": 115
       },
       {
         "name": "Soul Storm",
@@ -244,7 +255,9 @@
         "why": "The game doesn't name or describe them. The wiki worked them out from the game's files and says the list may be incomplete."
       }
     ],
-    "wiki": "Anima Harvester"
+    "wiki": "Anima Harvester",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "artifact-reliquary",
@@ -287,7 +300,14 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Artifact Reliquary"
+    "wiki": "Artifact Reliquary",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "You can't meet it. The artifact portal doesn't open in Eclipse."
+      }
+    ]
   },
   {
     "slug": "aurelionite",
@@ -361,7 +381,9 @@
     "effects": [],
     "drop": "halcyon-seed",
     "doubts": [],
-    "wiki": "Aurelionite"
+    "wiki": "Aurelionite",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "corroded-wurm",
@@ -445,7 +467,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Corroded Wurm"
+    "wiki": "Corroded Wurm",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "echo-of-providence",
@@ -478,23 +502,27 @@
     "attacks": [
       {
         "name": "Sword swipe",
-        "text": "Every 6 seconds.",
-        "hits": []
+        "text": "A cut with its sword.",
+        "hits": [],
+        "cooldown": 6
       },
       {
         "name": "Teleport slam",
-        "text": "Teleports, then comes down hard. Every 15 seconds.",
-        "hits": []
+        "text": "Teleports, then comes down hard.",
+        "hits": [],
+        "cooldown": 15
       },
       {
         "name": "Dash",
-        "text": "Chases you with a dash. Every 10 seconds.",
-        "hits": []
+        "text": "Chases you with a dash.",
+        "hits": [],
+        "cooldown": 10
       },
       {
         "name": "Arena attack",
-        "text": "Hits the whole arena every 70 seconds, or every 40 seconds in phase 3. In phase 3 it can also send shadow clones with lasers.",
-        "hits": []
+        "text": "Hits the whole arena. In phase 3 it comes back almost twice as fast, and it can also send shadow clones with lasers.",
+        "hits": [],
+        "cooldown": 70
       },
       {
         "name": "Final pulse",
@@ -526,7 +554,9 @@
         "why": "The wiki says it looks like the fog in The Wake, but hasn't confirmed it."
       }
     ],
-    "wiki": "Echo of Providence"
+    "wiki": "Echo of Providence",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "false-son",
@@ -595,7 +625,8 @@
             "percent": 240,
             "note": "pillar, once a second"
           }
-        ]
+        ],
+        "cooldown": 8
       },
       {
         "name": "Corrupted Paths",
@@ -605,7 +636,8 @@
             "percent": 200,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 4
       },
       {
         "name": "Tainted Offering",
@@ -615,7 +647,8 @@
             "percent": 200,
             "note": "per spike, 9 spikes"
           }
-        ]
+        ],
+        "cooldown": 6
       },
       {
         "name": "Lunar Rain",
@@ -625,12 +658,14 @@
             "percent": 100,
             "note": "landing blast"
           }
-        ]
+        ],
+        "cooldown": 20
       },
       {
         "name": "Laser Gaze",
         "text": "From phase 2. The statue in the background follows you with a laser for 9 seconds.",
-        "hits": []
+        "hits": [],
+        "cooldown": 35
       },
       {
         "name": "Prime Devastator",
@@ -644,7 +679,8 @@
             "percent": 600,
             "note": "per orb"
           }
-        ]
+        ],
+        "cooldown": 45
       }
     ],
     "beat": [
@@ -664,7 +700,14 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "False Son (Boss)"
+    "wiki": "False Son (Boss)",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "You can fight him, but you can't end the run here. You still have to beat [[Mithrix]]."
+      }
+    ]
   },
   {
     "slug": "mithrix",
@@ -714,7 +757,8 @@
             "percent": 1200,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 4
       },
       {
         "name": "Hammer Swing",
@@ -724,7 +768,8 @@
             "percent": 200,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 5
       },
       {
         "name": "Needle Barrage",
@@ -734,7 +779,8 @@
             "percent": 60,
             "note": "per needle, 12 needles"
           }
-        ]
+        ],
+        "cooldown": 6
       },
       {
         "name": "Shock Wave",
@@ -744,7 +790,8 @@
             "percent": 400,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 30
       },
       {
         "name": "Spinning pillars",
@@ -754,7 +801,8 @@
             "percent": 900,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 8
       },
       {
         "name": "Lunar Orbs",
@@ -769,7 +817,8 @@
             "note": "per orb"
           }
         ],
-        "form": "Phase 4"
+        "form": "Phase 4",
+        "cooldown": 8
       }
     ],
     "beat": [
@@ -791,7 +840,18 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Mithrix"
+    "wiki": "Mithrix",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 4,
+        "text": "He runs so fast that his swings can carry him past you."
+      },
+      {
+        "level": 7,
+        "text": "He jumps into the sky twice as often, and each jump clears the debuffs you put on him."
+      }
+    ]
   },
   {
     "slug": "solus-heart",
@@ -857,7 +917,14 @@
         "why": "The wiki describes them but gives no numbers."
       }
     ],
-    "wiki": "Solus Heart"
+    "wiki": "Solus Heart",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "You can fight it, but you can't end the run here. Its offer is turned down for you, you get a legendary item and the run goes on."
+      }
+    ]
   },
   {
     "slug": "solus-wing",
@@ -927,7 +994,9 @@
         "why": "The wiki doesn't list its attacks with numbers."
       }
     ],
-    "wiki": "Solus Wing"
+    "wiki": "Solus Wing",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "twisted-scavenger",
@@ -1013,7 +1082,14 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Twisted Scavenger"
+    "wiki": "Twisted Scavenger",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "You can't meet it. Celestial Orbs and [[Beads of Fealty]] don't appear in Eclipse."
+      }
+    ]
   },
   {
     "slug": "voidling",
@@ -1053,7 +1129,8 @@
             "percent": 30,
             "note": "per missile, 30 missiles"
           }
-        ]
+        ],
+        "cooldown": 10
       },
       {
         "name": "Laser Burst",
@@ -1071,7 +1148,8 @@
             "percent": 80,
             "note": "pool, 5 times a second"
           }
-        ]
+        ],
+        "cooldown": 10
       },
       {
         "name": "Sweeping Beam",
@@ -1081,12 +1159,14 @@
             "percent": 133.33,
             "note": "per tick, about 5 ticks as it passes"
           }
-        ]
+        ],
+        "cooldown": 40
       },
       {
         "name": "Black Hole",
         "text": "From phase 2, below 40% health. Pulls you in for 10 seconds and kills on touch, even through extra lives.",
-        "hits": []
+        "hits": [],
+        "cooldown": 60
       }
     ],
     "beat": [
@@ -1104,7 +1184,18 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Voidling"
+    "wiki": "Voidling",
+    "voidTeam": true,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "[[Void Locus]] is closed. Beat [[Mithrix]] first, then pet the glass frog at the start of [[Commencement]] ten times. That costs 10 Lunar Coins."
+      },
+      {
+        "level": 1,
+        "text": "If you die here the run counts as a loss, even though you beat Mithrix."
+      }
+    ]
   },
   {
     "slug": "beetle-queen",
@@ -1144,17 +1235,20 @@
             "percent": 26,
             "note": "pool, twice a second"
           }
-        ]
+        ],
+        "cooldown": 10
       },
       {
         "name": "Beetlejuice Spawn",
         "text": "Flying beetles that follow you. They do no damage, but each stack of [[Beetle Juice]] takes 5% of your speed, attack speed and damage.",
-        "hits": []
+        "hits": [],
+        "cooldown": 20
       },
       {
         "name": "Summon Beetles",
-        "text": "Calls 2 Beetle Guards every 28 seconds.",
-        "hits": []
+        "text": "Calls 2 Beetle Guards.",
+        "hits": [],
+        "cooldown": 28
       }
     ],
     "beat": [
@@ -1173,7 +1267,9 @@
     ],
     "drop": "queens-gland",
     "doubts": [],
-    "wiki": "Beetle Queen"
+    "wiki": "Beetle Queen",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "clay-dunestrider",
@@ -1213,7 +1309,8 @@
             "percent": 33.3,
             "note": "6 times a second within 10 m"
           }
-        ]
+        ],
+        "cooldown": 60
       },
       {
         "name": "Clay Pot Barrage",
@@ -1223,7 +1320,8 @@
             "percent": 100,
             "note": "per pot, 11 pots"
           }
-        ]
+        ],
+        "cooldown": 10
       },
       {
         "name": "Rolling Tar Balls",
@@ -1233,7 +1331,8 @@
             "percent": 200,
             "note": "per ball, 3 balls"
           }
-        ]
+        ],
+        "cooldown": 20
       }
     ],
     "beat": [
@@ -1250,7 +1349,9 @@
     ],
     "drop": "mired-urn",
     "doubts": [],
-    "wiki": "Clay Dunestrider"
+    "wiki": "Clay Dunestrider",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "grandparent",
@@ -1281,7 +1382,8 @@
       {
         "name": "Solar Flare",
         "text": "Below 50% health it hangs a sun above itself for 14 seconds. Its light adds [[Overheat]] within 200 m, and then [[Burn]].",
-        "hits": []
+        "hits": [],
+        "cooldown": 30
       },
       {
         "name": "Rock Throw",
@@ -1295,12 +1397,14 @@
             "percent": 30,
             "note": "per small rock, 5 rocks"
           }
-        ]
+        ],
+        "cooldown": 2
       },
       {
         "name": "Gravity Orb",
         "text": "A slow orb that goes through walls and pulls you in from 20 m.",
-        "hits": []
+        "hits": [],
+        "cooldown": 10
       }
     ],
     "beat": [
@@ -1318,7 +1422,14 @@
     ],
     "drop": "planula",
     "doubts": [],
-    "wiki": "Grandparent"
+    "wiki": "Grandparent",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "Being thrown around by its arrival or its rocks can now kill you when you land. Stay back while it appears."
+      }
+    ]
   },
   {
     "slug": "grovetender",
@@ -1354,7 +1465,8 @@
             "percent": 100,
             "note": "per wisp, 18 wisps"
           }
-        ]
+        ],
+        "cooldown": 7
       },
       {
         "name": "Scorched Chains",
@@ -1364,7 +1476,8 @@
             "percent": 100,
             "note": "per chain"
           }
-        ]
+        ],
+        "cooldown": 1
       }
     ],
     "beat": [
@@ -1381,7 +1494,9 @@
     "effects": [],
     "drop": "little-disciple",
     "doubts": [],
-    "wiki": "Grovetender"
+    "wiki": "Grovetender",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "imp-overlord",
@@ -1417,7 +1532,8 @@
             "percent": 200,
             "note": "per hit, 5 hits"
           }
-        ]
+        ],
+        "cooldown": 1
       },
       {
         "name": "Blink",
@@ -1427,7 +1543,8 @@
             "percent": 400,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 9
       },
       {
         "name": "Void Spike",
@@ -1437,7 +1554,8 @@
             "percent": 30,
             "note": "per spike, 6 spikes"
           }
-        ]
+        ],
+        "cooldown": 3
       }
     ],
     "beat": [
@@ -1456,7 +1574,9 @@
     ],
     "drop": "shatterspleen",
     "doubts": [],
-    "wiki": "Imp Overlord"
+    "wiki": "Imp Overlord",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "lynx-totem",
@@ -1500,7 +1620,8 @@
             "percent": 250,
             "note": "spire coming up"
           }
-        ]
+        ],
+        "cooldown": 13
       },
       {
         "name": "Summon",
@@ -1510,12 +1631,14 @@
             "percent": 150,
             "note": "burst"
           }
-        ]
+        ],
+        "cooldown": 22
       },
       {
         "name": "Sacrifice Ally",
         "text": "Kills one of its own within 32 m to make up to six soul traps around itself.",
-        "hits": []
+        "hits": [],
+        "cooldown": 13
       }
     ],
     "beat": [
@@ -1540,7 +1663,9 @@
         "why": "The wiki says it looks immune, based on the game's files. We haven't tested it."
       }
     ],
-    "wiki": "Lynx Totem"
+    "wiki": "Lynx Totem",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "magma-worm",
@@ -1586,7 +1711,8 @@
             "percent": 100,
             "note": "per fireball, 5 fireballs"
           }
-        ]
+        ],
+        "cooldown": 30
       }
     ],
     "beat": [
@@ -1602,7 +1728,9 @@
     ],
     "drop": "molten-perforator",
     "doubts": [],
-    "wiki": "Magma Worm"
+    "wiki": "Magma Worm",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "overloading-worm",
@@ -1648,7 +1776,8 @@
             "percent": 100,
             "note": "per orb, 5 orbs"
           }
-        ]
+        ],
+        "cooldown": 30
       }
     ],
     "beat": [
@@ -1662,7 +1791,9 @@
     "effects": [],
     "drop": "charged-perforator",
     "doubts": [],
-    "wiki": "Overloading Worm"
+    "wiki": "Overloading Worm",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "scavenger",
@@ -1698,7 +1829,8 @@
             "percent": 300,
             "note": "per shot, 12 shots"
           }
-        ]
+        ],
+        "cooldown": 6
       },
       {
         "name": "Thqwibs",
@@ -1708,12 +1840,14 @@
             "percent": 400,
             "note": "per bomb, 8 bombs"
           }
-        ]
+        ],
+        "cooldown": 8
       },
       {
         "name": "Scavenge Item",
         "text": "Below 50% health it sits down and finds more items: 5 common, 2 uncommon or 1 legendary.",
-        "hits": []
+        "hits": [],
+        "cooldown": 19
       }
     ],
     "beat": [
@@ -1730,7 +1864,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Scavenger"
+    "wiki": "Scavenger",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "shruum",
@@ -1770,7 +1906,8 @@
             "percent": 125,
             "note": "mushroom"
           }
-        ]
+        ],
+        "cooldown": 7
       },
       {
         "name": "Mycelium Cage",
@@ -1780,7 +1917,8 @@
             "percent": 250,
             "note": "per wall"
           }
-        ]
+        ],
+        "cooldown": 15
       },
       {
         "name": "Regrowth",
@@ -1794,7 +1932,8 @@
             "percent": 350,
             "note": "landing"
           }
-        ]
+        ],
+        "cooldown": 20
       }
     ],
     "beat": [
@@ -1815,7 +1954,9 @@
         "why": "The wiki says it looks immune, based on the game's files. We haven't tested it."
       }
     ],
-    "wiki": "Shruum"
+    "wiki": "Shruum",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "solus-amalgamator",
@@ -1854,7 +1995,8 @@
             "percent": 60,
             "note": "3 times a second"
           }
-        ]
+        ],
+        "cooldown": 7
       },
       {
         "name": "Homing Orbs",
@@ -1864,7 +2006,8 @@
             "percent": 500,
             "note": "per orb, 4 orbs"
           }
-        ]
+        ],
+        "cooldown": 15
       },
       {
         "name": "Melee explosion",
@@ -1874,7 +2017,8 @@
             "percent": 666,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 5
       },
       {
         "name": "Groundstrike",
@@ -1884,7 +2028,8 @@
             "percent": 1000,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 10
       }
     ],
     "beat": [
@@ -1909,7 +2054,9 @@
         "why": "The game doesn't name them. These names are the wiki's."
       }
     ],
-    "wiki": "Solus Amalgamator"
+    "wiki": "Solus Amalgamator",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "solus-control-unit",
@@ -1945,7 +2092,8 @@
             "percent": 100,
             "note": "per orb, 6 orbs"
           }
-        ]
+        ],
+        "cooldown": 6
       },
       {
         "name": "Charged Detonation",
@@ -1955,12 +2103,14 @@
             "percent": 400,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 15
       },
       {
         "name": "Probe Launch",
-        "text": "Calls 3 Solus Probes every 45 seconds, if fewer are alive.",
-        "hits": []
+        "text": "Calls 3 Solus Probes, if fewer are alive.",
+        "hits": [],
+        "cooldown": 45
       }
     ],
     "beat": [
@@ -1979,7 +2129,14 @@
     ],
     "drop": "empathy-cores",
     "doubts": [],
-    "wiki": "Solus Control Unit"
+    "wiki": "Solus Control Unit",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "Its blue circle throws you high up, and now the fall can kill you. Keep a jump or a movement skill for the landing."
+      }
+    ]
   },
   {
     "slug": "stone-titan",
@@ -2015,7 +2172,8 @@
             "percent": 300,
             "note": "if all 24 ticks hit"
           }
-        ]
+        ],
+        "cooldown": 20
       },
       {
         "name": "Stone Fist",
@@ -2025,7 +2183,8 @@
             "percent": 100,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 10
       },
       {
         "name": "Stone Construct",
@@ -2035,7 +2194,8 @@
             "percent": 30,
             "note": "per shot, 13 shots"
           }
-        ]
+        ],
+        "cooldown": 40
       }
     ],
     "beat": [
@@ -2052,7 +2212,14 @@
     "effects": [],
     "drop": "titanic-knurl",
     "doubts": [],
-    "wiki": "Stone Titan"
+    "wiki": "Stone Titan",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "Its fist throws you high up, and now the fall can kill you. Keep a jump or a movement skill for the landing."
+      }
+    ]
   },
   {
     "slug": "void-devastator",
@@ -2088,7 +2255,8 @@
             "percent": 80,
             "note": "per orb, 10 orbs"
           }
-        ]
+        ],
+        "cooldown": 3
       },
       {
         "name": "Black Bomb",
@@ -2102,7 +2270,8 @@
             "percent": 600,
             "note": "per white orb it sets off"
           }
-        ]
+        ],
+        "cooldown": 4
       },
       {
         "name": "Void Missiles",
@@ -2112,7 +2281,8 @@
             "percent": 30,
             "note": "per missile, 14 missiles"
           }
-        ]
+        ],
+        "cooldown": 8
       },
       {
         "name": "Implosion Cluster",
@@ -2133,8 +2303,15 @@
     },
     "effects": [],
     "drop": "newly-hatched-zoea",
-    "doubts": [],
-    "wiki": "Void Devastator"
+    "doubts": [
+      {
+        "question": "Does Eclipse make it faster?",
+        "why": "The wiki says void monsters skip the Eclipse speed and cooldown bonuses. It also says a Void family event puts them on the normal monster side by mistake, so those may still get the bonuses."
+      }
+    ],
+    "wiki": "Void Devastator",
+    "voidTeam": true,
+    "eclipse": []
   },
   {
     "slug": "wandering-vagrant",
@@ -2170,7 +2347,8 @@
             "percent": 2000,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 15
       },
       {
         "name": "Orb Volley",
@@ -2180,7 +2358,8 @@
             "percent": 400,
             "note": "per orb, 6 orbs"
           }
-        ]
+        ],
+        "cooldown": 10
       },
       {
         "name": "Homing Orb Bomb",
@@ -2190,7 +2369,8 @@
             "percent": 600,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 12
       }
     ],
     "beat": [
@@ -2207,7 +2387,9 @@
     "effects": [],
     "drop": "genesis-loop",
     "doubts": [],
-    "wiki": "Wandering Vagrant"
+    "wiki": "Wandering Vagrant",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "xi-construct",
@@ -2247,17 +2429,20 @@
             "percent": 400,
             "note": "explosion"
           }
-        ]
+        ],
+        "cooldown": 8
       },
       {
         "name": "Xi Barrier",
         "text": "Below 50% health it hides in a bubble for 10 seconds that blocks shots from outside.",
-        "hits": []
+        "hits": [],
+        "cooldown": 15
       },
       {
         "name": "Tetra Alpha",
         "text": "Carries four Alpha Constructs and replaces the ones you kill.",
-        "hits": []
+        "hits": [],
+        "cooldown": 4
       }
     ],
     "beat": [
@@ -2274,7 +2459,14 @@
     "effects": [],
     "drop": "defense-nucleus",
     "doubts": [],
-    "wiki": "Xi Construct"
+    "wiki": "Xi Construct",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 7,
+        "text": "It hides in its bubble twice as often. Step inside the bubble to keep hitting it."
+      }
+    ]
   },
   {
     "slug": "beetle-guard",
@@ -2310,7 +2502,8 @@
             "percent": 440,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 3
       },
       {
         "name": "Sunder",
@@ -2320,7 +2513,8 @@
             "percent": 300,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 8
       }
     ],
     "beat": [
@@ -2337,7 +2531,14 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Beetle Guard"
+    "wiki": "Beetle Guard",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "Its slam throws you into the air, and now the fall can kill you. Keep a jump or a movement skill for the landing."
+      }
+    ]
   },
   {
     "slug": "bighorn-bison",
@@ -2373,7 +2574,8 @@
             "percent": 300,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 8
       },
       {
         "name": "Headbutt",
@@ -2383,7 +2585,8 @@
             "percent": 300,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 3
       }
     ],
     "beat": [
@@ -2396,7 +2599,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Bighorn Bison"
+    "wiki": "Bighorn Bison",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "brass-contraption",
@@ -2432,7 +2637,8 @@
             "percent": 500,
             "note": "per ball, 3 balls"
           }
-        ]
+        ],
+        "cooldown": 5
       }
     ],
     "beat": [
@@ -2446,7 +2652,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Brass Contraption"
+    "wiki": "Brass Contraption",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "clay-apothecary",
@@ -2486,7 +2694,8 @@
             "percent": 400,
             "note": "mortar"
           }
-        ]
+        ],
+        "cooldown": 8
       },
       {
         "name": "Tar Fling",
@@ -2496,7 +2705,8 @@
             "percent": 150,
             "note": "per ball, 4 balls"
           }
-        ]
+        ],
+        "cooldown": 6
       }
     ],
     "beat": [
@@ -2511,7 +2721,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Clay Apothecary"
+    "wiki": "Clay Apothecary",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "clay-templar",
@@ -2552,7 +2764,8 @@
       {
         "name": "Tar Blast",
         "text": "Pushes you away and covers you in [[Tar]], within 20 m.",
-        "hits": []
+        "hits": [],
+        "cooldown": 2
       }
     ],
     "beat": [
@@ -2568,7 +2781,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Clay Templar"
+    "wiki": "Clay Templar",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "elder-lemurian",
@@ -2604,7 +2819,8 @@
             "percent": 200,
             "note": "per fireball, 5 fireballs"
           }
-        ]
+        ],
+        "cooldown": 4
       },
       {
         "name": "Fire Breath",
@@ -2614,7 +2830,8 @@
             "percent": 500,
             "note": "if everything hits"
           }
-        ]
+        ],
+        "cooldown": 1
       }
     ],
     "beat": [
@@ -2633,7 +2850,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Elder Lemurian"
+    "wiki": "Elder Lemurian",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "greater-wisp",
@@ -2669,7 +2888,8 @@
             "percent": 300,
             "note": "per fireball, 2 fireballs"
           }
-        ]
+        ],
+        "cooldown": 3
       }
     ],
     "beat": [
@@ -2685,7 +2905,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Greater Wisp"
+    "wiki": "Greater Wisp",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "gup",
@@ -2743,13 +2965,14 @@
     "attacks": [
       {
         "name": "Spikes",
-        "text": "Spikes shoot out all around it, further than they look. Every 3 seconds.",
+        "text": "Spikes shoot out all around it, further than they look.",
         "hits": [
           {
             "percent": 300,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 3
       },
       {
         "name": "Mitosis",
@@ -2771,7 +2994,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Gup"
+    "wiki": "Gup",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "halcyonite",
@@ -2807,7 +3032,8 @@
             "percent": 150,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 3
       },
       {
         "name": "Sword Thrust",
@@ -2817,7 +3043,8 @@
             "percent": 150,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 5
       },
       {
         "name": "Whirlwind",
@@ -2827,7 +3054,8 @@
             "percent": 90,
             "note": "per second"
           }
-        ]
+        ],
+        "cooldown": 10
       },
       {
         "name": "Triple Laser",
@@ -2837,7 +3065,8 @@
             "percent": 250,
             "note": "per laser, 3 lasers"
           }
-        ]
+        ],
+        "cooldown": 10
       }
     ],
     "beat": [
@@ -2859,7 +3088,9 @@
         "why": "The wiki calls it an upgraded Stone Golem laser but gives no number. We show the Golem's 250%."
       }
     ],
-    "wiki": "Halcyonite"
+    "wiki": "Halcyonite",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "lunar-chimera-golem",
@@ -2895,7 +3126,8 @@
             "percent": 100,
             "note": "per ball, 10 balls"
           }
-        ]
+        ],
+        "cooldown": 3
       }
     ],
     "beat": [
@@ -2911,7 +3143,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Lunar Chimera (Golem)"
+    "wiki": "Lunar Chimera (Golem)",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "lunar-chimera-wisp",
@@ -2947,7 +3181,8 @@
             "percent": 20,
             "note": "per bullet, 20 a second"
           }
-        ]
+        ],
+        "cooldown": 20
       },
       {
         "name": "Tracking Bomb",
@@ -2957,7 +3192,8 @@
             "percent": 500,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 12
       }
     ],
     "beat": [
@@ -2976,7 +3212,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Lunar Chimera (Wisp)"
+    "wiki": "Lunar Chimera (Wisp)",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "lynx-berserker",
@@ -3012,7 +3250,8 @@
             "percent": 100,
             "note": "per cut, 2 cuts"
           }
-        ]
+        ],
+        "cooldown": 1
       },
       {
         "name": "Frenzied Pound",
@@ -3022,7 +3261,8 @@
             "percent": 120,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 10
       }
     ],
     "beat": [
@@ -3040,7 +3280,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Lynx Berserker"
+    "wiki": "Lynx Berserker",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "parent",
@@ -3076,12 +3318,14 @@
             "percent": 400,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 2
       },
       {
         "name": "Teleport",
         "text": "Jumps up to 30 m closer once it has seen you.",
-        "hits": []
+        "hits": [],
+        "cooldown": 4
       }
     ],
     "beat": [
@@ -3097,7 +3341,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Parent"
+    "wiki": "Parent",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "scorch-worm",
@@ -3147,7 +3393,8 @@
             "percent": 20,
             "note": "burning ground, 4 times a second"
           }
-        ]
+        ],
+        "cooldown": 8
       }
     ],
     "beat": [
@@ -3163,7 +3410,14 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Scorch Worm"
+    "wiki": "Scorch Worm",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "It throws you up when it bursts out, and now the fall can kill you. Keep a jump or a movement skill for the landing."
+      }
+    ]
   },
   {
     "slug": "solus-invalidator",
@@ -3200,7 +3454,8 @@
             "percent": 100,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 4
       },
       {
         "name": "Detonate",
@@ -3210,7 +3465,8 @@
             "percent": 100,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 10
       }
     ],
     "beat": [
@@ -3229,7 +3485,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Solus Invalidator"
+    "wiki": "Solus Invalidator",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "solus-transporter",
@@ -3265,7 +3523,8 @@
             "percent": 300,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 12
       }
     ],
     "beat": [
@@ -3282,7 +3541,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Solus Transporter"
+    "wiki": "Solus Transporter",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "stone-golem",
@@ -3318,7 +3579,8 @@
             "percent": 250,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 5
       },
       {
         "name": "Seismic Slam",
@@ -3328,7 +3590,8 @@
             "percent": 300,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 1
       }
     ],
     "beat": [
@@ -3345,7 +3608,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Stone Golem"
+    "wiki": "Stone Golem",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "void-barnacle",
@@ -3396,8 +3661,15 @@
     },
     "effects": [],
     "drop": null,
-    "doubts": [],
-    "wiki": "Void Barnacle"
+    "doubts": [
+      {
+        "question": "Does Eclipse make it faster?",
+        "why": "The wiki says void monsters skip the Eclipse speed and cooldown bonuses. It also says a Void family event puts them on the normal monster side by mistake, so those may still get the bonuses."
+      }
+    ],
+    "wiki": "Void Barnacle",
+    "voidTeam": true,
+    "eclipse": []
   },
   {
     "slug": "void-jailer",
@@ -3433,7 +3705,8 @@
             "percent": 200,
             "note": "per dart, 12 darts"
           }
-        ]
+        ],
+        "cooldown": 4
       },
       {
         "name": "Nullifying Pull",
@@ -3443,7 +3716,8 @@
             "percent": 30,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 10
       },
       {
         "name": "Seeking Implosion",
@@ -3466,8 +3740,15 @@
       "nullified"
     ],
     "drop": null,
-    "doubts": [],
-    "wiki": "Void Jailer"
+    "doubts": [
+      {
+        "question": "Does Eclipse make it faster?",
+        "why": "The wiki says void monsters skip the Eclipse speed and cooldown bonuses. It also says a Void family event puts them on the normal monster side by mistake, so those may still get the bonuses."
+      }
+    ],
+    "wiki": "Void Jailer",
+    "voidTeam": true,
+    "eclipse": []
   },
   {
     "slug": "void-reaver",
@@ -3526,8 +3807,15 @@
       "nullified"
     ],
     "drop": null,
-    "doubts": [],
-    "wiki": "Void Reaver"
+    "doubts": [
+      {
+        "question": "Does Eclipse make it faster?",
+        "why": "The wiki says void monsters skip the Eclipse speed and cooldown bonuses. It also says a Void family event puts them on the normal monster side by mistake, so those may still get the bonuses."
+      }
+    ],
+    "wiki": "Void Reaver",
+    "voidTeam": true,
+    "eclipse": []
   },
   {
     "slug": "alloy-vulture",
@@ -3563,7 +3851,8 @@
             "percent": 230,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 1
       },
       {
         "name": "Fly and land",
@@ -3581,7 +3870,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Alloy Vulture"
+    "wiki": "Alloy Vulture",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "alpha-construct",
@@ -3641,7 +3932,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Alpha Construct"
+    "wiki": "Alpha Construct",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "beetle",
@@ -3693,7 +3986,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Beetle"
+    "wiki": "Beetle",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "blind-pest",
@@ -3729,7 +4024,8 @@
             "percent": 200,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 1
       }
     ],
     "beat": [
@@ -3742,7 +4038,14 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Blind Pest"
+    "wiki": "Blind Pest",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 7,
+        "text": "Hardly changes, because its spit takes 2 seconds to finish anyway."
+      }
+    ]
   },
   {
     "slug": "blind-vermin",
@@ -3791,7 +4094,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Blind Vermin"
+    "wiki": "Blind Vermin",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "child",
@@ -3827,7 +4132,8 @@
             "percent": 600,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 4
       },
       {
         "name": "Teleport",
@@ -3845,7 +4151,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Child"
+    "wiki": "Child",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "hermit-crab",
@@ -3881,7 +4189,8 @@
             "percent": 400,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 3
       }
     ],
     "beat": [
@@ -3895,7 +4204,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Hermit Crab"
+    "wiki": "Hermit Crab",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "imp",
@@ -3931,12 +4242,14 @@
             "percent": 150,
             "note": "per slash, 2 slashes"
           }
-        ]
+        ],
+        "cooldown": 1
       },
       {
         "name": "Abyssal Blink",
         "text": "Teleports about 9 m, often in a zigzag. Up to three times in a row.",
-        "hits": []
+        "hits": [],
+        "cooldown": 5
       }
     ],
     "beat": [
@@ -3954,7 +4267,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Imp"
+    "wiki": "Imp",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "jellyfish",
@@ -4007,7 +4322,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Jellyfish"
+    "wiki": "Jellyfish",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "larva",
@@ -4043,7 +4360,8 @@
             "percent": 320,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 5
       }
     ],
     "beat": [
@@ -4059,7 +4377,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Larva"
+    "wiki": "Larva",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "lemurian",
@@ -4105,7 +4425,8 @@
             "percent": 200,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 1
       }
     ],
     "beat": [
@@ -4120,7 +4441,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Lemurian"
+    "wiki": "Lemurian",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "lesser-wisp",
@@ -4156,7 +4479,8 @@
             "percent": 150,
             "note": "per shot, 3 shots"
           }
-        ]
+        ],
+        "cooldown": 4
       }
     ],
     "beat": [
@@ -4172,7 +4496,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Lesser Wisp"
+    "wiki": "Lesser Wisp",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "lunar-chimera-exploder",
@@ -4208,7 +4534,8 @@
             "percent": 100,
             "note": "per shot, 3 shots"
           }
-        ]
+        ],
+        "cooldown": 1
       },
       {
         "name": "Lunar Blaze",
@@ -4234,7 +4561,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Lunar Chimera (Exploder)"
+    "wiki": "Lunar Chimera (Exploder)",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "lynx-assassin",
@@ -4274,12 +4603,14 @@
             "percent": 90,
             "note": "poison, over 1.8 seconds"
           }
-        ]
+        ],
+        "cooldown": 6
       },
       {
         "name": "Hunter Cloak",
         "text": "Turns invisible until it attacks.",
-        "hits": []
+        "hits": [],
+        "cooldown": 3
       }
     ],
     "beat": [
@@ -4298,7 +4629,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Lynx Assassin"
+    "wiki": "Lynx Assassin",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "lynx-deadeye",
@@ -4334,7 +4667,8 @@
             "percent": 80,
             "note": "per arrow, 3 arrows"
           }
-        ]
+        ],
+        "cooldown": 3
       }
     ],
     "beat": [
@@ -4350,7 +4684,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Lynx Deadeye"
+    "wiki": "Lynx Deadeye",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "mini-mushrum",
@@ -4390,7 +4726,8 @@
             "percent": 40,
             "note": "burning ground, 5 times a second"
           }
-        ]
+        ],
+        "cooldown": 10
       },
       {
         "name": "Ingrain",
@@ -4408,7 +4745,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Mini Mushrum"
+    "wiki": "Mini Mushrum",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "solus-distributor",
@@ -4445,12 +4784,14 @@
             "percent": 250,
             "note": "per mine"
           }
-        ]
+        ],
+        "cooldown": 11
       },
       {
         "name": "Teleport",
-        "text": "Jumps 10 to 40 m away every 12 seconds.",
-        "hits": []
+        "text": "Jumps 10 to 40 m away.",
+        "hits": [],
+        "cooldown": 12
       }
     ],
     "beat": [
@@ -4467,7 +4808,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Solus Distributor"
+    "wiki": "Solus Distributor",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "solus-extractor",
@@ -4503,7 +4846,8 @@
             "percent": 100,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 6
       },
       {
         "name": "Duplicate",
@@ -4525,7 +4869,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Solus Extractor"
+    "wiki": "Solus Extractor",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "solus-prospector",
@@ -4561,7 +4907,8 @@
             "percent": 200,
             "note": "per hit, about 3 hits"
           }
-        ]
+        ],
+        "cooldown": 4
       }
     ],
     "beat": [
@@ -4577,7 +4924,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Solus Prospector"
+    "wiki": "Solus Prospector",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "solus-scorcher",
@@ -4614,12 +4963,14 @@
             "percent": 20,
             "note": "3 times a second"
           }
-        ]
+        ],
+        "cooldown": 6
       },
       {
         "name": "Grease Puddle",
         "text": "Slows you and covers you in [[Accelerant]] for 10 seconds. Any fire makes the puddle explode in a 12 m radius.",
-        "hits": []
+        "hits": [],
+        "cooldown": 5
       }
     ],
     "beat": [
@@ -4639,7 +4990,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Solus Scorcher"
+    "wiki": "Solus Scorcher",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "malachite-urchin",
@@ -4687,7 +5040,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Malachite Urchin"
+    "wiki": "Malachite Urchin",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "mimic",
@@ -4723,7 +5078,8 @@
             "percent": 100,
             "note": "bite"
           }
-        ]
+        ],
+        "cooldown": 5
       },
       {
         "name": "Lick",
@@ -4733,7 +5089,8 @@
             "percent": 100,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 3
       }
     ],
     "beat": [
@@ -4749,7 +5106,9 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Mimic"
+    "wiki": "Mimic",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "solus-probe",
@@ -4785,7 +5144,8 @@
             "percent": 20,
             "note": "5 times a second"
           }
-        ]
+        ],
+        "cooldown": 2
       }
     ],
     "beat": [
@@ -4797,7 +5157,9 @@
     "effects": [],
     "drop": null,
     "doubts": [],
-    "wiki": "Solus Probe"
+    "wiki": "Solus Probe",
+    "voidTeam": false,
+    "eclipse": []
   },
   {
     "slug": "void-infestor",
@@ -4833,7 +5195,8 @@
             "percent": 100,
             "note": null
           }
-        ]
+        ],
+        "cooldown": 5
       }
     ],
     "beat": [
@@ -4849,6 +5212,8 @@
     ],
     "drop": null,
     "doubts": [],
-    "wiki": "Void Infestor"
+    "wiki": "Void Infestor",
+    "voidTeam": true,
+    "eclipse": []
   }
 ]
