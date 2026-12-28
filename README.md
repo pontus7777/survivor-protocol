@@ -37,6 +37,9 @@ The site then reads items and survivors from the database. Changes there show up
 | `public/items`, `public/survivors` | Icons, named by slug. `public/survivors/full` has the character select pictures. |
 | `public/skills`, `public/skins` | Skill and skin icons |
 | `public/hero` | Front page background video, in two sizes, and its still. The stage names and their times are in `src/components/hero.tsx`. |
+| `src/data/game-ids.json` | The game's internal names for items, survivors and monsters, used to read run reports. Add new ones after a game update. |
+| `src/lib/run-report.ts` | Reads a run report file in the visitor's browser |
+| `src/lib/runs.ts` | What a stored run holds, and the names of endings and artifacts |
 | `src/lib/stacking.ts` | Stacking formulas behind the calculators |
 | `src/lib/seo.ts` | Item page titles and descriptions for search engines |
 | `src/lib/preview-image.tsx` | Picture shown when a link is shared |
