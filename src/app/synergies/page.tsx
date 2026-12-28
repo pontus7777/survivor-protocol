@@ -51,7 +51,7 @@ function Group({ title, notes, items }: { title: string; notes: Record<string, s
         {known.map((item) => (
           <li key={item.slug} style={{ "--tier": rarities[item.rarity].color } as React.CSSProperties}>
             <Link
-              href={`/mechanics?item=${item.slug}`}
+              href={`/items/${item.slug}#synergies`}
               prefetch={false}
               title={notes[item.slug]}
               className="group block text-center"

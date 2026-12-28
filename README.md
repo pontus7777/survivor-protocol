@@ -17,7 +17,7 @@ Free, and covers the base game and all four expansions.
 <tr>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/items"><img src="public/items/crowbar.webp" height="64" alt=""><br><b>Items</b></a><br>
-Look up all 257 items and pieces of equipment. Hide the expansions you don't own.
+Look up all 257 items and pieces of equipment, how each one stacks and when to stop taking more. Hide the expansions you don't own.
 </td>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/survivors"><img src="public/survivors/railgunner.webp" height="64" alt=""><br><b>Survivors</b></a><br>
@@ -36,22 +36,22 @@ See which items make each other better, which get in the way, and why.
 </tr>
 <tr>
 <td width="50%" align="center" valign="top">
-<a href="https://survivor-protocol.vercel.app/mechanics"><img src="public/items/soldiers-syringe.webp" height="64" alt=""><br><b>Stacking calculator</b></a><br>
-Calculate what one more copy of an item gives you, and when to stop stacking.
-</td>
-<td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/environments"><img src="public/environments/small/titanic-plains.webp" height="64" alt=""><br><b>Stages</b></a><br>
 Find every way into a stage, its Newt Altars, secrets and monsters.
 </td>
-</tr>
-<tr>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/monsters"><img src="public/monsters/mithrix.webp" height="64" alt=""><br><b>Monsters</b></a><br>
 Health, attacks and how to beat all 73 monsters and bosses, at any Eclipse level.
 </td>
+</tr>
+<tr>
 <td width="50%" align="center" valign="top">
 <a href="https://survivor-protocol.vercel.app/status-effects"><img src="public/effects/bleeding.webp" height="64" alt=""><br><b>Status effects</b></a><br>
 Find out what each buff and debuff icon means and how it behaves.
+</td>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/planner"><img src="public/items/57-leaf-clover.webp" height="64" alt=""><br><b>Build planner</b></a><br>
+Pick a survivor and items, see the stats they add up to, and share the build with a link.
 </td>
 </tr>
 </table>
@@ -64,7 +64,7 @@ Find out what each buff and debuff icon means and how it behaves.
 <td width="50%"><a href="https://survivor-protocol.vercel.app/survivors/railgunner"><img src="docs/screenshots/survivor.jpg" alt="Railgunner on the survivor select screen"></a></td>
 </tr>
 <tr>
-<td width="50%"><a href="https://survivor-protocol.vercel.app/mechanics"><img src="docs/screenshots/mechanics.jpg" alt="Stacking calculator for Soldier's Syringe"></a></td>
+<td width="50%"><a href="https://survivor-protocol.vercel.app/items/soldiers-syringe"><img src="docs/screenshots/item.jpg" alt="Soldier's Syringe's page with its stacking type and when to stop"></a></td>
 <td width="50%"><a href="https://survivor-protocol.vercel.app/monsters/mithrix"><img src="docs/screenshots/monster.jpg" alt="Mithrix's page with level and Eclipse pickers"></a></td>
 </tr>
 </table>
@@ -101,6 +101,7 @@ The site then reads items and survivors from the database, and stores uploaded r
 | `src/data/synergy-doubts.json` | Pairs that probably work together but could be wrong, and why |
 | `src/data/best-items.json` | Items for each survivor: ranked picks (`picks`), other good ones (`more`), ones to skip (`avoid`) and unconfirmed ones (`unsure`). `copies` is only for survivors who should stop at a different count than the item's own page says. |
 | `src/data/stack-advice.json` | When to stop taking an item, for items the rule in `src/lib/stack-value.ts` can't calculate, with the reason. `stop` is null when there's no need to stop, and `limit` marks a limit in the game itself. |
+| `src/lib/build.ts` | The build planner: how a build is written in its link, and how the totals are calculated |
 | `src/data/item-priority.json` | What the priority list on the items page is calculated from: what each survivor is good at (`survivors`, 0 to 3), how strong each item is and what it needs (`items`), and items left out (`unranked`). The formula is in `src/lib/item-priority.ts`. |
 | `src/data/status-effects.json` | Buffs and debuffs, grouped by what causes them, with how each one behaves |
 | `src/data/status-effect-doubts.json` | Details about those effects that could be wrong, and why |

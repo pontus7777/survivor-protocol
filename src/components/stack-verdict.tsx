@@ -34,7 +34,7 @@ export function StackVerdict({ value, note }: { value: StackValue | null; note?:
           ) : (
             <>
               This is our opinion, not a game limit.{" "}
-              <Link href="/mechanics#when-to-stop" className="text-ink underline underline-offset-4 hover:text-ember">
+              <Link href="/items#when-to-stop" className="text-ink underline underline-offset-4 hover:text-ember">
                 How we decide
               </Link>
             </>

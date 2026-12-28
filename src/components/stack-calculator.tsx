@@ -11,7 +11,7 @@ const counts = Array.from({ length: MAX }, (_, i) => i + 1);
 
 /**
  * When to stop taking more, and one slider for every stat that has a stacking formula.
- * Set --tier on a parent for the bar color. The count stays when the item changes, so items can be compared at the same number of copies.
+ * Set --tier on a parent for the bar color.
  */
 export function StackCalculator({ item }: { item: Item }) {
   const [copies, setCopies] = useState(5);

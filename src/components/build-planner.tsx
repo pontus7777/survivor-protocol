@@ -170,7 +170,13 @@ export function Planner({ items, survivors, params }: Props & { params: string |
           ) : (
             <ul className="mt-4 border-t border-line">
               {held.map((h) => (
-                <HeldItem key={h.item.slug} {...h} value={stopFor(survivor.slug, h.item)} onCount={setCount} />
+                <HeldItem
+                  key={h.item.slug}
+                  {...h}
+                  value={stopFor(survivor.slug, h.item)}
+                  skipOn={bestItems[survivor.slug]?.avoid.some((a) => a.item === h.item.slug) ? survivor.name : undefined}
+                  onCount={setCount}
+                />
               ))}
             </ul>
           )}
@@ -184,7 +190,7 @@ export function Planner({ items, survivors, params }: Props & { params: string |
         />
 
         {held.length > 0 && (
-          <div className="min-w-0 space-y-12 lg:col-start-2">
+          <div className="mt-6 min-w-0 space-y-12 lg:col-start-2">
             <Fit survivor={survivor} held={held} />
             <Suggestions survivor={survivor} held={held} items={items} onAdd={add} />
           </div>
@@ -278,11 +284,18 @@ function HeldItem({
   item,
   count,
   value,
+  skipOn,
   onCount,
-}: Held & { value: StackValue | null; onCount: (item: Item, count: number | ((now: number) => number)) => void }) {
+}: Held & {
+  value: StackValue | null;
+  /** The survivor's name, if we'd skip this item on them. */
+  skipOn?: string;
+  onCount: (item: Item, count: number | ((now: number) => number)) => void;
+}) {
   const stats = item.stats.filter(hasCurve);
   const single = isEquipment(item);
   const over = value !== null && value.stop !== null && count > value.stop;
+  const note = skipOn ? `We'd skip this on ${skipOn}` : value && !single && stopNote(count, value);
   const square = "grid size-11 place-items-center border border-line bg-panel hover:border-mute disabled:opacity-40";
   return (
     <li
@@ -310,9 +323,7 @@ function HeldItem({
         ) : (
           <p className="mt-1 max-w-prose">{item.quote ?? item.description}</p>
         )}
-        {value && !single && (
-          <p className={`mt-1 font-label ${over ? "text-ember" : "text-mute"}`}>{stopNote(count, value)}</p>
-        )}
+        {note && <p className={`mt-1 font-label ${over || skipOn ? "text-ember" : "text-mute"}`}>{note}</p>}
       </div>
       <div className="col-start-2 flex items-center gap-1 self-start sm:col-start-3">
         {!single && (
@@ -506,7 +517,7 @@ function Fit({ survivor, held }: { survivor: Survivor; held: Held[] }) {
     return found ? [{ item: found.item, why: note.why }] : [];
   });
   const icons = (list: Item[]) => (
-    <span className="flex flex-wrap gap-1">
+    <span className="flex flex-wrap items-start gap-1 self-start">
       {list.map((item) => (
         <Link key={item.slug} href={`/items/${item.slug}`} prefetch={false} title={item.name} aria-label={item.name} className="tile w-11" style={tier(item)}>
           <ItemArt item={item} />
