@@ -13,9 +13,12 @@ const [squada, barlow] = await Promise.all([
 ]);
 
 /** Reads a picture from public/ as a PNG, because the preview renderer can't read WebP. */
-async function loadArt(path: string) {
+async function loadArt(path: string, crop: boolean) {
   try {
-    const png = await sharp(await readFile(join(process.cwd(), "public", path))).png().toBuffer();
+    const png = await sharp(await readFile(join(process.cwd(), "public", path)))
+      .resize(256, 256, { fit: crop ? "cover" : "inside" })
+      .png()
+      .toBuffer();
     return `data:image/png;base64,${png.toString("base64")}`;
   } catch {
     return null;
@@ -29,14 +32,17 @@ export async function previewImage({
   text,
   color = "#f5923a",
   art: artPath,
+  crop = false,
 }: {
   title: string;
   label: string;
   text: string;
   color?: string;
   art?: string | null;
+  /** Fills the square with a wide picture. */
+  crop?: boolean;
 }) {
-  const art = artPath ? await loadArt(artPath) : null;
+  const art = artPath ? await loadArt(artPath, crop) : null;
   return new ImageResponse(
     (
       <div

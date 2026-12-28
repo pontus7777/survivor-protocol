@@ -17,9 +17,17 @@ export function ExpansionLabel({ id, short }: { id: ExpansionId; short?: boolean
   );
 }
 
-export function ExpansionLegend({ className = "", short }: { className?: string; short?: boolean }) {
+export function ExpansionLegend({
+  className = "",
+  short,
+  label = "Survivor colors",
+}: {
+  className?: string;
+  short?: boolean;
+  label?: string;
+}) {
   return (
-    <ul aria-label="Survivor colors" className={`flex flex-wrap gap-x-4 gap-y-1 ${className}`}>
+    <ul aria-label={label} className={`flex flex-wrap gap-x-4 gap-y-1 ${className}`}>
       {expansionIds.map((id) => (
         <li key={id}>
           <ExpansionLabel id={id} short={short} />
