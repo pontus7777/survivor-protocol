@@ -1,0 +1,1038 @@
+{
+  "commando": {
+    "attack": {
+      "name": "Double Tap",
+      "damage": 100,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "soldiers-syringe",
+        "why": "Double Tap already fires fast and every bullet can set off items, so attack speed raises everything he does. It also adds shots to Suppressive Fire."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "He lands so many bullets that critical strikes even out into steady extra damage."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Double Tap has a full 1.0 proc coefficient, so missiles come often."
+      },
+      {
+        "item": "tri-tip-dagger",
+        "why": "Each bullet is weak by itself, so a bleed worth 240% damage is a big step up."
+      },
+      {
+        "item": "predatory-instincts",
+        "copies": 2,
+        "why": "Pays off once you have some Lens-Maker's Glasses. The second copy raises the limit from 36% to 60% attack speed."
+      },
+      {
+        "item": "ukulele",
+        "why": "Gives him a way to hit groups, which Double Tap can't do."
+      },
+      {
+        "item": "leeching-seed",
+        "copies": 2,
+        "why": "Heals a set amount per hit, and he hits more often than almost anyone."
+      },
+      {
+        "item": "57-leaf-clover",
+        "copies": 1,
+        "why": "Nearly all his damage items work by chance, and one clover almost doubles how often they trigger."
+      }
+    ]
+  },
+  "huntress": {
+    "attack": {
+      "name": "Strafe",
+      "damage": 150,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "lens-makers-glasses",
+        "why": "Good with Strafe and even better with Flurry, which fires 6 arrows instead of 3 on a critical strike."
+      },
+      {
+        "item": "soldiers-syringe",
+        "why": "Strafe can be fired while sprinting, so attack speed costs you no safety."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Strafe aims itself and has a 1.0 proc coefficient, so missiles come often."
+      },
+      {
+        "item": "backup-magazine",
+        "copies": 2,
+        "why": "Lets you throw Laser Glaive several times in a row, her best answer to crowds."
+      },
+      {
+        "item": "rose-buckler",
+        "why": "She attacks while sprinting, so the armor is almost always on. With only 90 health, she needs it."
+      },
+      {
+        "item": "predatory-instincts",
+        "copies": 2,
+        "why": "Every arrow can raise your attack speed, so Flurry fills it very quickly."
+      },
+      {
+        "item": "ukulele",
+        "why": "Spreads damage around, since Strafe hits one enemy at a time."
+      },
+      {
+        "item": "57-leaf-clover",
+        "copies": 1,
+        "why": "Makes both critical strikes and on-hit items trigger more often."
+      }
+    ]
+  },
+  "bandit": {
+    "attack": {
+      "name": "Burst",
+      "damage": 100,
+      "proc": 0.5
+    },
+    "picks": [
+      {
+        "item": "crowbar",
+        "why": "Blast, his knife and Lights Out all hit hard, so a healthy enemy often dies before it can act."
+      },
+      {
+        "item": "kjaros-band",
+        "copies": 2,
+        "why": "Lights Out deals 600% damage, enough to set it off."
+      },
+      {
+        "item": "backup-magazine",
+        "copies": 2,
+        "why": "More knife throws mean more Hemorrhage, which keeps stacking as long as you refresh it."
+      },
+      {
+        "item": "lysate-cell",
+        "copies": 2,
+        "why": "A kill with Lights Out gives back every charge, so extra charges keep coming back."
+      },
+      {
+        "item": "soldiers-syringe",
+        "why": "Speeds up his reload and his aim with the revolver. His primaries already fire as fast as you can click."
+      },
+      {
+        "item": "harvesters-scythe",
+        "copies": 2,
+        "why": "Backstabs always crit, so it heals him without any Lens-Maker's Glasses."
+      },
+      {
+        "item": "bandolier",
+        "copies": 2,
+        "why": "With Desperado, it makes up for losing the cooldown reset of Lights Out."
+      },
+      {
+        "item": "laser-scope",
+        "why": "Every hit from behind is a critical strike, so he gets the full bonus."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "lens-makers-glasses",
+        "why": "Backstabs already crit, so glasses only help with hits from the front."
+      }
+    ]
+  },
+  "mul-t": {
+    "attack": {
+      "name": "Auto-Nailgun",
+      "damage": 70,
+      "proc": 0.6
+    },
+    "picks": [
+      {
+        "item": "soldiers-syringe",
+        "why": "The nailgun fires constantly and every nail can set off items."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Nails have a 0.6 proc coefficient, but he fires so many that missiles still come often. It keeps paying off for longer than on others."
+      },
+      {
+        "item": "crowbar",
+        "why": "Rebar Puncher deals 600% damage in one shot, enough to finish many healthy enemies."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Steady extra damage on both of his primaries."
+      },
+      {
+        "item": "fuel-cell",
+        "copies": 2,
+        "why": "He carries two pieces of equipment with Retool, so equipment matters more to him."
+      },
+      {
+        "item": "tri-tip-dagger",
+        "why": "Nails are weak by themselves, so the bleed adds a lot."
+      },
+      {
+        "item": "leeching-seed",
+        "copies": 2,
+        "why": "Heals a set amount per hit, and nails hit very often."
+      },
+      {
+        "item": "57-leaf-clover",
+        "copies": 1,
+        "why": "Makes up for the lower proc coefficient on his nails."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "essence-of-heresy",
+        "why": "Replaces Retool or Power Mode, so you lose your second primary."
+      }
+    ]
+  },
+  "engineer": {
+    "attack": {
+      "name": "Gauss Auto-Turret",
+      "damage": 100,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "bustling-fungus",
+        "copies": 5,
+        "why": "Stationary turrets never move, so it is always healing them. Five copies heal 13.5% of health per second in a 9 m circle."
+      },
+      {
+        "item": "soldiers-syringe",
+        "why": "Turrets carry all your items, so each copy counts for you and every turret."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Turret shots have a 1.0 proc coefficient and never stop."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Every turret gets the critical chance too."
+      },
+      {
+        "item": "tougher-times",
+        "why": "Turrets can't dodge, so blocking hits is the best defense they get."
+      },
+      {
+        "item": "harvesters-scythe",
+        "copies": 2,
+        "why": "With enough critical chance, turrets heal themselves by shooting."
+      },
+      {
+        "item": "lysate-cell",
+        "copies": 1,
+        "why": "The first copy lets you have three turrets out. More copies don't raise that number."
+      },
+      {
+        "item": "spare-drone-parts",
+        "copies": 1,
+        "why": "Turrets get an extra gun and missiles from it, both with a 1.0 proc coefficient."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "weeping-fungus",
+        "why": "Turns all your Bustling Fungus into an item that only heals while sprinting."
+      },
+      {
+        "item": "transcendence",
+        "why": "Leaves turrets with 1 health, so Bustling Fungus stops working."
+      }
+    ]
+  },
+  "artificer": {
+    "attack": {
+      "name": "Flame Bolt",
+      "damage": 280,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "backup-magazine",
+        "copies": 3,
+        "why": "Her secondary makes up most of her damage. More charges mean more of it, and Nano-Spear can keep freezing Mithrix."
+      },
+      {
+        "item": "kjaros-band",
+        "copies": 2,
+        "why": "A charged Nano-Bomb deals up to 2,000% damage, and the band adds a share of that hit."
+      },
+      {
+        "item": "runalds-band",
+        "copies": 2,
+        "why": "Works like Kjaro's Band and goes off with the same hit."
+      },
+      {
+        "item": "crowbar",
+        "why": "She fights with a few big hits, which suits it perfectly."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "A critical Nano-Bomb is one of the biggest hits in the game."
+      },
+      {
+        "item": "pauls-goat-hoof",
+        "why": "She has no quick dodge, so speed is her main way to stay alive."
+      },
+      {
+        "item": "ignition-tank",
+        "why": "Flame Bolt and Flamethrower both burn, and this makes burns deal four times the damage."
+      },
+      {
+        "item": "alien-head",
+        "copies": 2,
+        "why": "All of her skills run on cooldowns, even the primary."
+      }
+    ]
+  },
+  "mercenary": {
+    "attack": {
+      "name": "Laser Sword",
+      "damage": 130,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "lens-makers-glasses",
+        "why": "Every one of his skills has a 1.0 proc coefficient and can crit."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "The same goes for missiles. Even Eviscerate sets them off."
+      },
+      {
+        "item": "backup-magazine",
+        "copies": 2,
+        "why": "Whirlwind is both damage and movement, so an extra charge helps twice."
+      },
+      {
+        "item": "tougher-times",
+        "why": "He has to stand next to enemies, so blocked hits keep him alive between dodges."
+      },
+      {
+        "item": "pauls-goat-hoof",
+        "why": "Gets him to flying and ranged enemies sooner."
+      },
+      {
+        "item": "ukulele",
+        "why": "Hits the rest of the group while you cut one enemy down."
+      },
+      {
+        "item": "hardlight-afterburner",
+        "copies": 1,
+        "why": "Extra dashes for Blinding Assault, which you can't be hit during."
+      },
+      {
+        "item": "brilliant-behemoth",
+        "why": "Its explosion can put a second Expose on enemies, which nothing else does."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "soldiers-syringe",
+        "why": "Not bad, but attack speed shortens his dashes and makes his combos harder to time. Don't build around it."
+      }
+    ]
+  },
+  "rex": {
+    "attack": {
+      "name": "DIRECTIVE: Inject",
+      "damage": 80,
+      "proc": 0.5
+    },
+    "picks": [
+      {
+        "item": "soldiers-syringe",
+        "why": "Inject heals for part of its damage, so shooting faster is also healing faster."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Critical strikes raise both the damage and the healing of Inject."
+      },
+      {
+        "item": "will-o-the-wisp",
+        "copies": 2,
+        "why": "Tangling Growth pulls enemies together, so one kill burns the whole group."
+      },
+      {
+        "item": "tougher-times",
+        "why": "Can block the health cost of REX's own skills, not only enemy hits."
+      },
+      {
+        "item": "death-mark",
+        "why": "REX applies unusual debuffs without any items, so reaching four is easier."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Syringes have a 0.5 proc coefficient, so it takes longer to pay off, and more copies are worth it."
+      },
+      {
+        "item": "hardlight-afterburner",
+        "copies": 1,
+        "why": "More charges of the utility skill, for healing and for launching yourself around."
+      },
+      {
+        "item": "nkuhanas-opinion",
+        "copies": 1,
+        "why": "REX heals all the time, so the skulls keep firing."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "transcendence",
+        "why": "Turns health into shield, which REX's healing can't refill."
+      },
+      {
+        "item": "brittle-crown",
+        "why": "Paying health for skills costs you gold every time."
+      }
+    ]
+  },
+  "loader": {
+    "attack": {
+      "name": "Knuckleboom",
+      "damage": 320,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "kjaros-band",
+        "copies": 2,
+        "why": "A full Charged Gauntlet punch deals 2,700% damage, and the band adds a share of that hit."
+      },
+      {
+        "item": "runalds-band",
+        "copies": 2,
+        "why": "Goes off together with Kjaro's Band on the same punch."
+      },
+      {
+        "item": "crowbar",
+        "why": "Most fights start with one huge punch on a healthy enemy."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "A critical punch deals double damage, and that also doubles what the bands add."
+      },
+      {
+        "item": "pauls-goat-hoof",
+        "why": "Charged Gauntlet hits harder the faster she moves, so speed is damage too."
+      },
+      {
+        "item": "hardlight-afterburner",
+        "copies": 1,
+        "why": "Two more punches in a row, and more ways to move."
+      },
+      {
+        "item": "h3ad-5t-v2",
+        "why": "She swings high enough to get its full damage, and she takes no fall damage."
+      },
+      {
+        "item": "alien-head",
+        "copies": 2,
+        "why": "Shortens the wait for the next punch."
+      }
+    ]
+  },
+  "acrid": {
+    "attack": {
+      "name": "Vicious Wounds",
+      "damage": 200,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "focus-crystal",
+        "why": "Raises poison and blight damage, and Acrid fights up close anyway."
+      },
+      {
+        "item": "death-mark",
+        "why": "Raises poison and blight damage. Acrid only needs a few more debuffs to reach four."
+      },
+      {
+        "item": "armor-piercing-rounds",
+        "why": "Raises poison damage on bosses, where poison is strongest."
+      },
+      {
+        "item": "delicate-watch",
+        "why": "Raises poison and blight damage too. Try to stay above 25% health, or it breaks."
+      },
+      {
+        "item": "pauls-goat-hoof",
+        "why": "Poison works while you run, so speed lets you hit and leave."
+      },
+      {
+        "item": "tougher-times",
+        "why": "Helps when you go in for bites."
+      },
+      {
+        "item": "ukulele",
+        "why": "Epidemic has a 1.0 proc coefficient and jumps between enemies, so it triggers often."
+      },
+      {
+        "item": "alien-head",
+        "copies": 2,
+        "why": "Poison more groups, or stack blight faster."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "shaped-glass",
+        "why": "Only raises the smallest poison hit, not the part based on enemy health."
+      }
+    ]
+  },
+  "captain": {
+    "attack": {
+      "name": "Vulcan Shotgun",
+      "damage": 120,
+      "proc": 0.75
+    },
+    "picks": [
+      {
+        "item": "pauls-goat-hoof",
+        "why": "He has no movement skill at all, so speed comes first."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "The shotgun fires 8 pellets and each one can set off a missile."
+      },
+      {
+        "item": "tri-tip-dagger",
+        "why": "The same 8 pellets stack bleeds quickly on anything close."
+      },
+      {
+        "item": "soldiers-syringe",
+        "why": "Speeds up the shotgun, and his Defensive Microbots too."
+      },
+      {
+        "item": "hopoo-feather",
+        "copies": 2,
+        "why": "Two extra jumps make up for much of his missing mobility."
+      },
+      {
+        "item": "shattering-justice",
+        "why": "Needs 5 hits, and one close shot lands 8."
+      },
+      {
+        "item": "bandolier",
+        "copies": 2,
+        "why": "Orbital Probe has a long cooldown, and a pack gives a charge back."
+      },
+      {
+        "item": "spare-drone-parts",
+        "copies": 1,
+        "why": "His drones carry Microbots too, and those shoot faster with it."
+      }
+    ]
+  },
+  "heretic": {
+    "attack": {
+      "name": "Hungering Gaze",
+      "damage": 120,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "cautious-slug",
+        "copies": 3,
+        "why": "She loses health all the time. Two copies cancel that out of combat, and a third lets her heal."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Steady extra damage on a primary that hits many times."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Shard explosions have a 1.0 proc coefficient and she fires 12 in a row."
+      },
+      {
+        "item": "hardlight-afterburner",
+        "copies": 1,
+        "why": "More uses of Shadowfade, her way to heal and avoid damage, without a longer cooldown."
+      },
+      {
+        "item": "backup-magazine",
+        "copies": 2,
+        "why": "More Slicing Maelstroms, without the longer cooldown extra Hooks of Heresy would add."
+      },
+      {
+        "item": "bandolier",
+        "copies": 2,
+        "why": "Refills all of Hungering Gaze at once."
+      },
+      {
+        "item": "tougher-times",
+        "why": "Every hit she avoids is health she doesn't have to win back."
+      },
+      {
+        "item": "57-leaf-clover",
+        "copies": 1,
+        "why": "One more roll for missiles and critical strikes."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "shaped-glass",
+        "why": "She loses a fixed amount of health, so with less of it she can't keep up."
+      },
+      {
+        "item": "spinel-tonic",
+        "why": "Makes her health loss stronger as well."
+      }
+    ]
+  },
+  "railgunner": {
+    "attack": {
+      "name": "M99 Sniper",
+      "damage": 1000,
+      "proc": 1
+    },
+    "critBase": 201,
+    "picks": [
+      {
+        "item": "crowbar",
+        "why": "One shot already deals 1,000% damage, so this decides whether a healthy enemy survives it."
+      },
+      {
+        "item": "kjaros-band",
+        "copies": 2,
+        "why": "Every scoped shot is strong enough to set it off."
+      },
+      {
+        "item": "runalds-band",
+        "copies": 2,
+        "why": "Goes off with the same shot as Kjaro's Band."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "The missile deals a share of the shot, so it hits very hard. Supercharge is three times as likely to fire one."
+      },
+      {
+        "item": "predatory-instincts",
+        "copies": 2,
+        "why": "Weak point hits raise her attack speed, which makes her reload faster."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Critical chance becomes critical damage for her, so there is no stop at 10. Each copy only helps about half as much as on others, so take these after the items above."
+      },
+      {
+        "item": "gasoline",
+        "copies": 2,
+        "why": "Clears small enemies near you while you aim far away."
+      },
+      {
+        "item": "laser-scope",
+        "why": "Every weak point hit is a critical strike, so she always gets the full bonus."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "lost-seers-lenses",
+        "why": "Replaces all your Lens-Maker's Glasses, and she loses the critical damage from them."
+      },
+      {
+        "item": "backup-magazine",
+        "why": "Extra shots don't get the +500% damage from a perfect reload. Only take it if you often miss the timing."
+      }
+    ]
+  },
+  "void-fiend": {
+    "attack": {
+      "name": "Drown",
+      "damage": 300,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "kjaros-band",
+        "copies": 2,
+        "why": "Flood deals at least 600% damage, so it always sets the band off."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Critical strikes deal double damage and also fill Corruption faster."
+      },
+      {
+        "item": "backup-magazine",
+        "copies": 2,
+        "why": "More Flood shots, and they all refill when you change form."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Drown hits hard and has a 1.0 proc coefficient."
+      },
+      {
+        "item": "soldiers-syringe",
+        "why": "Speeds up both forms of Drown, and Suppress."
+      },
+      {
+        "item": "tougher-times",
+        "why": "In corrupted form it can block the health cost of Suppress, so you stay corrupted longer."
+      },
+      {
+        "item": "runalds-band",
+        "copies": 2,
+        "why": "Goes off with the same Flood as Kjaro's Band."
+      },
+      {
+        "item": "rejuvenation-rack",
+        "copies": 1,
+        "why": "Suppress heals 25% of your health and this doubles it, for the same Corruption."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "weeping-fungus",
+        "why": "Two copies heal enough to keep you out of corrupted form."
+      },
+      {
+        "item": "corpsebloom",
+        "why": "Its slow healing keeps lowering Corruption, so you rarely transform."
+      }
+    ]
+  },
+  "seeker": {
+    "attack": {
+      "name": "Spirit Punch",
+      "damage": 250,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "pauls-goat-hoof",
+        "why": "Sojourn flies faster with it, on top of the normal speed."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Spirit Punch hits often and can crit every time."
+      },
+      {
+        "item": "tougher-times",
+        "why": "Blocks some of the damage Sojourn does to you, so you can fly longer."
+      },
+      {
+        "item": "kjaros-band",
+        "copies": 2,
+        "why": "Unseen Hand deals 750% damage, enough to set it off."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Spirit Punch has a 1.0 proc coefficient."
+      },
+      {
+        "item": "repulsion-armor-plate",
+        "copies": 3,
+        "why": "Sojourn hurts you in many small hits, and each copy takes 5 off every one."
+      },
+      {
+        "item": "alien-head",
+        "copies": 2,
+        "why": "Meditate more often to reach full Tranquility sooner."
+      },
+      {
+        "item": "brainstalks",
+        "copies": 1,
+        "why": "Free skills for 4 seconds after an elite kill, which fills Tranquility very fast."
+      }
+    ]
+  },
+  "chef": {
+    "attack": {
+      "name": "Dice",
+      "damage": 200,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "soldiers-syringe",
+        "why": "Throws cleavers faster and adds hits to Sear."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Cleavers pierce and hit again on the way back, so there are many chances to crit."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Dice has a 1.0 proc coefficient, and more when charged or boosted."
+      },
+      {
+        "item": "ignition-tank",
+        "why": "Sear and lit oil both burn, and this makes burns deal four times the damage."
+      },
+      {
+        "item": "ukulele",
+        "why": "Cleavers and Sear hit many enemies, and each one can start a chain."
+      },
+      {
+        "item": "bandolier",
+        "copies": 2,
+        "why": "Recharges Yes, CHEF! so you can boost another skill."
+      },
+      {
+        "item": "pauls-goat-hoof",
+        "why": "Sear only works up close, so CHEF needs the speed to get out again."
+      },
+      {
+        "item": "alien-head",
+        "copies": 2,
+        "why": "More boosted skills over a fight."
+      }
+    ]
+  },
+  "false-son": {
+    "attack": {
+      "name": "Club of the Forsaken",
+      "damage": 450,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "bison-steak",
+        "copies": 5,
+        "why": "Extra max health gives him more Lunar Spikes. The first five copies give one spike each, and after that it takes about two."
+      },
+      {
+        "item": "kjaros-band",
+        "copies": 2,
+        "why": "His charged slam deals 1,000% damage, enough to set it off."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Slow, heavy swings gain a lot from a critical strike."
+      },
+      {
+        "item": "crowbar",
+        "why": "A charged slam on a healthy enemy often ends the fight."
+      },
+      {
+        "item": "infusion",
+        "copies": 2,
+        "why": "Kills raise his max health, which also counts towards more spikes."
+      },
+      {
+        "item": "luminous-shot",
+        "copies": 1,
+        "why": "He throws spikes quickly, so it charges fast and makes his slam much stronger."
+      },
+      {
+        "item": "soldiers-syringe",
+        "why": "Speeds up his club, and his laser hits more often."
+      },
+      {
+        "item": "titanic-knurl",
+        "copies": 2,
+        "why": "40 health and some healing per copy. Take every one you find."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "transcendence",
+        "why": "Shield doesn't count as health, so he loses all his extra spikes."
+      },
+      {
+        "item": "wake-of-vultures",
+        "why": "Some elite powers swap health for shield and take spikes away."
+      }
+    ]
+  },
+  "operator": {
+    "attack": {
+      "name": "H3-11 OCR Custom",
+      "damage": 150,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "lens-makers-glasses",
+        "why": "The pistol ricochets on a kill and keeps the critical strike for the next target."
+      },
+      {
+        "item": "crowbar",
+        "why": "A charged shot deals 600% damage, and Amp Core gets it as well."
+      },
+      {
+        "item": "spare-drone-parts",
+        "copies": 1,
+        "why": "He always has drones, and this gives each one an extra gun and missiles."
+      },
+      {
+        "item": "backup-magazine",
+        "copies": 2,
+        "why": "More ADMIN-OVERRIDE commands for his drones."
+      },
+      {
+        "item": "box-of-dynamite",
+        "copies": 1,
+        "why": "Adds another drone, and all of them drop dynamite."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "The pistol has a 1.0 proc coefficient."
+      },
+      {
+        "item": "tougher-times",
+        "why": "With only 90 health, every blocked hit counts."
+      },
+      {
+        "item": "pauls-goat-hoof",
+        "why": "He is fragile and has to keep his distance."
+      }
+    ]
+  },
+  "drifter": {
+    "attack": {
+      "name": "Blunt Force",
+      "damage": 170,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "soldiers-syringe",
+        "why": "More swings mean more hits and more chances to drop Junk."
+      },
+      {
+        "item": "collectors-compulsion",
+        "copies": 2,
+        "why": "Junk counts as a pickup, so the bonus to all stats is nearly always on."
+      },
+      {
+        "item": "kjaros-band",
+        "copies": 2,
+        "why": "If you use Tornado Slam, its final 600% hit sets the band off."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Steady extra damage on a primary she uses all the time."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Blunt Force and all four pieces of Cleanup have a 1.0 proc coefficient."
+      },
+      {
+        "item": "tougher-times",
+        "why": "She fights in the middle of groups."
+      },
+      {
+        "item": "runalds-band",
+        "copies": 2,
+        "why": "Goes off with the same hit as Kjaro's Band."
+      },
+      {
+        "item": "57-leaf-clover",
+        "copies": 1,
+        "why": "Luck also makes Junk drop more often."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "newly-hatched-zoea",
+        "why": "Turns your yellow scrap into more of itself, and scrap gives her buffs."
+      },
+      {
+        "item": "purity",
+        "why": "Bad luck means less Junk."
+      }
+    ]
+  },
+  "enforcer": {
+    "attack": {
+      "name": "Trenchbroom",
+      "damage": 350,
+      "proc": 1
+    },
+    "picks": [
+      {
+        "item": "lens-makers-glasses",
+        "why": "His slugs hit hard, so each critical strike counts."
+      },
+      {
+        "item": "crowbar",
+        "why": "The first slug on a healthy enemy deals far more damage."
+      },
+      {
+        "item": "backup-magazine",
+        "copies": 2,
+        "why": "More charges of his shield skill, which he goes in and out of all the time."
+      },
+      {
+        "item": "alien-head",
+        "copies": 2,
+        "why": "He plays around his cooldowns, so shorter ones help everything he does."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Trenchbroom has a 1.0 proc coefficient."
+      },
+      {
+        "item": "soldiers-syringe",
+        "why": "Fires faster, most of all with the shield up."
+      },
+      {
+        "item": "pauls-goat-hoof",
+        "why": "He is slow to reposition behind his shield, and enemies can surround him."
+      },
+      {
+        "item": "hardlight-afterburner",
+        "copies": 1,
+        "why": "More Shield Tackle charges to go further in one push."
+      }
+    ]
+  },
+  "acolyte": {
+    "attack": {
+      "name": "Blade Slice",
+      "damage": 150,
+      "proc": 0.7
+    },
+    "picks": [
+      {
+        "item": "harvesters-scythe",
+        "copies": 2,
+        "why": "Healing turns into attack speed for the Acolyte, so critical strikes speed you up."
+      },
+      {
+        "item": "lens-makers-glasses",
+        "why": "Good damage, and it makes Harvester's Scythe trigger more often."
+      },
+      {
+        "item": "leeching-seed",
+        "copies": 3,
+        "why": "Every hit heals a little, and that becomes attack speed."
+      },
+      {
+        "item": "atg-missile-mk-1",
+        "why": "Blade Slice is quick, so missiles still come often with a 0.7 proc coefficient."
+      },
+      {
+        "item": "noxious-thorn",
+        "copies": 1,
+        "why": "Spreads the haunt from Soul Jar, so one group can release many wights."
+      },
+      {
+        "item": "tougher-times",
+        "why": "The Acolyte can't heal the normal way, so not being hit matters more."
+      },
+      {
+        "item": "hardlight-afterburner",
+        "copies": 1,
+        "why": "More Blade Sling or Javelin charges, for damage and for getting around."
+      },
+      {
+        "item": "alien-head",
+        "copies": 2,
+        "why": "Reach Sacrifice and your Litany sooner."
+      }
+    ],
+    "avoid": [
+      {
+        "item": "transcendence",
+        "why": "Healing based on max health drops to almost nothing, so it no longer gives attack speed."
+      }
+    ]
+  }
+}

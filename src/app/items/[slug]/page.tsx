@@ -4,9 +4,13 @@ import { notFound } from "next/navigation";
 import { ItemArt } from "@/components/item-art";
 import { ItemDescription } from "@/components/item-description";
 import { StackCalculator } from "@/components/stack-calculator";
-import { getItem, getItems } from "@/lib/data";
+import { StackVerdict } from "@/components/stack-verdict";
+import { SurvivorArt } from "@/components/survivor-art";
+import { recommendedOn } from "@/lib/best-items";
+import { getItem, getItems, getSurvivors } from "@/lib/data";
 import { categories, expansions, rarities, wikiUrl } from "@/lib/game";
 import { itemDescription, itemTitle } from "@/lib/seo";
+import { stackValue } from "@/lib/stack-value";
 import { formatValue, hasCurve, stackTypes, valueAt } from "@/lib/stacking";
 
 const samples = [1, 2, 5, 10];
@@ -33,6 +37,12 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
     ["Content", expansions[item.expansion].name],
     ["Cooldown", item.cooldown ? `${item.cooldown} s` : ""],
   ].filter(([, value]) => value);
+  const hasCalculator = item.stats.some(hasCurve);
+  const survivors = await getSurvivors();
+  const goodOn = recommendedOn(slug).flatMap(({ survivor: id, rank }) => {
+    const survivor = survivors.find((s) => s.slug === id);
+    return survivor ? [{ survivor, rank }] : [];
+  });
   const replaces = items.filter((i) => item.corrupts.includes(i.name));
   const replacedBy = items.filter((i) => i.corrupts.includes(item.name));
 
@@ -116,20 +126,50 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
               </div>
             )}
             {item.stacking && <p className="mt-4 max-w-prose">{item.stacking}</p>}
-            {item.softCap && (
-              <div className="mt-5 border border-line bg-panel p-4">
-                <h3 className="text-2xl">When to stop</h3>
-                <p className="mt-1.5">{item.softCap}</p>
+            {!hasCalculator && (
+              <div className="mt-5">
+                <StackVerdict value={stackValue(item)} note={item.softCap} />
               </div>
             )}
           </section>
         )}
       </div>
 
-      {item.stats.some(hasCurve) && (
+      {hasCalculator && (
         <section className="frame mt-12 p-6 sm:p-8">
-          <h2 className="mb-5 text-3xl">Try a stack</h2>
-          <StackCalculator stats={item.stats} />
+          <h2 className="mb-5 text-3xl">How many to get</h2>
+          <StackCalculator item={item} />
+        </section>
+      )}
+
+      {goodOn.length > 0 && (
+        <section className="mt-12">
+          <h2 className="text-3xl">Recommended on</h2>
+          <p className="mt-2 text-mute">
+            The number is where {item.name} ranks among our picks for that survivor. How many to get can differ
+            there.
+          </p>
+          <ul className="mt-4 grid grid-cols-[repeat(auto-fill,minmax(88px,1fr))] gap-x-3 gap-y-4">
+            {goodOn.map(({ survivor, rank }) => (
+              <li
+                key={survivor.slug}
+                style={{ "--tier": expansions[survivor.expansion].color } as React.CSSProperties}
+              >
+                <Link
+                  href={`/survivors/${survivor.slug}#best-items`}
+                  prefetch={false}
+                  className="group block text-center"
+                >
+                  <span className="tile">
+                    <SurvivorArt survivor={survivor} className="size-full" />
+                  </span>
+                  <span className="mt-1 block font-label leading-tight group-hover:text-ember">
+                    #{rank} {survivor.name}
+                  </span>
+                </Link>
+              </li>
+            ))}
+          </ul>
         </section>
       )}
 
