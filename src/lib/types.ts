@@ -159,7 +159,8 @@ export interface Environment {
   ways: Way[];
   /** What comes next, when it isn't the usual next stage. */
   after: string | null;
-  finds: { name: string; text: string; pictures: Picture[] }[];
+  /** A spoiler's text is hidden until someone asks to see it. */
+  finds: { name: string; text: string; pictures: Picture[]; spoiler?: boolean }[];
   altars: { note: string | null; spots: Picture[] } | null;
   monsters: Monster[];
   /** Shown with the monster list, or in its place when it's empty. */
