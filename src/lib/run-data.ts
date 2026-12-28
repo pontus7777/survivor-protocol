@@ -14,7 +14,7 @@ export async function getRun(id: string): Promise<Run | null> {
   const { data, error } = await db
     .from("runs")
     .select(
-      `${runFields}, players:run_survivors(${playerFields}, items:run_items(item_slug, quantity, used_up, collected), pickups:run_pickups(position, item_slug, seconds, stage))`,
+      `${runFields}, players:run_survivors(${playerFields}, items:run_items(item_slug, quantity, used_up, collected), pickups:run_pickups(position, item_slug, seconds, stage), damage_sources:run_damage_taken(source, damage))`,
     )
     .eq("id", id)
     .order("player_number", { referencedTable: "run_survivors" })

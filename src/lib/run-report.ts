@@ -111,6 +111,10 @@ function readPlayer(player: Element, index: number): PlayerUpload {
   const order = value(player, "itemAcquisitionOrder").split(/\s+/);
   const pickups = [...new Set(order.map((id) => ids.items[id] ?? ids.usedItems[id]).filter(Boolean))];
   const killer = value(player, "killerBodyName");
+  const damageSources = [...stat]
+    .filter(([name]) => name.startsWith("damageTakenFrom."))
+    .map(([name, damage]) => ({ source: name.slice(16), damage: Math.round(number(damage)) }))
+    .filter(({ source, damage }) => /^\w{1,60}$/.test(source) && damage > 0);
 
   return {
     player_number: index + 1,
@@ -128,6 +132,7 @@ function readPlayer(player: Element, index: number): PlayerUpload {
     gold: count("totalGoldCollected"),
     items: [...items.values()],
     pickups: pickups.map((slug) => ({ item_slug: slug, seconds: null, stage: null })),
+    damage_sources: damageSources,
   };
 }
 
