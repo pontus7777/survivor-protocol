@@ -5,6 +5,7 @@ import { useSearchParams } from "next/navigation";
 import { useRef } from "react";
 import { rarities } from "@/lib/game";
 import { hasCurve } from "@/lib/stacking";
+import { stackValue } from "@/lib/stack-value";
 import type { Item } from "@/lib/types";
 import { ItemArt } from "./item-art";
 import { ItemDescription } from "./item-description";
@@ -59,9 +60,9 @@ export function Lab({ items, slug }: { items: Item[]; slug: string | null }) {
           </div>
         </div>
         <ItemDescription item={item} className="mt-4 max-w-prose" />
-        {item.stats.some(hasCurve) && (
+        {(item.stats.some(hasCurve) || stackValue(item) || item.softCap) && (
           <div className="mt-6 border-t border-line pt-6">
-            <StackCalculator stats={item.stats} />
+            <StackCalculator item={item} />
           </div>
         )}
         <div id="synergies" className="mt-10 scroll-mt-6">

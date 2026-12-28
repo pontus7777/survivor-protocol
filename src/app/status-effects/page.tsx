@@ -4,6 +4,7 @@ import { PageTitle } from "@/components/page-title";
 import { getItems } from "@/lib/data";
 import { effectDoubts, effectSections } from "@/lib/effects";
 import { wikiUrl } from "@/lib/game";
+import { monsterInText } from "@/lib/monsters";
 
 export const metadata: Metadata = {
   title: "Risk of Rain 2 Status Effects: Buffs and Debuffs Explained",
@@ -44,6 +45,14 @@ export default async function StatusEffectsPage() {
   const items = (await getItems())
     .filter((i) => used.has(i.slug))
     .map(({ slug, name, image, rarity }) => ({ slug, name, image, rarity }));
+  const monsterLinks = Object.fromEntries(
+    effects.flatMap((e) =>
+      (e.from ?? []).flatMap((text) => {
+        const monster = monsterInText(text);
+        return monster ? [[text, { name: monster.name, slug: monster.slug }]] : [];
+      }),
+    ),
+  );
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <PageTitle title="Status effects">
@@ -64,7 +73,7 @@ export default async function StatusEffectsPage() {
         </dl>
       </section>
 
-      <EffectBrowser sections={effectSections} items={items} />
+      <EffectBrowser sections={effectSections} items={items} monsters={monsterLinks} />
 
       <section aria-labelledby="could-be-wrong" className="mt-20">
         <div className="mb-4 bg-raised px-5 py-6 sm:px-6">
