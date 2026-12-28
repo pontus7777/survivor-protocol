@@ -23,6 +23,8 @@ export function ItemBar({
   filterCount,
   resultCount,
   filters,
+  noun = "item",
+  placeholder = "Search by name or effect",
 }: {
   bar: RefObject<HTMLDivElement | null>;
   list: RefObject<HTMLDivElement | null>;
@@ -33,6 +35,9 @@ export function ItemBar({
   filterCount: number;
   resultCount: number;
   filters: React.ReactNode;
+  /** What the list holds, in the singular. */
+  noun?: string;
+  placeholder?: string;
 }) {
   const [open, setOpen] = useState(false);
   const [stuck, setStuck] = useState(false);
@@ -99,8 +104,8 @@ export function ItemBar({
       <div className="flex gap-2">
         <input
           type="search"
-          aria-label="Search items"
-          placeholder="Search by name or effect"
+          aria-label={`Search ${noun}s`}
+          placeholder={placeholder}
           value={query}
           onChange={(e) => onQuery(e.target.value)}
           className="h-11 min-w-0 grow border border-line bg-panel px-4 text-lg placeholder:text-mute"
@@ -130,7 +135,7 @@ export function ItemBar({
           >
             {filters}
             <button type="button" className="btn w-full sm:w-auto" onClick={() => setOpen(false)}>
-              Show {resultCount} {resultCount === 1 ? "item" : "items"}
+              Show {resultCount} {resultCount === 1 ? noun : `${noun}s`}
             </button>
           </div>
         </div>

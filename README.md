@@ -54,6 +54,12 @@ Find out what each buff and debuff icon means and how it behaves.
 Pick a survivor and items, see the stats they add up to, and share the build with a link.
 </td>
 </tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/interactables"><img src="public/items/rusted-key.webp" height="64" alt=""><br><b>Interactables</b></a><br>
+What every chest, shrine, printer and drone does, the odds of what drops, and what it costs at any point in a run.
+</td>
+</tr>
 </table>
 
 ## Screenshots
@@ -108,6 +114,8 @@ The site then reads items and survivors from the database, and stores uploaded r
 | `src/data/survivor-details.json` | Survivor skills, skins and unlocks. Not in the database yet. |
 | `src/data/environments.json` | Every environment: ways in, Newt Altars, secrets and monsters. Not in the database yet. |
 | `src/data/monsters.json` | Monsters and bosses: stats, attacks and how to beat them. Not in the database yet. |
+| `src/data/interactables.json` | Chests, shrines, drones and portals: what they do, base prices, odds and stages, plus the details that could be wrong (`doubts`). To show a picture instead of a symbol, set `image` to its address, such as `/interactables/small-chest.webp`. |
+| `src/lib/prices.ts` | How gold prices grow with time, stages, difficulty and players |
 | `src/data/enemy-tips.json` | Tips on run pages for the enemies that hurt a player most |
 | `src/data/artifacts.json` | Artifact codes and where each slab is |
 | `src/data/environment-routes.json` | The paths shown on the environments page |
