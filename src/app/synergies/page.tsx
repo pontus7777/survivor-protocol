@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
 import { ComingSoon } from "@/components/coming-soon";
 
-export const metadata: Metadata = { title: "Synergies" };
+export const metadata: Metadata = {
+  title: "Synergies",
+  description:
+    "Which Risk of Rain 2 items work together, and on which survivor. No combinations are listed yet.",
+  // Hidden from search until there is something to find here. Then remove this and add the page to sitemap.ts.
+  robots: { index: false },
+};
 
 export default function SynergiesPage() {
   return (
