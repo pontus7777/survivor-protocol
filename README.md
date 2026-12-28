@@ -32,7 +32,9 @@ The site then reads items and survivors from the database. Changes there show up
 | --- | --- |
 | `src/config/site.ts` | Site name and navigation. Rename the site here. |
 | `src/data` | Item and survivor data. After an edit, run `npm run db:seed-file` to update the seed. |
-| `public/items`, `public/survivors` | Icons, named by slug |
+| `src/data/survivor-details.json` | Survivor skills, skins and unlocks. Not in the database yet. |
+| `public/items`, `public/survivors` | Icons, named by slug. `public/survivors/full` has the character select pictures. |
+| `public/skills`, `public/skins` | Skill and skin icons |
 | `src/lib/stacking.ts` | Stacking formulas behind the calculators |
 | `src/lib/game.ts` | Rarity colors, expansions and stat formulas |
 | `src/components` | Page sections and interface parts |

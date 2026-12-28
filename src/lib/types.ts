@@ -86,3 +86,44 @@ export interface Survivor {
   armor: number;
   image: string | null;
 }
+
+export interface Unlock {
+  name: string;
+  how: string;
+}
+
+export interface Skill {
+  name: string;
+  icon: string;
+  /** The game's text. {d|350% damage} colors a part, {u|shown|Keyword} also names a keyword. */
+  text: string;
+  cooldown?: string;
+  /** Proc coefficient, written out because many skills have several. */
+  proc?: string;
+  unlock?: Unlock;
+  /** The game's own text has a wrong number, and ours is fixed. */
+  corrected?: boolean;
+  /** Versions this skill turns into, such as Void Fiend's corrupted skills. */
+  forms?: Skill[];
+}
+
+export interface Skin {
+  name: string;
+  image: string;
+  width: number;
+  height: number;
+  icon: string | null;
+  expansion?: ExpansionId;
+  unlock?: Unlock;
+}
+
+export interface SurvivorDetails {
+  description: string;
+  /** Ending lines for escaping and for vanishing. */
+  win: string;
+  lose: string;
+  unlock: Unlock | null;
+  /** The first skill in each slot is the default. */
+  slots: { slot: string; skills: Skill[] }[];
+  skins: Skin[];
+}
