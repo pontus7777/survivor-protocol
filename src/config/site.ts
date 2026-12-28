@@ -12,5 +12,6 @@ export const site = {
     { href: "/runs", label: "Runs" },
     { href: "/synergies", label: "Synergies" },
     { href: "/mechanics", label: "Mechanics" },
+    { href: "/status-effects", label: "Effects" },
   ],
 } as const;
