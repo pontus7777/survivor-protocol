@@ -24,7 +24,6 @@
       },
       {
         "item": "predatory-instincts",
-        "copies": 2,
         "why": "Pays off once you have some Lens-Maker's Glasses. The second copy raises the limit from 36% to 60% attack speed."
       },
       {
@@ -33,12 +32,10 @@
       },
       {
         "item": "leeching-seed",
-        "copies": 2,
         "why": "Heals a set amount per hit, and he hits more often than almost anyone."
       },
       {
         "item": "57-leaf-clover",
-        "copies": 1,
         "why": "Nearly all his damage items work by chance, and one clover almost doubles how often they trigger."
       }
     ],
@@ -126,7 +123,6 @@
       },
       {
         "item": "backup-magazine",
-        "copies": 2,
         "why": "Lets you throw Laser Glaive several times in a row, her best answer to crowds."
       },
       {
@@ -135,7 +131,6 @@
       },
       {
         "item": "predatory-instincts",
-        "copies": 2,
         "why": "Every arrow can raise your attack speed, so Flurry fills it very quickly."
       },
       {
@@ -144,7 +139,6 @@
       },
       {
         "item": "57-leaf-clover",
-        "copies": 1,
         "why": "Makes both critical strikes and on-hit items trigger more often."
       }
     ],
@@ -224,17 +218,14 @@
       },
       {
         "item": "kjaros-band",
-        "copies": 2,
         "why": "Lights Out deals 600% damage, enough to set it off."
       },
       {
         "item": "backup-magazine",
-        "copies": 2,
         "why": "More knife throws mean more Hemorrhage, which keeps stacking as long as you refresh it."
       },
       {
         "item": "lysate-cell",
-        "copies": 2,
         "why": "A kill with Lights Out gives back every charge, so extra charges keep coming back."
       },
       {
@@ -243,12 +234,10 @@
       },
       {
         "item": "harvesters-scythe",
-        "copies": 2,
         "why": "Backstabs always crit, so it heals him without any Lens-Maker's Glasses."
       },
       {
         "item": "bandolier",
-        "copies": 2,
         "why": "With Desperado, it makes up for losing the cooldown reset of Lights Out."
       },
       {
@@ -340,7 +329,6 @@
       },
       {
         "item": "fuel-cell",
-        "copies": 2,
         "why": "He carries two pieces of equipment with Retool, so equipment matters more to him."
       },
       {
@@ -349,12 +337,10 @@
       },
       {
         "item": "leeching-seed",
-        "copies": 2,
         "why": "Heals a set amount per hit, and nails hit very often."
       },
       {
         "item": "57-leaf-clover",
-        "copies": 1,
         "why": "Makes up for the lower proc coefficient on his nails."
       }
     ],
@@ -449,7 +435,6 @@
       },
       {
         "item": "harvesters-scythe",
-        "copies": 2,
         "why": "With enough critical chance, turrets heal themselves by shooting."
       },
       {
@@ -459,7 +444,6 @@
       },
       {
         "item": "spare-drone-parts",
-        "copies": 1,
         "why": "Turrets get an extra gun and missiles from it, both with a 1.0 proc coefficient."
       }
     ],
@@ -543,17 +527,14 @@
     "picks": [
       {
         "item": "backup-magazine",
-        "copies": 3,
         "why": "Her secondary makes up most of her damage. More charges mean more of it, and Nano-Spear can keep freezing Mithrix."
       },
       {
         "item": "kjaros-band",
-        "copies": 2,
         "why": "A charged Nano-Bomb deals up to 2,000% damage, and the band adds a share of that hit."
       },
       {
         "item": "runalds-band",
-        "copies": 2,
         "why": "Works like Kjaro's Band and goes off with the same hit."
       },
       {
@@ -574,7 +555,6 @@
       },
       {
         "item": "alien-head",
-        "copies": 2,
         "why": "All of her skills run on cooldowns, even the primary."
       }
     ],
@@ -656,7 +636,6 @@
       },
       {
         "item": "backup-magazine",
-        "copies": 2,
         "why": "Whirlwind is both damage and movement, so an extra charge helps twice."
       },
       {
@@ -673,7 +652,6 @@
       },
       {
         "item": "hardlight-afterburner",
-        "copies": 1,
         "why": "Extra dashes for Blinding Assault, which you can't be hit during."
       },
       {
@@ -765,7 +743,6 @@
       },
       {
         "item": "will-o-the-wisp",
-        "copies": 2,
         "why": "Tangling Growth pulls enemies together, so one kill burns the whole group."
       },
       {
@@ -778,16 +755,14 @@
       },
       {
         "item": "atg-missile-mk-1",
-        "why": "Syringes have a 0.5 proc coefficient, so it takes longer to pay off, and more copies are worth it."
+        "why": "Syringes have a 0.5 proc coefficient, so missiles come half as often and fewer copies are worth it."
       },
       {
         "item": "hardlight-afterburner",
-        "copies": 1,
         "why": "More charges of the utility skill, for healing and for launching yourself around."
       },
       {
         "item": "nkuhanas-opinion",
-        "copies": 1,
         "why": "REX heals all the time, so the skulls keep firing."
       }
     ],
@@ -871,12 +846,10 @@
     "picks": [
       {
         "item": "kjaros-band",
-        "copies": 2,
         "why": "A full Charged Gauntlet punch deals 2,700% damage, and the band adds a share of that hit."
       },
       {
         "item": "runalds-band",
-        "copies": 2,
         "why": "Goes off together with Kjaro's Band on the same punch."
       },
       {
@@ -893,7 +866,6 @@
       },
       {
         "item": "hardlight-afterburner",
-        "copies": 1,
         "why": "Two more punches in a row, and more ways to move."
       },
       {
@@ -902,7 +874,6 @@
       },
       {
         "item": "alien-head",
-        "copies": 2,
         "why": "Shortens the wait for the next punch."
       }
     ],
@@ -1006,7 +977,6 @@
       },
       {
         "item": "alien-head",
-        "copies": 2,
         "why": "Poison more groups, or stack blight faster."
       }
     ],
@@ -1102,7 +1072,6 @@
       },
       {
         "item": "hopoo-feather",
-        "copies": 2,
         "why": "Two extra jumps make up for much of his missing mobility."
       },
       {
@@ -1111,12 +1080,10 @@
       },
       {
         "item": "bandolier",
-        "copies": 2,
         "why": "Orbital Probe has a long cooldown, and a pack gives a charge back."
       },
       {
         "item": "spare-drone-parts",
-        "copies": 1,
         "why": "His drones carry Microbots too, and those shoot faster with it."
       }
     ],
@@ -1201,17 +1168,14 @@
       },
       {
         "item": "hardlight-afterburner",
-        "copies": 1,
         "why": "More uses of Shadowfade, her way to heal and avoid damage, without a longer cooldown."
       },
       {
         "item": "backup-magazine",
-        "copies": 2,
         "why": "More Slicing Maelstroms, without the longer cooldown extra Hooks of Heresy would add."
       },
       {
         "item": "bandolier",
-        "copies": 2,
         "why": "Refills all of Hungering Gaze at once."
       },
       {
@@ -1220,7 +1184,6 @@
       },
       {
         "item": "57-leaf-clover",
-        "copies": 1,
         "why": "One more roll for missiles and critical strikes."
       }
     ],
@@ -1289,7 +1252,6 @@
       "damage": 1000,
       "proc": 1
     },
-    "critBase": 201,
     "picks": [
       {
         "item": "crowbar",
@@ -1297,12 +1259,10 @@
       },
       {
         "item": "kjaros-band",
-        "copies": 2,
         "why": "Every scoped shot is strong enough to set it off."
       },
       {
         "item": "runalds-band",
-        "copies": 2,
         "why": "Goes off with the same shot as Kjaro's Band."
       },
       {
@@ -1311,16 +1271,15 @@
       },
       {
         "item": "predatory-instincts",
-        "copies": 2,
         "why": "Weak point hits raise her attack speed, which makes her reload faster."
       },
       {
         "item": "lens-makers-glasses",
-        "why": "Critical chance becomes critical damage for her, so there is no stop at 10. Each copy only helps about half as much as on others, so take these after the items above."
+        "copies": 10,
+        "why": "Critical chance becomes critical damage for her, so copies past 10 still work. Each one only helps about half as much as on others, so other items soon do more."
       },
       {
         "item": "gasoline",
-        "copies": 2,
         "why": "Clears small enemies near you while you aim far away."
       },
       {
@@ -1408,7 +1367,6 @@
     "picks": [
       {
         "item": "kjaros-band",
-        "copies": 2,
         "why": "Flood deals at least 600% damage, so it always sets the band off."
       },
       {
@@ -1417,7 +1375,6 @@
       },
       {
         "item": "backup-magazine",
-        "copies": 2,
         "why": "More Flood shots, and they all refill when you change form."
       },
       {
@@ -1434,7 +1391,6 @@
       },
       {
         "item": "runalds-band",
-        "copies": 2,
         "why": "Goes off with the same Flood as Kjaro's Band."
       },
       {
@@ -1519,7 +1475,6 @@
       },
       {
         "item": "kjaros-band",
-        "copies": 2,
         "why": "Unseen Hand deals 750% damage, enough to set it off."
       },
       {
@@ -1528,17 +1483,14 @@
       },
       {
         "item": "repulsion-armor-plate",
-        "copies": 3,
         "why": "Sojourn hurts you in many small hits, and each copy takes 5 off every one."
       },
       {
         "item": "alien-head",
-        "copies": 2,
         "why": "Meditate more often to reach full Tranquility sooner."
       },
       {
         "item": "brainstalks",
-        "copies": 1,
         "why": "Free skills for 4 seconds after an elite kill, which fills Tranquility very fast."
       }
     ],
@@ -1626,7 +1578,6 @@
       },
       {
         "item": "bandolier",
-        "copies": 2,
         "why": "Recharges Yes, CHEF! so you can boost another skill."
       },
       {
@@ -1635,7 +1586,6 @@
       },
       {
         "item": "alien-head",
-        "copies": 2,
         "why": "More boosted skills over a fight."
       }
     ],
@@ -1704,7 +1654,6 @@
       },
       {
         "item": "kjaros-band",
-        "copies": 2,
         "why": "His charged slam deals 1,000% damage, enough to set it off."
       },
       {
@@ -1717,12 +1666,10 @@
       },
       {
         "item": "infusion",
-        "copies": 2,
         "why": "Kills raise his max health, which also counts towards more spikes."
       },
       {
         "item": "luminous-shot",
-        "copies": 1,
         "why": "He throws spikes quickly, so it charges fast and makes his slam much stronger."
       },
       {
@@ -1731,8 +1678,7 @@
       },
       {
         "item": "titanic-knurl",
-        "copies": 2,
-        "why": "40 health and some healing per copy. Take every one you find."
+        "why": "40 health and some healing per copy, and more health gives him more Lunar Spikes."
       }
     ],
     "more": {
@@ -1811,17 +1757,14 @@
       },
       {
         "item": "spare-drone-parts",
-        "copies": 1,
         "why": "He always has drones, and this gives each one an extra gun and missiles."
       },
       {
         "item": "backup-magazine",
-        "copies": 2,
         "why": "More ADMIN-OVERRIDE commands for his drones."
       },
       {
         "item": "box-of-dynamite",
-        "copies": 1,
         "why": "Adds another drone, and all of them drop dynamite."
       },
       {
@@ -1909,12 +1852,10 @@
       },
       {
         "item": "collectors-compulsion",
-        "copies": 2,
         "why": "Junk counts as a pickup, so the bonus to all stats is nearly always on."
       },
       {
         "item": "kjaros-band",
-        "copies": 2,
         "why": "If you use Tornado Slam, its final 600% hit sets the band off."
       },
       {
@@ -1931,12 +1872,10 @@
       },
       {
         "item": "runalds-band",
-        "copies": 2,
         "why": "Goes off with the same hit as Kjaro's Band."
       },
       {
         "item": "57-leaf-clover",
-        "copies": 1,
         "why": "Luck also makes Junk drop more often."
       }
     ],
@@ -2024,12 +1963,10 @@
       },
       {
         "item": "backup-magazine",
-        "copies": 2,
         "why": "More charges of his shield skill, which he goes in and out of all the time."
       },
       {
         "item": "alien-head",
-        "copies": 2,
         "why": "He plays around his cooldowns, so shorter ones help everything he does."
       },
       {
@@ -2046,7 +1983,6 @@
       },
       {
         "item": "hardlight-afterburner",
-        "copies": 1,
         "why": "More Shield Tackle charges to go further in one push."
       }
     ],
@@ -2120,7 +2056,6 @@
     "picks": [
       {
         "item": "harvesters-scythe",
-        "copies": 2,
         "why": "Healing turns into attack speed for the Acolyte, so critical strikes speed you up."
       },
       {
@@ -2138,7 +2073,6 @@
       },
       {
         "item": "noxious-thorn",
-        "copies": 1,
         "why": "Spreads the haunt from Soul Jar, so one group can release many wights."
       },
       {
@@ -2147,12 +2081,10 @@
       },
       {
         "item": "hardlight-afterburner",
-        "copies": 1,
         "why": "More Blade Sling or Javelin charges, for damage and for getting around."
       },
       {
         "item": "alien-head",
-        "copies": 2,
         "why": "Reach Sacrifice and your Litany sooner."
       }
     ],

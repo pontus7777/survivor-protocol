@@ -148,7 +148,7 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
 
       {hasCalculator && (
         <section className="frame mt-12 p-6 sm:p-8">
-          <h2 className="mb-5 text-3xl">How many to get</h2>
+          <h2 className="mb-5 text-3xl">When to stop</h2>
           <StackCalculator item={item} />
         </section>
       )}
@@ -157,7 +157,7 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
         <section className="mt-12">
           <h2 className="text-3xl">Recommended on</h2>
           <p className="mt-2 text-mute">
-            The number is where {item.name} ranks among our picks for that survivor. How many to get can differ
+            The number is where {item.name} ranks among our picks for that survivor. When to stop can differ
             there.
           </p>
           <ul className="mt-4 grid grid-cols-[repeat(auto-fill,minmax(88px,1fr))] gap-x-3 gap-y-4">

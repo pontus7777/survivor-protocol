@@ -7,7 +7,7 @@ interface Pick {
   item: string;
   /** Why it suits this survivor. */
   why: string;
-  /** Our own suggested count, for items where it can't be calculated. */
+  /** Where to stop on this survivor, when that differs from the item's own page. */
   copies?: number;
 }
 
@@ -23,8 +23,6 @@ export const purposes = { damage: "Damage", survival: "Staying alive", movement:
 export interface BestItems {
   /** The attack that sets off most item effects. */
   attack: Attack & { name: string };
-  /** Damage in percent that critical chance adds to, when it turns into critical damage. */
-  critBase?: number;
   picks: Pick[];
   /** Other items that suit this survivor, in no strict order. */
   more: Record<keyof typeof purposes, Note[]>;
@@ -40,20 +38,24 @@ export interface Recommendation {
   rank: number;
   item: Item;
   why: string;
-  copies: number;
-  /** Set when the count is calculated and not our own suggestion. */
+  /** When to stop taking more on this survivor. */
   value: StackValue | null;
 }
 
-/** A survivor's picks with their stack counts, without items the site doesn't know. */
+/** When this survivor should stop taking more of an item. */
+export function stopFor(survivor: string, item: Item): StackValue | null {
+  const best = bestItems[survivor];
+  const copies = best?.picks.find((p) => p.item === item.slug)?.copies;
+  return copies ? { stop: copies, source: "suggested", why: "" } : stackValue(item, best?.attack);
+}
+
+/** A survivor's picks with when to stop taking more, without items the site doesn't know. */
 export function recommendations(slug: string, items: Item[]): Recommendation[] {
   const best = bestItems[slug];
   if (!best) return [];
-  return best.picks.flatMap(({ item: itemSlug, why, copies }, i) => {
+  return best.picks.flatMap(({ item: itemSlug, why }, i) => {
     const item = items.find((x) => x.slug === itemSlug);
-    if (!item) return [];
-    const value = copies ? null : stackValue(item, best.attack, best.critBase && best.critBase / 100);
-    return [{ rank: i + 1, item, why, copies: copies ?? value?.copies ?? 1, value }];
+    return item ? [{ rank: i + 1, item, why, value: stopFor(slug, item) }] : [];
   });
 }
 

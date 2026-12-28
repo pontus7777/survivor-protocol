@@ -99,7 +99,8 @@ The site then reads items and survivors from the database, and stores uploaded r
 | `src/data` | Item and survivor data. After an edit, run `npm run db:seed-file` to update the seed. |
 | `src/data/synergies.json` | Which items help or hurt each other, grouped by game mechanic, with a reason for each |
 | `src/data/synergy-doubts.json` | Pairs that probably work together but could be wrong, and why |
-| `src/data/best-items.json` | Items for each survivor: ranked picks (`picks`), other good ones (`more`), ones to skip (`avoid`) and unconfirmed ones (`unsure`). `copies` is only for counts that can't be calculated. |
+| `src/data/best-items.json` | Items for each survivor: ranked picks (`picks`), other good ones (`more`), ones to skip (`avoid`) and unconfirmed ones (`unsure`). `copies` is only for survivors who should stop at a different count than the item's own page says. |
+| `src/data/stack-advice.json` | When to stop taking an item, for items the rule in `src/lib/stack-value.ts` can't calculate, with the reason. `stop` is null when there's no need to stop, and `limit` marks a limit in the game itself. |
 | `src/data/item-priority.json` | What the priority list on the items page is calculated from: what each survivor is good at (`survivors`, 0 to 3), how strong each item is and what it needs (`items`), and items left out (`unranked`). The formula is in `src/lib/item-priority.ts`. |
 | `src/data/status-effects.json` | Buffs and debuffs, grouped by what causes them, with how each one behaves |
 | `src/data/status-effect-doubts.json` | Details about those effects that could be wrong, and why |
@@ -121,7 +122,7 @@ The site then reads items and survivors from the database, and stores uploaded r
 | `src/lib/stats.ts` | How personal and community stats are counted, and how many runs a ranking needs |
 | `src/lib/saved-runs.ts` | Keeps a visitor's own runs in their browser for their stats |
 | `src/lib/stacking.ts` | Stacking formulas behind the calculators |
-| `src/lib/stack-value.ts` | How many copies of an item are worth taking, and the rule behind it |
+| `src/lib/stack-value.ts` | When to stop taking more of an item, and the rule behind it |
 | `src/lib/seo.ts` | Item page titles and descriptions for search engines |
 | `src/lib/preview-image.tsx` | Picture shown when a link is shared |
 | `src/app/sitemap.ts` | List of pages for search engines |

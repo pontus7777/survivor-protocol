@@ -1,6 +1,6 @@
 import data from "@/data/item-priority.json";
-import { bestItems } from "./best-items";
-import { type StackValue, stackValue } from "./stack-value";
+import { bestItems, stopFor } from "./best-items";
+import type { StackValue } from "./stack-value";
 import { synergiesOf } from "./synergies";
 import type { Item } from "./types";
 
@@ -70,9 +70,7 @@ export interface Ranked {
   score: number;
   /** Full sentences on why it's here. */
   reasons: string[];
-  /** About how many to get. Null for items to skip, equipment and items without a count. */
-  copies: number | null;
-  /** Where the count comes from, when it's calculated and not our own suggestion. */
+  /** When to stop taking more. Null for items to skip, equipment and items without an answer. */
   value: StackValue | null;
 }
 
@@ -116,14 +114,6 @@ function rank(survivor: { slug: string; name: string }, item: Item, picks: Item[
       ? "skip"
       : (tierIds.find((id) => score >= tiers[id].from) ?? "low");
 
-  const suggested = best?.picks.find((p) => p.item === item.slug)?.copies;
-  const value =
-    suggested || avoid || isEquipment(item)
-      ? null
-      : stackValue(item, best?.attack, best?.critBase && best.critBase / 100);
-  // Where an item stops working says nothing about how many are worth getting.
-  const copies = suggested ?? (value && !value.capOnly ? value.copies : null);
-
   const written = pick ?? more ?? avoid;
   const reasons = [
     ...(written
@@ -141,8 +131,7 @@ function rank(survivor: { slug: string; name: string }, item: Item, picks: Item[
     tier,
     score,
     reasons: reasons.length ? reasons : [`Does about as much for ${survivor.name} as for anyone else.`],
-    copies,
-    value: copies ? value : null,
+    value: avoid || isEquipment(item) ? null : stopFor(survivor.slug, item),
   };
 }
 

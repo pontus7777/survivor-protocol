@@ -1,12 +1,13 @@
 import Link from "next/link";
 import { bestItems, purposes, recommendations } from "@/lib/best-items";
 import { expansions, rarities } from "@/lib/game";
-import { chestPrice, type StackValue } from "@/lib/stack-value";
+import { chestPrice, type StackValue, worthwhile } from "@/lib/stack-value";
 import { formatValue } from "@/lib/stacking";
 import type { Item, Survivor } from "@/lib/types";
 import { ItemArt } from "./item-art";
+import { stopLabel } from "./stack-verdict";
 
-/** The survivor's recommended items in order, with how many copies to get. */
+/** The survivor's recommended items in order, with when to stop taking more. */
 export function BestItems({ survivor, items }: { survivor: Survivor; items: Item[] }) {
   const picks = recommendations(survivor.slug, items);
   if (!picks.length) return null;
@@ -28,7 +29,7 @@ export function BestItems({ survivor, items }: { survivor: Survivor; items: Item
         recommendation. It isn&apos;t based on win rates.
       </p>
       <ol className="mt-5 border-t border-line">
-        {picks.map(({ rank, item, why, copies, value }) => (
+        {picks.map(({ rank, item, why, value }) => (
           <li
             key={item.slug}
             className="grid grid-cols-[1.75rem_56px_minmax(0,1fr)] gap-x-3 gap-y-2 border-b border-line py-4 sm:gap-x-4 md:grid-cols-[2rem_64px_minmax(0,1fr)_17rem]"
@@ -50,13 +51,16 @@ export function BestItems({ survivor, items }: { survivor: Survivor; items: Item
               </p>
               <p className="mt-1 max-w-prose">{why}</p>
             </div>
-            <Amount item={item} copies={copies} value={value} />
+            {value && <Amount item={item} value={value} />}
           </li>
         ))}
       </ol>
       <p className="mt-6 max-w-prose text-mute">
-        <b className="font-medium text-ink">Calculated</b> counts stop at the last copy that gives at least half of
-        what the first one gave. They look at one item at a time and use {attack.name}
+        Where to stop is our opinion, unless it says game limit.{" "}
+        <b className="font-medium text-ink">Calculated</b> counts stop when one more copy would make you less than{" "}
+        {worthwhile.common}% better for a common item, {worthwhile.uncommon}% for an uncommon and{" "}
+        {worthwhile.legendary}% for a legendary, or twice that if it only works some of the time. They look at one
+        item at a time and use {attack.name}
         {attack.proc !== 1 && `, with its proc coefficient of ${attack.proc},`} for on-hit items.{" "}
         <b className="font-medium text-ink">Suggested</b> counts are our own judgment. Costs are first-stage chest
         prices: $25 for a common item, $50 for an uncommon and $400 for a legendary. What a chest holds is still
@@ -134,26 +138,28 @@ function Entries({ entries, className = "" }: { entries: Entry[]; className?: st
   );
 }
 
-function Amount({ item, copies, value }: { item: Item; copies: number; value: StackValue | null }) {
+const sources = { limit: "Game limit", calculated: "Calculated", suggested: "Suggested" };
+
+function Amount({ item, value }: { item: Item; value: StackValue }) {
+  const { stop, gain, source, why } = value;
   const price = chestPrice[item.rarity];
-  const gain = value?.gain;
   return (
     <div className="col-start-3 md:col-start-4">
       <p className="flex flex-wrap items-baseline gap-x-2">
-        <span className="font-display text-3xl leading-none">Get {copies}</span>
+        <span className="font-display text-3xl leading-none">{stopLabel(stop)}</span>
         <span className="font-label text-mute">
-          {value ? "Calculated" : "Suggested"}
-          {price && `, about $${(price * copies).toLocaleString("en-US")}`}
+          {sources[source]}
+          {price && stop && `, about $${(price * stop).toLocaleString("en-US")}`}
         </span>
       </p>
-      {gain && (
+      {gain ? (
         <p className="mt-1 text-mute">
-          {copies > 1
-            ? `First copy: +${formatValue(gain.first, "%")} ${gain.to}. Copy ${copies}: +${formatValue(gain.last, "%")}.`
-            : `+${formatValue(gain.first, "%")} ${gain.to}. ${value.why}`}
+          First copy: +{formatValue(gain.first, "%")} {gain.to}.
+          {stop !== 1 && ` Copy ${stop}: +${formatValue(gain.last, "%")}.`}
         </p>
+      ) : (
+        why && <p className="mt-1 text-mute">{why}</p>
       )}
-      {value && !gain && <p className="mt-1 text-mute">{value.why}</p>}
     </div>
   );
 }

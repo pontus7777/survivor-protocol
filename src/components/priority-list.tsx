@@ -4,9 +4,9 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { rarities } from "@/lib/game";
 import { itemPriority, type Ranked, tierIds, tiers } from "@/lib/item-priority";
-import { formatValue } from "@/lib/stacking";
 import type { Item, Survivor } from "@/lib/types";
 import { ItemArt } from "./item-art";
+import { StackVerdict, stopLabel } from "./stack-verdict";
 
 type Named = Pick<Survivor, "slug" | "name">;
 type Place = Ranked & { place: number };
@@ -36,9 +36,9 @@ export function PriorityList({
 }) {
   const priority = usePriority(survivor, items);
   const visible = new Set(shown.map((i) => i.slug));
-  const grid = (list: { item: Item; place?: number; copies?: number | null }[]) => (
+  const grid = (list: { item: Item; place?: number; value?: Ranked["value"] }[]) => (
     <ol className="grid grid-cols-[repeat(auto-fill,minmax(80px,1fr))] gap-x-2 gap-y-4">
-      {list.map(({ item, place, copies }) => (
+      {list.map(({ item, place, value }) => (
         <li key={item.slug} style={{ "--tier": rarities[item.rarity].color } as React.CSSProperties}>
           <Link
             href={`/items/${item.slug}`}
@@ -58,9 +58,10 @@ export function PriorityList({
                   {place}
                 </span>
               )}
-              {copies && (
+              {value && value.stop !== 0 && (
                 <span className="absolute right-0 bottom-0 bg-ember px-1.5 font-label text-base leading-tight font-medium text-coal">
-                  <span className="sr-only">Get about </span>×{copies}
+                  <span className="sr-only">{stopLabel(value.stop)}</span>
+                  <span aria-hidden>{value.stop === null ? "∞" : `×${value.stop}`}</span>
                 </span>
               )}
             </span>
@@ -95,8 +96,7 @@ export function PriorityList({
     <div className="mt-6">
       <h2 className="text-4xl">Item priority for {survivor.name}</h2>
       <p className="mt-2 max-w-prose text-mute">
-        Number 1 is what to take first. The orange number is about how many copies to
-        get. Items without one don&apos;t have a count yet. Press an item to see why.
+        Number 1 is what to take first. The orange number is how many copies to stop at, and ∞ means there&apos;s no need to stop. Press an item to see why.
       </p>
       <details className="mt-2 max-w-prose">
         <summary className="inline-flex min-h-10 cursor-pointer items-center underline underline-offset-4 hover:text-ember">
@@ -172,26 +172,11 @@ export function PriorityReason({ survivor, item, items }: { survivor: Named; ite
           {reason}
         </p>
       ))}
-      {found?.copies && <Copies copies={found.copies} value={found.value} />}
-    </div>
-  );
-}
-
-function Copies({ copies, value }: Pick<Ranked, "value"> & { copies: number }) {
-  const gain = value?.gain;
-  return (
-    <div className="mt-4">
-      <p className="font-label text-lg">
-        Get about {copies}
-        <span className="text-mute">, {value ? "calculated" : "our suggestion"}</span>
-      </p>
-      {gain && (
-        <p className="mt-1">
-          The first copy gives +{formatValue(gain.first, "%")} {gain.to}
-          {copies > 1 && `, and copy ${copies} gives +${formatValue(gain.last, "%")}`}.
-        </p>
+      {found?.value && (
+        <div className="mt-4">
+          <StackVerdict value={found.value} />
+        </div>
       )}
-      {value && <p className="mt-1">{value.why}</p>}
     </div>
   );
 }

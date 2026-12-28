@@ -252,7 +252,7 @@ export function Browser({
         aria-live="polite"
         className={`${selected ? "" : "hidden lg:block"} fixed inset-x-0 bottom-0 z-30 lg:static`}
       >
-        <div className="frame p-6 shadow-[0_-12px_40px_#000a] lg:sticky lg:top-6 lg:shadow-none">
+        <div className="frame max-h-[80dvh] overflow-y-auto p-6 shadow-[0_-12px_40px_#000a] lg:sticky lg:top-6 lg:max-h-[calc(100dvh-3rem)] lg:shadow-none">
           {selected ? (
             <ItemDetails key={selected.slug} item={selected} onClose={() => setSelectedSlug(null)}>
               {survivor && <PriorityReason survivor={survivor} item={selected} items={available} />}
