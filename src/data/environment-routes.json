@@ -1,0 +1,100 @@
+[
+  {
+    "id": "normal",
+    "name": "The normal run",
+    "expansion": "base",
+    "intro": "Finish the teleporter event on each stage to move on. The game picks the next environment at random, unless you choose one at a Lunar Seer in the [[Bazaar Between Time]].",
+    "stops": [
+      { "label": "Stage 1", "stage": "1" },
+      { "label": "Stage 2", "stage": "2" },
+      { "label": "Stage 3", "stage": "3" },
+      { "label": "Stage 4", "stage": "4" },
+      {
+        "label": "Stage 5",
+        "stage": "5",
+        "text": "The teleporter here has an outer ring. Leave it pointing at the moon for the final stage, or turn it to the planet to loop back to Stage 1."
+      },
+      { "label": "Final stage", "places": ["commencement"], "text": "Beat Mithrix and escape to win." }
+    ]
+  },
+  {
+    "id": "colossus",
+    "name": "Path of the Colossus",
+    "expansion": "sots",
+    "intro": "A side path that ends with False Son. Charge a Halcyon Shrine on Stage 1, 2 or 3 and kill the Halcyonite to open a Green Portal onto it.",
+    "stops": [
+      { "label": "Stage 2", "places": ["reformed-altar"], "text": "Reached from Stage 1. The Green Portal by the teleporter keeps you on the path." },
+      { "label": "Stage 3", "places": ["treeborn-colony", "golden-dieback"], "text": "Reached from Stage 2. Golden Dieback takes over once you've looped." },
+      { "label": "Stage 4", "places": ["prime-meridian"], "text": "Reached from Stage 3. End the run here, or beat False Son and carry on to a normal Stage 4." }
+    ]
+  },
+  {
+    "id": "collective",
+    "name": "Path to the Solus Heart",
+    "expansion": "ac",
+    "intro": "Use the Access Node on a normal Stage 3 environment before you start the teleporter. An Encrypted Portal opens after the event.",
+    "stops": [
+      { "label": "Stage 4", "places": ["conduit-canyon"], "text": "Power the teleporter with three Sentry Keys. There is no way back to the normal path from here." },
+      { "label": "Stage 5", "places": ["solutional-haunt"], "text": "Beat the Solus Wing and pick up the [[Encrypted Cerebellum]]." },
+      { "label": "Shop", "places": ["computational-exchange"], "text": "Turn it into an [[Exposed Cerebellum]] at the Wandering CHEF, then offer that to SPEX." },
+      { "label": "Final stage", "places": ["neural-sanctum"], "text": "Beat the Solus Heart, then end the run or carry on." }
+    ]
+  },
+  {
+    "id": "void",
+    "name": "Path to the Voidling",
+    "expansion": "sotv",
+    "intro": "The quickest way to a final boss, because you can start it from your first visit to the Bazaar.",
+    "stops": [
+      { "label": "Start", "places": ["bazaar-between-time"], "text": "Drop below the platform and into the green cave to find the purple portal." },
+      { "label": "Hidden realm", "places": ["void-fields"], "text": "Finish all nine cells to open the Void Portal." },
+      { "label": "Hidden realm", "places": ["void-locus"], "text": "Charge all four Deep Void Signals." },
+      { "label": "Final stage", "places": ["the-planetarium"], "text": "Beat the Voidling to win. You can also get here by petting the Glass Frog on [[Commencement]]." }
+    ]
+  },
+  {
+    "id": "ritual",
+    "name": "N'kuhana's ritual",
+    "expansion": "hc",
+    "intro": "Collect at least as many N'tormat pages as there are players. A Shrine of Descent then appears. Pray at it before you start the teleporter.",
+    "stops": [
+      { "label": "Hidden realm", "places": ["soulbound-threshold"], "text": "Finish the ritual and beat the Anima Harvester. Then use the [[Reincarnation]] page at the altar." },
+      { "label": "Hidden realm", "places": ["terminal-lucidity"], "text": "Beat the Echo of Providence. Its teleporter leads on with the run or to [[Commencement]]." }
+    ]
+  },
+  {
+    "id": "trials",
+    "name": "Trials of N'kuhana",
+    "expansion": "hc",
+    "intro": "Hit a Ritual Gong to open a portal to a random trial. There is always a gong in the [[Bazaar Between Time]].",
+    "stops": [
+      {
+        "label": "One of three",
+        "places": ["winnowing-of-predation", "winnowing-of-mortality", "winnowing-of-survival"],
+        "text": "Finish a trial for a page of the N'tormat, then leave or ring the next gong."
+      }
+    ]
+  },
+  {
+    "id": "loop",
+    "name": "Ending a run after looping",
+    "expansion": "base",
+    "intro": "Loop at least once and reach Stage 3 again. A Celestial Portal opens after the teleporter event.",
+    "stops": [
+      { "label": "Hidden realm", "places": ["a-moment-fractured"], "text": "Use the Obelisk to end the run for 5 Lunar Coins." },
+      { "label": "Hidden realm", "places": ["a-moment-whole"], "text": "You come here instead if someone carries [[Beads of Fealty]]." }
+    ]
+  },
+  {
+    "id": "side-trips",
+    "name": "Side trips",
+    "expansion": "base",
+    "intro": "Short visits off the main path, and one separate game mode.",
+    "stops": [
+      { "label": "Shop", "places": ["bazaar-between-time"], "text": "Give a Newt Altar 1 Lunar Coin before you finish the teleporter event." },
+      { "label": "Boss", "places": ["gilded-coast"], "text": "Pay for an Altar of Gold before you finish the teleporter event." },
+      { "label": "Artifacts", "places": ["bulwarks-ambry"], "text": "Enter an artifact code on [[Sky Meadow]] or [[Helminth Hatchery]]." },
+      { "label": "Game mode", "places": ["the-simulacrum"], "text": "Pick it from the main menu. It needs Survivors of the Void." }
+    ]
+  }
+]

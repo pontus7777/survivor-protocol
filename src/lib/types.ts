@@ -129,3 +129,73 @@ export interface SurvivorDetails {
   slots: { slot: string; skills: Skill[] }[];
   skins: Skin[];
 }
+
+export type StageId = "1" | "2" | "3" | "4" | "5" | "final" | "hidden";
+
+export interface Monster {
+  name: string;
+  group: "boss" | "tough" | "common";
+  /** Set when the monster only appears with this expansion turned on. */
+  expansion: ExpansionId | null;
+  /** The first stage of a run it can appear on. */
+  stage: number;
+}
+
+/** In every text here, [[Name]] links to that environment or item. [[Name|other words]] changes the label. */
+export interface Environment {
+  slug: string;
+  name: string;
+  subtitle: string | null;
+  stage: StageId;
+  expansion: ExpansionId;
+  about: string;
+  /** The hint its Lunar Seer gives in the Bazaar. */
+  dream: string | null;
+  /** The side path it belongs to, as an id in environment-routes.json. Null for the normal run. */
+  path: string | null;
+  /** Its twin, for environments that change after looping. The change needs an expansion. */
+  loop: { role: "before" | "after"; other: string; needs: ExpansionId } | null;
+  /** Ways in that only this environment has. waysTo() adds the ones every normal stage shares. */
+  ways: Way[];
+  /** What comes next, when it isn't the usual next stage. */
+  after: string | null;
+  /** A spoiler's text is hidden until someone asks to see it. */
+  finds: { name: string; text: string; pictures: Picture[]; spoiler?: boolean }[];
+  altars: { note: string | null; spots: Picture[] } | null;
+  monsters: Monster[];
+  /** Shown with the monster list, or in its place when it's empty. */
+  monsterNote: string | null;
+}
+
+export interface Picture {
+  /** File in public/. */
+  src: string;
+  caption: string;
+}
+
+export type ArtifactShape = "square" | "circle" | "triangle" | "diamond";
+
+export interface Artifact {
+  slug: string;
+  name: string;
+  effect: string;
+  expansion: ExpansionId;
+  /** Nine shapes, in rows of three. */
+  code: ArtifactShape[];
+  /** Where the slab is. Some are in two halves. The environment is null when it isn't in one. */
+  places: { environment: string | null; where: string; picture: string | null }[];
+}
+
+export interface Way {
+  title: string;
+  steps: string[];
+}
+
+export interface EnvironmentRoute {
+  id: string;
+  name: string;
+  expansion: ExpansionId;
+  intro: string;
+  /** A stop lists its places, or takes every normal environment of a stage. */
+  stops: { label: string; stage?: StageId; places?: string[]; text?: string }[];
+}
