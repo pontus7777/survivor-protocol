@@ -4,6 +4,7 @@ import { Upload } from "lucide-react";
 import Link from "next/link";
 import { useState } from "react";
 import { parseReport, ReportError, type ParsedReport } from "@/lib/run-report";
+import { rememberRuns } from "@/lib/saved-runs";
 import { submitRun, type SubmitResult } from "@/lib/submit-run";
 import type { ExpansionId, MonsterLinks } from "@/lib/types";
 import { RunDetails, type RunItemInfo, type RunSurvivorInfo } from "./run-details";
@@ -26,19 +27,24 @@ export function RunUploader({
   items,
   survivors,
   monsters,
+  compact,
 }: {
   items: (RunItemInfo & { expansion: ExpansionId })[];
   survivors: RunSurvivorInfo[];
   monsters: MonsterLinks;
+  /** Leaves out the list of runs, for the stats page. */
+  compact?: boolean;
 }) {
   const [entries, setEntries] = useState<Entry[]>([]);
   const [errors, setErrors] = useState<{ file: string; message: string }[]>([]);
   const [showName, setShowName] = useState(false);
+  const [forgetful, setForgetful] = useState(false);
   const [busy, setBusy] = useState(false);
   const [dragging, setDragging] = useState(false);
 
   const waiting = entries.filter((e) => !e.result || !("id" in e.result));
   const saved = entries.length - waiting.length;
+  const problem = waiting.map((e) => e.result?.status).find((s) => s === "closed" || s === "busy" || s === "failed");
   const names = [...new Set(entries.map((e) => e.ownName).filter(Boolean))];
 
   async function read(files: File[]) {
@@ -58,6 +64,7 @@ export function RunUploader({
       }
     }
     setErrors(failed);
+    if (read.length) setForgetful(!rememberRuns(read.map((e) => e.run)));
     setEntries((old) => {
       const all = new Map([...old, ...read].map((e) => [e.run.report_id, e]));
       // Picking a file again keeps what already happened to it.
@@ -152,33 +159,59 @@ export function RunUploader({
               Show my name ({names.join(", ")}) on these runs
             </label>
           )}
-          <ul className="mt-4 divide-y divide-line border-y border-line">
-            {entries.map(({ run, result }) => (
-              <li key={run.report_id} className="py-3">
-                <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
-                  <RunRow run={run} survivors={survivors} />
-                  {result && "id" in result && (
-                    <Link
-                      href={`/runs/${result.id}`}
-                      className="inline-flex min-h-11 items-center text-lg text-ember underline underline-offset-4"
-                    >
-                      {result.status === "stored" ? "Open run page" : "Already uploaded, open its page"}
-                    </Link>
-                  )}
-                  {result && !("id" in result) && <p className="text-[#ff8f80]">{problems[result.status]}</p>}
-                </div>
-                <details className="group">
-                  <summary className="flex min-h-11 w-fit cursor-pointer items-center text-mute hover:text-ink">
-                    <span className="group-open:hidden">Show details</span>
-                    <span className="hidden group-open:inline">Hide details</span>
-                  </summary>
-                  <div className="py-4">
-                    <RunDetails run={run} items={items} survivors={survivors} monsters={monsters} />
+          {forgetful && (
+            <p role="alert" className="mt-3 text-[#ff8f80]">
+              This browser couldn&apos;t save your stats. Private windows and full storage can cause that.
+            </p>
+          )}
+          {compact ? (
+            <p className="mt-3 text-mute">
+              {problem
+                ? problems[problem]
+                : waiting.length
+                  ? "Uploading is optional. It gives each run a page to share and adds it to the community stats."
+                  : "Thanks! They show up in the community stats within about an hour."}
+            </p>
+          ) : (
+            !forgetful && (
+              <p className="mt-3 text-mute">
+                These runs are also in{" "}
+                <Link href="/runs/stats" className="text-ink underline underline-offset-4">
+                  your stats
+                </Link>
+                , which stay in this browser.
+              </p>
+            )
+          )}
+          {!compact && (
+            <ul className="mt-4 divide-y divide-line border-y border-line">
+              {entries.map(({ run, result }) => (
+                <li key={run.report_id} className="py-3">
+                  <div className="flex flex-wrap items-center justify-between gap-x-6 gap-y-2">
+                    <RunRow run={run} survivors={survivors} />
+                    {result && "id" in result && (
+                      <Link
+                        href={`/runs/${result.id}`}
+                        className="inline-flex min-h-11 items-center text-lg text-ember underline underline-offset-4"
+                      >
+                        {result.status === "stored" ? "Open run page" : "Already uploaded, open its page"}
+                      </Link>
+                    )}
+                    {result && !("id" in result) && <p className="text-[#ff8f80]">{problems[result.status]}</p>}
                   </div>
-                </details>
-              </li>
-            ))}
-          </ul>
+                  <details className="group">
+                    <summary className="flex min-h-11 w-fit cursor-pointer items-center text-mute hover:text-ink">
+                      <span className="group-open:hidden">Show details</span>
+                      <span className="hidden group-open:inline">Hide details</span>
+                    </summary>
+                    <div className="py-4">
+                      <RunDetails run={run} items={items} survivors={survivors} monsters={monsters} />
+                    </div>
+                  </details>
+                </li>
+              ))}
+            </ul>
+          )}
         </section>
       )}
     </div>
