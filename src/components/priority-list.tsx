@@ -4,6 +4,7 @@ import Link from "next/link";
 import { useMemo } from "react";
 import { rarities } from "@/lib/game";
 import { itemPriority, type Ranked, tierIds, tiers } from "@/lib/item-priority";
+import { formatValue } from "@/lib/stacking";
 import type { Item, Survivor } from "@/lib/types";
 import { ItemArt } from "./item-art";
 
@@ -35,9 +36,9 @@ export function PriorityList({
 }) {
   const priority = usePriority(survivor, items);
   const visible = new Set(shown.map((i) => i.slug));
-  const grid = (list: { item: Item; place?: number }[]) => (
+  const grid = (list: { item: Item; place?: number; copies?: number | null }[]) => (
     <ol className="grid grid-cols-[repeat(auto-fill,minmax(80px,1fr))] gap-x-2 gap-y-4">
-      {list.map(({ item, place }) => (
+      {list.map(({ item, place, copies }) => (
         <li key={item.slug} style={{ "--tier": rarities[item.rarity].color } as React.CSSProperties}>
           <Link
             href={`/items/${item.slug}`}
@@ -55,6 +56,11 @@ export function PriorityList({
               {place && (
                 <span className="absolute top-0 left-0 bg-coal/85 px-1.5 font-display text-lg leading-tight text-ink">
                   {place}
+                </span>
+              )}
+              {copies && (
+                <span className="absolute right-0 bottom-0 bg-ember px-1.5 font-label text-base leading-tight font-medium text-coal">
+                  <span className="sr-only">Get about </span>×{copies}
                 </span>
               )}
             </span>
@@ -89,7 +95,8 @@ export function PriorityList({
     <div className="mt-6">
       <h2 className="text-4xl">Item priority for {survivor.name}</h2>
       <p className="mt-2 max-w-prose text-mute">
-        Number 1 is what to take first. Press an item to see why it&apos;s where it is.
+        Number 1 is what to take first. The orange number is about how many copies to
+        get. Items without one don&apos;t have a count yet. Press an item to see why.
       </p>
       <details className="mt-2 max-w-prose">
         <summary className="inline-flex min-h-10 cursor-pointer items-center underline underline-offset-4 hover:text-ember">
@@ -165,6 +172,26 @@ export function PriorityReason({ survivor, item, items }: { survivor: Named; ite
           {reason}
         </p>
       ))}
+      {found?.copies && <Copies copies={found.copies} value={found.value} />}
+    </div>
+  );
+}
+
+function Copies({ copies, value }: Pick<Ranked, "value"> & { copies: number }) {
+  const gain = value?.gain;
+  return (
+    <div className="mt-4">
+      <p className="font-label text-lg">
+        Get about {copies}
+        <span className="text-mute">, {value ? "calculated" : "our suggestion"}</span>
+      </p>
+      {gain && (
+        <p className="mt-1">
+          The first copy gives +{formatValue(gain.first, "%")} {gain.to}
+          {copies > 1 && `, and copy ${copies} gives +${formatValue(gain.last, "%")}`}.
+        </p>
+      )}
+      {value && <p className="mt-1">{value.why}</p>}
     </div>
   );
 }
