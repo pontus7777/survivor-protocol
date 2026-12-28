@@ -1,0 +1,113 @@
+import Link from "next/link";
+import { bestItems, recommendations } from "@/lib/best-items";
+import { expansions, rarities } from "@/lib/game";
+import { chestPrice, type StackValue } from "@/lib/stack-value";
+import { formatValue } from "@/lib/stacking";
+import type { Item, Survivor } from "@/lib/types";
+import { ItemArt } from "./item-art";
+
+/** The survivor's recommended items in order, with how many copies to get. */
+export function BestItems({ survivor, items }: { survivor: Survivor; items: Item[] }) {
+  const picks = recommendations(survivor.slug, items);
+  if (!picks.length) return null;
+  const { attack, avoid = [] } = bestItems[survivor.slug];
+  const careful = avoid.flatMap(({ item: slug, why }) => {
+    const item = items.find((i) => i.slug === slug);
+    return item ? [{ item, why }] : [];
+  });
+  return (
+    <section id="best-items" className="scroll-mt-6">
+      <h2 className="text-4xl">Best items for {survivor.name}</h2>
+      <p className="mt-2 max-w-prose text-mute">
+        Ranked by how much they do for {survivor.name} compared with what they cost. The order is our
+        recommendation. It isn&apos;t based on win rates.
+      </p>
+      <ol className="mt-5 border-t border-line">
+        {picks.map(({ rank, item, why, copies, value }) => (
+          <li
+            key={item.slug}
+            className="grid grid-cols-[1.75rem_56px_minmax(0,1fr)] gap-x-3 gap-y-2 border-b border-line py-4 sm:gap-x-4 md:grid-cols-[2rem_64px_minmax(0,1fr)_17rem]"
+            style={{ "--tier": rarities[item.rarity].color } as React.CSSProperties}
+          >
+            <span className="font-display text-3xl text-mute tabular-nums">{rank}</span>
+            <Link href={`/items/${item.slug}`} prefetch={false} tabIndex={-1} aria-hidden className="tile self-start">
+              <ItemArt item={item} />
+            </Link>
+            <div className="min-w-0">
+              <h3 className="text-2xl">
+                <Link href={`/items/${item.slug}`} prefetch={false} className="text-(--tier) hover:underline">
+                  {item.name}
+                </Link>
+              </h3>
+              <p className="font-label text-mute">
+                {rarities[item.rarity].name}
+                {item.expansion !== "base" && `, needs ${expansions[item.expansion].name}`}
+              </p>
+              <p className="mt-1 max-w-prose">{why}</p>
+            </div>
+            <Amount item={item} copies={copies} value={value} />
+          </li>
+        ))}
+      </ol>
+      {careful.length > 0 && (
+        <div className="mt-6">
+          <h3 className="text-2xl">Be careful with</h3>
+          <ul className="mt-3 grid gap-x-10 gap-y-4 md:grid-cols-2">
+            {careful.map(({ item, why }) => (
+              <li
+                key={item.slug}
+                className="flex gap-3"
+                style={{ "--tier": rarities[item.rarity].color } as React.CSSProperties}
+              >
+                <span className="tile size-12 shrink-0">
+                  <ItemArt item={item} />
+                </span>
+                <p>
+                  <Link href={`/items/${item.slug}`} prefetch={false} className="font-medium text-(--tier) hover:underline">
+                    {item.name}
+                  </Link>
+                  <span className="block">{why}</span>
+                </p>
+              </li>
+            ))}
+          </ul>
+        </div>
+      )}
+      <p className="mt-6 max-w-prose text-mute">
+        <b className="font-medium text-ink">Calculated</b> counts stop at the last copy that gives at least half of
+        what the first one gave. They look at one item at a time and use {attack.name}
+        {attack.proc !== 1 && `, with its proc coefficient of ${attack.proc},`} for on-hit items.{" "}
+        <b className="font-medium text-ink">Suggested</b> counts are our own judgment. Costs are first-stage chest
+        prices: $25 for a common item, $50 for an uncommon and $400 for a legendary. What a chest holds is still
+        random.{" "}
+        <Link href="/mechanics#when-to-stop" className="text-ink underline underline-offset-4 hover:text-ember">
+          How we work out when to stop
+        </Link>
+      </p>
+    </section>
+  );
+}
+
+function Amount({ item, copies, value }: { item: Item; copies: number; value: StackValue | null }) {
+  const price = chestPrice[item.rarity];
+  const gain = value?.gain;
+  return (
+    <div className="col-start-3 md:col-start-4">
+      <p className="flex flex-wrap items-baseline gap-x-2">
+        <span className="font-display text-3xl leading-none">Get {copies}</span>
+        <span className="font-label text-mute">
+          {value ? "Calculated" : "Suggested"}
+          {price && `, about $${(price * copies).toLocaleString("en-US")}`}
+        </span>
+      </p>
+      {gain && (
+        <p className="mt-1 text-mute">
+          {copies > 1
+            ? `First copy: +${formatValue(gain.first, "%")} ${gain.to}. Copy ${copies}: +${formatValue(gain.last, "%")}.`
+            : `+${formatValue(gain.first, "%")} ${gain.to}. ${value.why}`}
+        </p>
+      )}
+      {value && !gain && <p className="mt-1 text-mute">{value.why}</p>}
+    </div>
+  );
+}

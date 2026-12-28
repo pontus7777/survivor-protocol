@@ -2,21 +2,27 @@
 
 import { useState } from "react";
 import { type CurveStat, formatValue, hasCurve, stackTypes, valueAt } from "@/lib/stacking";
-import type { ItemStat } from "@/lib/types";
+import { stackValue } from "@/lib/stack-value";
+import type { Item } from "@/lib/types";
+import { StackVerdict } from "./stack-verdict";
 
 const MAX = 20;
 const counts = Array.from({ length: MAX }, (_, i) => i + 1);
 
 /**
- * One slider for every stat that has a stacking formula. Set --tier on a parent for the bar color.
- * The count stays when the stats change, so items can be compared at the same number of copies.
+ * How many copies are worth it, and one slider for every stat that has a stacking formula.
+ * Set --tier on a parent for the bar color. The count stays when the item changes, so items can be compared at the same number of copies.
  */
-export function StackCalculator({ stats }: { stats: ItemStat[] }) {
+export function StackCalculator({ item }: { item: Item }) {
   const [copies, setCopies] = useState(5);
-  const usable = stats.filter(hasCurve);
-  if (!usable.length) return null;
+  const usable = item.stats.filter(hasCurve);
+  const value = stackValue(item);
+  if (!usable.length) return <StackVerdict value={value} note={item.softCap} />;
   return (
     <div>
+      <div className="mb-6">
+        <StackVerdict value={value} note={item.softCap} />
+      </div>
       <label className="block max-w-md">
         <span className="flex items-baseline justify-between font-label text-lg text-mute">
           Copies <span className="font-display text-3xl text-ink">{copies}</span>
@@ -32,7 +38,7 @@ export function StackCalculator({ stats }: { stats: ItemStat[] }) {
       </label>
       <div className="mt-4 grid gap-x-10 gap-y-8 md:grid-cols-2">
         {usable.map((stat) => (
-          <StatChart key={stat.label} stat={stat} copies={copies} onPick={setCopies} />
+          <StatChart key={stat.label} stat={stat} copies={copies} best={value?.capOnly ? undefined : value?.copies} onPick={setCopies} />
         ))}
       </div>
     </div>
@@ -42,10 +48,13 @@ export function StackCalculator({ stats }: { stats: ItemStat[] }) {
 function StatChart({
   stat,
   copies,
+  best = MAX,
   onPick,
 }: {
   stat: CurveStat;
   copies: number;
+  /** Bars past this many copies are dimmed. */
+  best?: number;
   onPick: (n: number) => void;
 }) {
   const at = (n: number) => valueAt(stat.curve, n);
@@ -78,7 +87,7 @@ function StatChart({
               style={{
                 height: `${Math.max(2, (Math.abs(at(n)) / most) * 100)}%`,
                 background: "var(--tier)",
-                opacity: n === copies ? 1 : 0.4,
+                opacity: n === copies ? 1 : n <= best ? 0.5 : 0.2,
               }}
             />
           </span>
@@ -86,6 +95,7 @@ function StatChart({
       </div>
       <div aria-hidden className="mt-1 flex justify-between font-label text-mute">
         <span>1 copy</span>
+        {best < MAX && <span>Darker bars are past the best value</span>}
         <span>{MAX} copies</span>
       </div>
       <p className="mt-2 text-mute">{stackTypes[stat.stack].plain}</p>
