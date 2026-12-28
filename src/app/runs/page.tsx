@@ -1,7 +1,13 @@
 import type { Metadata } from "next";
 import { ComingSoon } from "@/components/coming-soon";
 
-export const metadata: Metadata = { title: "Runs" };
+export const metadata: Metadata = {
+  title: "Runs",
+  description:
+    "Player-submitted Risk of Rain 2 runs, filtered by survivor, difficulty and game version. Submissions are not open yet.",
+  // Hidden from search until there is something to find here. Then remove this and add the page to sitemap.ts.
+  robots: { index: false },
+};
 
 export default function RunsPage() {
   return (
