@@ -7,7 +7,10 @@ import type { ItemStat } from "@/lib/types";
 const MAX = 20;
 const counts = Array.from({ length: MAX }, (_, i) => i + 1);
 
-/** One slider for every stat that has a stacking formula. Set --tier on a parent for the bar color. */
+/**
+ * One slider for every stat that has a stacking formula. Set --tier on a parent for the bar color.
+ * The count stays when the stats change, so items can be compared at the same number of copies.
+ */
 export function StackCalculator({ stats }: { stats: ItemStat[] }) {
   const [copies, setCopies] = useState(5);
   const usable = stats.filter(hasCurve);
