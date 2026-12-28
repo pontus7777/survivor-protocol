@@ -1,11 +1,12 @@
 import type { MetadataRoute } from "next";
 import { site } from "@/config/site";
-import { getItems } from "@/lib/data";
+import { getItems, getSurvivors } from "@/lib/data";
 
 /** Pages without content yet (runs, synergies) are left out until they have some. */
 const pages = ["", "/items", "/survivors", "/mechanics"];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const items = (await getItems()).map((i) => `/items/${i.slug}`);
-  return [...pages, ...items].map((path) => ({ url: `${site.url}${path}` }));
+  const survivors = (await getSurvivors()).map((s) => `/survivors/${s.slug}`);
+  return [...pages, ...survivors, ...items].map((path) => ({ url: `${site.url}${path}` }));
 }
