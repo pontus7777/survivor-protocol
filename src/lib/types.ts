@@ -59,6 +59,8 @@ export interface Item {
   cooldown: number | null;
   /** What the item does, in plain text. */
   description: string | null;
+  /** The same text with key numbers tagged, such as "<damage>25%</damage>". See ItemDescription. */
+  descriptionMarkup: string | null;
   /** The game's short pickup text. */
   quote: string | null;
   stats: ItemStat[];
