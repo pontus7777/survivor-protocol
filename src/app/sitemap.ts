@@ -4,7 +4,7 @@ import { getItems, getSurvivors } from "@/lib/data";
 import { environments } from "@/lib/environments";
 
 /** Pages without content yet (runs) are left out until they have some. */
-const pages = ["", "/items", "/survivors", "/synergies", "/mechanics", "/environments"];
+const pages = ["", "/items", "/survivors", "/synergies", "/mechanics", "/environments", "/status-effects"];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const items = (await getItems()).map((i) => `/items/${i.slug}`);
