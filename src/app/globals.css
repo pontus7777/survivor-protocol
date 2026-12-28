@@ -110,6 +110,7 @@
     var(--color-coal) 78%
   );
   &:hover,
+  &[aria-current="page"],
   &[aria-pressed="true"] {
     border-color: var(--tier);
     background: radial-gradient(
@@ -118,8 +119,47 @@
       var(--color-coal) 88%
     );
   }
+  &[aria-current="page"],
   &[aria-pressed="true"] {
     box-shadow: 0 0 0 2px var(--tier);
+  }
+}
+
+/* Character select: see-through panels, turned slightly towards the survivor. */
+@utility bay-panel {
+  border: 1px solid #59627a;
+  background: rgb(9 9 17 / 0.84);
+}
+@media (min-width: 80rem) and (prefers-reduced-motion: no-preference) {
+  .turn-left {
+    transform: perspective(1600px) rotateY(5deg);
+    transform-origin: left;
+  }
+  .turn-right {
+    transform: perspective(1600px) rotateY(-5deg);
+    transform-origin: right;
+  }
+}
+
+@utility bay-heading {
+  display: block;
+  padding: 0.4rem 0.75rem;
+  border: 1px solid var(--bar);
+  background: color-mix(in srgb, var(--bar) 42%, #0b0b14);
+  font: 400 1.25rem/1.2 var(--font-display);
+  text-align: center;
+}
+
+@keyframes deploy {
+  from {
+    opacity: 0;
+    transform: translateY(-14px);
+    filter: brightness(2.2);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .deploy {
+    animation: deploy 0.32s ease-out;
   }
 }
 
