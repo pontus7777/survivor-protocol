@@ -4,12 +4,13 @@ import { PageTitle } from "@/components/page-title";
 import { Lab, StackLab } from "@/components/stack-lab";
 import { getItems } from "@/lib/data";
 import { hasCurve, stackTypes } from "@/lib/stacking";
+import { worthwhile } from "@/lib/stack-value";
 import { hasSynergy } from "@/lib/synergies";
 
 export const metadata: Metadata = {
   title: "Risk of Rain 2 Item Stacking Calculator",
   description:
-    "See what each extra copy of an item gives you in Risk of Rain 2 (RoR2), how many are worth taking, and how the stacking types work.",
+    "See what each extra copy of an item gives you in Risk of Rain 2 (RoR2), when to stop taking more, and how the stacking types work.",
 };
 
 export default async function MechanicsPage() {
@@ -32,20 +33,29 @@ export default async function MechanicsPage() {
       <section id="when-to-stop" className="mt-14 max-w-prose scroll-mt-6 space-y-3">
         <h2 className="text-4xl">When to stop taking more</h2>
         <p>
-          Two items of the same rarity cost the same, so the question is which one helps more right now. Even an item
-          that adds the same amount every time helps less and less, because you already have more to begin with.
+          Even an item that adds the same amount every time helps less and less, because you already have more to
+          begin with. The first Soldier&apos;s Syringe takes your attack speed from 100% to 115%, which is 15% better.
+          The 15th takes it from 310% to 325%, which is only 4.8% better.
+        </p>
+        <p>We say stop when one more copy makes you less than this much better:</p>
+        <ul className="list-disc space-y-1 pl-5">
+          <li>{worthwhile.common}% for common items</li>
+          <li>{worthwhile.uncommon}% for uncommon items, which cost twice as much</li>
+          <li>{worthwhile.legendary}% for legendary items, which are rare and expensive</li>
+        </ul>
+        <p>
+          Items that only work some of the time, such as Crowbar, have to give twice that. Void items count as the
+          rarity they replace.
         </p>
         <p>
-          Soldier&apos;s Syringe adds 15% attack speed per copy. The first takes you from 100% to 115%, which is 15%
-          better. The seventh takes you from 190% to 205%, which is only 7.9% better. At that point the first copy of
-          another item usually does more for the same price.
+          <b className="font-medium">This is our opinion, not a game rule.</b> Some items can&apos;t be compared this
+          way, such as extra jumps, so we chose their number ourselves and say why. If an item has a real limit in the
+          game, its page says so.
         </p>
         <p>
-          <b className="font-medium">Best value</b> is the last copy that still gives at least half of what the first
-          one gave. It looks at one item at a time, and on-hit items assume an attack with 100% damage and a proc
-          coefficient of 1. Survivor pages use that survivor&apos;s own attack, so the number can be different there.
+          On-hit items assume an attack with 100% damage and a proc coefficient of 1. Survivor pages use that
+          survivor&apos;s own attack, so the number can be different there.
         </p>
-        <p>More copies are never wasted before the hard limit. They&apos;re just no longer the best deal.</p>
       </section>
 
       <h2 className="mt-14 mb-3 text-4xl">How items stack</h2>

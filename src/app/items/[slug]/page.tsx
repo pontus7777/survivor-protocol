@@ -5,6 +5,7 @@ import { ItemArt } from "@/components/item-art";
 import { ItemDescription } from "@/components/item-description";
 import { ItemSynergies } from "@/components/item-synergies";
 import { StackCalculator } from "@/components/stack-calculator";
+import { StackTypes } from "@/components/stack-types";
 import { StackVerdict } from "@/components/stack-verdict";
 import { SurvivorArt } from "@/components/survivor-art";
 import { recommendedOn } from "@/lib/best-items";
@@ -85,7 +86,7 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
         </div>
       </header>
 
-      <div className="mt-10 grid gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
+      <div className="mt-10 grid grid-cols-1 gap-x-12 gap-y-10 lg:grid-cols-[minmax(0,1fr)_minmax(0,1fr)]">
         <section>
           <h2 className="mb-3 text-3xl">What it does</h2>
           {item.description ? (
@@ -99,7 +100,8 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
 
         {(item.stats.length > 0 || item.stacking || item.softCap) && (
           <section>
-            <h2 className="mb-3 text-3xl">Stacking</h2>
+            <h2 className="mb-3 text-3xl">How it stacks</h2>
+            <StackTypes stats={item.stats} />
             {item.stats.length > 0 && (
               <div className="overflow-x-auto">
                 <table className="w-full text-left">
@@ -148,7 +150,7 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
 
       {hasCalculator && (
         <section className="frame mt-12 p-6 sm:p-8">
-          <h2 className="mb-5 text-3xl">How many to get</h2>
+          <h2 className="mb-5 text-3xl">When to stop</h2>
           <StackCalculator item={item} />
         </section>
       )}
@@ -157,7 +159,7 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
         <section className="mt-12">
           <h2 className="text-3xl">Recommended on</h2>
           <p className="mt-2 text-mute">
-            The number is where {item.name} ranks among our picks for that survivor. How many to get can differ
+            The number is where {item.name} ranks among our picks for that survivor. When to stop can differ
             there.
           </p>
           <ul className="mt-4 grid grid-cols-[repeat(auto-fill,minmax(88px,1fr))] gap-x-3 gap-y-4">

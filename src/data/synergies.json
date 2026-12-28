@@ -106,6 +106,13 @@
     }
   },
   {
+    "id": "self-burn",
+    "name": "Burning yourself",
+    "why": "Hex of Misfortune can set you on fire, and your own Ignition Tank makes that burn stronger too.",
+    "to": { "ignition-tank": "Makes your own burns hurt you more" },
+    "against": { "hex-of-misfortune": "Can set you on fire when you open or buy something" }
+  },
+  {
     "id": "missiles",
     "name": "Missiles",
     "why": "Pocket I.C.B.M. adds two more missiles to every one these fire.",

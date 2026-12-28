@@ -1,13 +1,21 @@
+import advice from "@/data/stack-advice.json";
+import { formatValue } from "./stacking";
 import type { Item } from "./types";
 
 /*
- * How many copies of an item are worth taking.
+ * When to stop taking more copies of an item.
  *
  * Items of one rarity cost the same, so a copy is worth taking while it still improves you about as much
- * as another item would. The rule: stop at the last copy that gives at least half of what the first gave.
- * An item that adds 15% per copy takes you from 100 to 115 the first time (+15%), but from 190 to 205 the
- * seventh time (+7.9%). In general that is 1 + 1 ÷ bonus copies, and never more than the hard cap.
+ * as another item of that rarity would. The rule is our opinion: stop when one more copy makes you less
+ * than 5% better for a common item, 10% for an uncommon or 20% for a legendary. Items that only work some
+ * of the time need twice as much. An item that adds 15% per copy takes you from 100 to 115 the first time
+ * (+15%), but from 295 to 310 the 14th time (+5.1%). A hard limit in the game always wins.
+ *
+ * Items whose effect can't be compared like that have a count we chose, in stack-advice.json.
  */
+
+/** The least one more copy should improve you, in percent. */
+export const worthwhile = { common: 5, uncommon: 10, legendary: 20 };
 
 interface Gain {
   /** What one copy adds, as a share of what you have without the item. 0.15 is 15%. */
@@ -18,6 +26,10 @@ interface Gain {
   proc?: boolean;
   /** Deals base damage, so a stronger attack makes it matter less. */
   base?: boolean;
+  /** When it works, if that's only some of the time. Follows "it only helps". */
+  when?: string;
+  /** The rarity of the item a void item replaces. */
+  replaces?: keyof typeof worthwhile;
 }
 
 /** Items where every copy adds the same share of one thing, so the rule can be calculated. */
@@ -26,46 +38,28 @@ const gains: Record<string, Gain> = {
   mocha: { each: 0.075, to: "attack speed" },
   "lens-makers-glasses": { each: 0.1, to: "damage on average" },
   "laser-scope": { each: 0.5, to: "critical strike damage" },
-  crowbar: { each: 0.75, to: "damage to healthy enemies" },
-  "focus-crystal": { each: 0.2, to: "damage up close" },
-  "armor-piercing-rounds": { each: 0.2, to: "damage to bosses" },
+  crowbar: { each: 0.75, to: "damage to healthy enemies", when: "against enemies above 90% health" },
+  "focus-crystal": { each: 0.2, to: "damage up close", when: "up close" },
+  "armor-piercing-rounds": { each: 0.2, to: "damage to bosses", when: "against bosses" },
   "delicate-watch": { each: 0.2, to: "damage" },
-  "ignition-tank": { each: 3, to: "burn damage" },
+  "ignition-tank": { each: 3, to: "burn damage", when: "if you set enemies on fire" },
   // Chance to trigger × damage dealt, as a share of the hit that triggered it.
   "atg-missile-mk-1": { each: 0.1 * 3, to: "damage on average", proc: true },
   "sticky-bomb": { each: 0.05 * 1.8, to: "damage on average", proc: true },
-  polylute: { each: 0.25 * 0.6 * 3, to: "damage on average", proc: true },
-  "plasma-shrimp": { each: 0.4, to: "damage while you have a shield" },
+  polylute: { each: 0.25 * 0.6 * 3, to: "damage on average", proc: true, replaces: "uncommon" },
+  "plasma-shrimp": { each: 0.4, to: "damage while you have a shield", replaces: "uncommon" },
   "tri-tip-dagger": { each: 0.1 * 2.4, to: "damage on average", proc: true, base: true },
-  needletick: { each: 0.1 * 4, to: "damage on average", proc: true, base: true },
+  needletick: { each: 0.1 * 4, to: "damage on average", proc: true, base: true, replaces: "common" },
   "pauls-goat-hoof": { each: 0.14, to: "movement speed" },
   // 25% of normal speed is 17.24% of sprint speed, which is already 45% faster.
-  "energy-drink": { each: 0.25 / 1.45, to: "sprint speed" },
-  "red-whip": { each: 0.3, to: "movement speed out of combat" },
+  "energy-drink": { each: 0.25 / 1.45, to: "sprint speed", when: "while you sprint" },
+  "red-whip": { each: 0.3, to: "movement speed out of combat", when: "outside combat" },
   // Blocking a share of hits and adding armor both work out as this much more health.
   "tougher-times": { each: 0.15, to: "damage survived on average" },
-  "oddly-shaped-opal": { each: 1, to: "damage survived out of danger" },
-  "rose-buckler": { each: 0.3, to: "damage survived while sprinting" },
-  "kinetic-dampener": { each: 0.3, to: "damage survived with a shield" },
+  "rose-buckler": { each: 0.3, to: "damage survived while sprinting", when: "while you sprint" },
+  "kinetic-dampener": { each: 0.3, to: "damage survived with a shield", when: "while you have a shield" },
   "personal-shield-generator": { each: 0.08, to: "total health" },
-  pearl: { each: 0.1, to: "health" },
-  "irradiant-pearl": { each: 0.1, to: "all stats" },
-  "rejuvenation-rack": { each: 1, to: "healing" },
-};
-
-/** Items whose first copy does the job. What more copies change instead. */
-const once: Record<string, string> = {
-  "brilliant-behemoth": "More copies make the explosion wider, not stronger.",
-  "death-mark": "More copies make the mark last longer, not hit harder.",
-  "shattering-justice": "More copies make the armor loss last longer, not go deeper.",
-  chronobauble: "More copies make the slow last longer, not get stronger.",
-  "berzerkers-pauldron": "More copies make the frenzy last longer, not get stronger.",
-  ukulele: "More copies reach more enemies, but don't hit any one enemy harder.",
-  "happiest-mask": "More copies make ghosts last longer, not appear more often.",
-  "h3ad-5t-v2": "More copies shorten the recharge, but the stomp hits just as hard.",
-  "faulty-conductor": "One copy gives you the whole buff.",
-  "prison-matrix": "Extra copies don't add more armor.",
-  "beads-of-fealty": "Extra copies do nothing.",
+  "rejuvenation-rack": { each: 1, to: "healing", when: "when something heals you" },
 };
 
 /** The attack that sets off on-hit items. */
@@ -77,15 +71,24 @@ export interface Attack {
 const plainAttack: Attack = { damage: 100, proc: 1 };
 
 export interface StackValue {
-  copies: number;
-  /** What the first copy, the last good one and the one after it each improve, in percent. */
-  gain?: { first: number; last: number; next: number; to: string };
+  /** The last copy worth taking. Null when there's no reason to stop, 0 when every copy hurts. */
+  stop: number | null;
+  /** Limits come from the game, calculated counts from our rule, and suggested ones are our own judgment. */
+  source: "limit" | "calculated" | "suggested";
+  /** What the first copy and the last good one each improve, in percent. */
+  gain?: {
+    first: number;
+    last: number;
+    to: string;
+    /** What you have at the stop, if you have 100 without the item. */
+    total: number;
+  };
   /** The copy count where the item stops doing more. */
   cap?: number;
-  /** We only know where it stops working, not whether getting there is worth it. */
-  capOnly?: boolean;
   why: string;
 }
+
+const suggestions = advice as Record<string, { stop: number | null; why: string; limit?: boolean }>;
 
 /** Copies needed to reach the end of a stat that can fill up, such as a 100% chance. */
 function capOf(item: Item, proc: number) {
@@ -97,38 +100,42 @@ function capOf(item: Item, proc: number) {
   }
 }
 
-export function stackValue(item: Item, attack = plainAttack, critBase?: number): StackValue | null {
-  if (once[item.slug]) return { copies: 1, why: once[item.slug] };
+const lastOne = (cap: number) => `Copy ${cap} is the last one that adds anything.`;
 
-  const isCrit = item.slug === "lens-makers-glasses";
-  const gain = gains[item.slug];
-  // Railgunner adds critical chance to her critical damage, which has no upper limit.
-  const cap = isCrit && critBase ? undefined : capOf(item, gain?.proc ? attack.proc : 1);
-  if (!gain) {
-    if (!cap) return null;
-    return { copies: cap, cap, capOnly: true, why: `Copy ${cap} is the last one that adds anything.` };
+export function stackValue(item: Item, attack = plainAttack): StackValue | null {
+  if (item.rarity === "hex") {
+    return { stop: 0, source: "suggested", why: "It's a curse, so every copy makes your run harder." };
   }
+  const gain = gains[item.slug];
+  const cap = capOf(item, gain?.proc ? attack.proc : 1);
+  const suggested = suggestions[item.slug];
+  if (suggested) {
+    const { stop, why, limit } = suggested;
+    return { stop, why, cap, source: limit ? "limit" : "suggested" };
+  }
+  if (!gain) return cap ? { stop: cap, cap, source: "limit", why: lastOne(cap) } : null;
 
   let { each } = gain;
   if (gain.proc) each *= attack.proc;
   if (gain.base) each *= 100 / attack.damage;
-  if (isCrit && critBase) each /= critBase;
-  const worth = Math.floor(1 + 1 / each + 1e-9);
-  const copies = Math.min(worth, cap ?? worth);
-  const improves = (n: number) => (n > (cap ?? n) ? 0 : (100 * each) / (1 + each * (n - 1)));
+  const rarity = gain.replaces ?? (item.rarity as keyof typeof worthwhile);
+  const least = worthwhile[rarity] * (gain.when ? 2 : 1);
+  /** How much better copy n makes you than you were with one copy fewer, in percent. */
+  const improves = (n: number) => (100 * each) / (1 + each * (n - 1));
+  // The largest n where improves(n) is still at least the bar. The first copy always counts.
+  const worth = Math.max(1, Math.floor(1 + 100 / least - 1 / each + 1e-9));
+  const stop = Math.min(worth, cap ?? worth);
+  const total = Math.round(100 + 100 * each * stop);
+  const result = { stop, cap, gain: { first: improves(1), last: improves(stop), to: gain.to, total } };
+  if (stop === cap) return { ...result, source: "limit", why: lastOne(cap) };
+  const next = formatValue(improves(stop + 1), "%");
+  const nextTotal = formatValue(Math.round(100 + 100 * each * (stop + 1)));
   return {
-    copies,
-    cap,
-    gain: {
-      first: improves(1),
-      last: improves(copies),
-      next: improves(copies + 1),
-      to: isCrit && critBase ? "weak point damage" : gain.to,
-    },
+    ...result,
+    source: "calculated",
     why:
-      copies === cap
-        ? `Copy ${cap} is the last one that adds anything.`
-        : "After this, a copy gives less than half of what the first one did.",
+      `One more would make it ${nextTotal}, which is only ${next} better. We stop below ${least}%` +
+      (gain.when ? `, because it only helps ${gain.when}.` : ` for ${rarity} items.`),
   };
 }
 
