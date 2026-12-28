@@ -1,4 +1,5 @@
 import data from "@/data/synergies.json";
+import doubts from "@/data/synergy-doubts.json";
 
 /** Item slugs, each with what that item brings to the mechanic or gets out of it. */
 type Notes = Record<string, string>;
@@ -41,8 +42,13 @@ export function synergiesOf(slug: string) {
     helps: links(slug, "from", "to"),
     hurtBy: links(slug, "to", "against"),
     hurts: links(slug, "against", "to"),
+    /** Pairs we expect to work together but couldn't confirm. */
+    unsure: doubts.flatMap(({ items, why }) => {
+      const other = items.find((i) => i !== slug);
+      return items.includes(slug) && other ? [{ slug: other, note: why }] : [];
+    }),
   };
 }
 
 export const hasSynergy = (slug: string) =>
-  synergies.some((s) => slug in s.to || slug in (s.from ?? {}) || slug in (s.against ?? {}));
+  Object.values(synergiesOf(slug)).some((found) => found.length > 0);
