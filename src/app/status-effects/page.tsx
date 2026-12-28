@@ -105,8 +105,7 @@ export default async function StatusEffectsPage() {
         <a className="text-ink underline underline-offset-4" href="https://riskofrain2.fandom.com/wiki/Status_Effects">
           Fandom wiki
         </a>{" "}
-        where it was unclear
-        . Many effects have no official name, so some names here are the wiki&apos;s or ours. Effects that are hidden or
+        where it was unclear. Many effects have no official name, so some names here are the wiki&apos;s or ours. Effects that are hidden or
         unused in the game are left out.
       </p>
     </div>
