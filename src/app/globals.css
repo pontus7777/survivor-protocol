@@ -1,0 +1,135 @@
+@import "tailwindcss";
+
+@theme {
+  --color-coal: #15161a;
+  --color-panel: #1e2025;
+  --color-raised: #292c33;
+  --color-line: #444852;
+  --color-ink: #efece5;
+  --color-mute: #aeb0b8;
+  --color-ember: #f5923a;
+  --color-blood: #b8453a;
+  --font-display: "Squada One", "Arial Narrow", sans-serif;
+  --font-label: "Barlow Condensed", "Arial Narrow", sans-serif;
+  --font-sans: "Barlow", Arial, sans-serif;
+}
+
+:root {
+  color-scheme: dark;
+}
+
+@layer base {
+  body {
+    background: var(--color-coal);
+    color: var(--color-ink);
+    font-family: var(--font-sans);
+  }
+  h1,
+  h2,
+  h3 {
+    font-family: var(--font-display);
+    font-weight: 400;
+    line-height: 1;
+    text-wrap: balance;
+  }
+  button {
+    cursor: pointer;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-ember);
+    outline-offset: 3px;
+  }
+}
+
+/* The game's menus draw every panel as a frame inside a frame. */
+@utility frame {
+  position: relative;
+  border: 1px solid var(--color-line);
+  background: var(--color-panel);
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 4px;
+    border: 1px solid rgb(255 255 255 / 0.06);
+    pointer-events: none;
+  }
+}
+
+@utility btn {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 48px;
+  padding: 0 1.5rem;
+  border: 1px solid var(--color-ember);
+  background: var(--color-ember);
+  color: #1b1208;
+  font: 600 1.125rem var(--font-label);
+  &::after {
+    content: "";
+    position: absolute;
+    inset: 3px;
+    border: 1px solid rgb(27 18 8 / 0.35);
+    pointer-events: none;
+  }
+  &:hover {
+    background: #ffa655;
+  }
+}
+
+/* Toggle chips used by the filters. */
+@utility chip {
+  min-height: 40px;
+  padding: 0 0.75rem;
+  border: 1px solid var(--color-line);
+  background: var(--color-panel);
+  color: var(--color-mute);
+  font: 500 1rem var(--font-label);
+  &:hover {
+    color: var(--color-ink);
+    border-color: var(--color-mute);
+  }
+  &[aria-pressed="true"] {
+    color: var(--chip, var(--color-ember));
+    border-color: var(--chip, var(--color-ember));
+    background: color-mix(in srgb, var(--chip, var(--color-ember)) 14%, var(--color-panel));
+  }
+}
+
+/* Item and survivor tiles. --tier is the rarity color. */
+@utility tile {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  color: var(--tier);
+  border: 1px solid color-mix(in srgb, var(--tier) 38%, var(--color-coal));
+  background: radial-gradient(
+    circle at 50% 60%,
+    color-mix(in srgb, var(--tier) 24%, var(--color-coal)),
+    var(--color-coal) 78%
+  );
+  &:hover,
+  &[aria-pressed="true"] {
+    border-color: var(--tier);
+    background: radial-gradient(
+      circle at 50% 60%,
+      color-mix(in srgb, var(--tier) 48%, var(--color-coal)),
+      var(--color-coal) 88%
+    );
+  }
+  &[aria-pressed="true"] {
+    box-shadow: 0 0 0 2px var(--tier);
+  }
+}
+
+@keyframes rain {
+  to {
+    transform: translate(-40px, 160px);
+  }
+}
+@media (prefers-reduced-motion: no-preference) {
+  .rain {
+    animation: rain 0.9s linear infinite;
+  }
+}
