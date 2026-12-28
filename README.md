@@ -49,6 +49,10 @@ Health, attacks and how to beat all 73 monsters and bosses, at any Eclipse level
 <a href="https://survivor-protocol.vercel.app/status-effects"><img src="public/effects/bleeding.webp" height="64" alt=""><br><b>Status effects</b></a><br>
 Find out what each buff and debuff icon means and how it behaves.
 </td>
+<td width="50%" align="center" valign="top">
+<a href="https://survivor-protocol.vercel.app/planner"><img src="public/items/57-leaf-clover.webp" height="64" alt=""><br><b>Build planner</b></a><br>
+Pick a survivor and items, see the stats they add up to, and share the build with a link.
+</td>
 </tr>
 </table>
 
@@ -97,6 +101,7 @@ The site then reads items and survivors from the database, and stores uploaded r
 | `src/data/synergy-doubts.json` | Pairs that probably work together but could be wrong, and why |
 | `src/data/best-items.json` | Items for each survivor: ranked picks (`picks`), other good ones (`more`), ones to skip (`avoid`) and unconfirmed ones (`unsure`). `copies` is only for survivors who should stop at a different count than the item's own page says. |
 | `src/data/stack-advice.json` | When to stop taking an item, for items the rule in `src/lib/stack-value.ts` can't calculate, with the reason. `stop` is null when there's no need to stop, and `limit` marks a limit in the game itself. |
+| `src/lib/build.ts` | The build planner: how a build is written in its link, and how the totals are calculated |
 | `src/data/item-priority.json` | What the priority list on the items page is calculated from: what each survivor is good at (`survivors`, 0 to 3), how strong each item is and what it needs (`items`), and items left out (`unranked`). The formula is in `src/lib/item-priority.ts`. |
 | `src/data/status-effects.json` | Buffs and debuffs, grouped by what causes them, with how each one behaves |
 | `src/data/status-effect-doubts.json` | Details about those effects that could be wrong, and why |
