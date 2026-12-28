@@ -3,6 +3,7 @@ import Link from "next/link";
 import { notFound } from "next/navigation";
 import { ItemArt } from "@/components/item-art";
 import { ItemDescription } from "@/components/item-description";
+import { ItemSynergies } from "@/components/item-synergies";
 import { StackCalculator } from "@/components/stack-calculator";
 import { StackVerdict } from "@/components/stack-verdict";
 import { SurvivorArt } from "@/components/survivor-art";
@@ -12,6 +13,7 @@ import { categories, expansions, rarities, wikiUrl } from "@/lib/game";
 import { itemDescription, itemTitle } from "@/lib/seo";
 import { stackValue } from "@/lib/stack-value";
 import { formatValue, hasCurve, stackTypes, valueAt } from "@/lib/stacking";
+import { hasSynergy } from "@/lib/synergies";
 
 const samples = [1, 2, 5, 10];
 
@@ -38,6 +40,7 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
     ["Cooldown", item.cooldown ? `${item.cooldown} s` : ""],
   ].filter(([, value]) => value);
   const hasCalculator = item.stats.some(hasCurve);
+  const synergies = hasSynergy(slug);
   const survivors = await getSurvivors();
   const goodOn = recommendedOn(slug).flatMap(({ survivor: id, rank }) => {
     const survivor = survivors.find((s) => s.slug === id);
@@ -71,6 +74,14 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
               </div>
             ))}
           </dl>
+          {synergies && (
+            <a
+              href="#synergies"
+              className="mt-3 inline-flex min-h-11 items-center underline underline-offset-4 hover:text-ember"
+            >
+              See synergies
+            </a>
+          )}
         </div>
       </header>
 
@@ -173,7 +184,20 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
         </section>
       )}
 
-      <p className="mt-8 text-mute">
+      {synergies && (
+        <section id="synergies" className="mt-14 scroll-mt-6">
+          <h2 className="text-4xl">Synergies</h2>
+          <p className="mt-2 mb-8 text-mute">
+            These come from how the items work in the game, not from win rates.{" "}
+            <Link href="/synergies" className="text-ink underline underline-offset-4 hover:text-ember">
+              See all synergies
+            </Link>
+          </p>
+          <ItemSynergies item={item} items={items} />
+        </section>
+      )}
+
+      <p className="mt-12 text-mute">
         Facts and art from the{" "}
         <a className="text-ink underline underline-offset-4" href={wikiUrl(item.name)}>
           wiki page for {item.name}

@@ -1,14 +1,11 @@
-"use client";
-
-import { useState } from "react";
-import { rarities } from "@/lib/game";
 import { type SynergyLink, synergiesOf } from "@/lib/synergies";
 import type { Item } from "@/lib/types";
-import { ItemArt } from "./item-art";
+import { SynergyItems } from "./synergy-items";
 
-const LIMIT = 6;
-
-/** What helps an item, what it helps and what gets in its way. */
+/**
+ * What helps an item, what it helps and what gets in its way. Each item links to its page,
+ * or calls onPick when there is one.
+ */
 export function ItemSynergies({
   item,
   items,
@@ -16,9 +13,9 @@ export function ItemSynergies({
 }: {
   item: Item;
   items: Item[];
-  onPick: (slug: string) => void;
+  onPick?: (slug: string) => void;
 }) {
-  const { helpedBy, helps, hurtBy, hurts } = synergiesOf(item.slug);
+  const { helpedBy, helps, hurtBy, hurts, unsure } = synergiesOf(item.slug);
   const sections: [string, SynergyLink[]][] = [
     [`Makes ${item.name} better`, helpedBy],
     [`${item.name} makes these better`, helps],
@@ -26,68 +23,48 @@ export function ItemSynergies({
     [`${item.name} works against these`, hurts],
   ];
   const filled = sections.filter(([, links]) => links.length > 0);
-  if (!filled.length) {
+  if (!filled.length && !unsure.length) {
     return <p className="text-mute">We haven&apos;t listed any synergies for {item.name} yet.</p>;
   }
+
+  /** Only what the list shows, so a page doesn't send every item's full data. */
+  const withItems = (others: SynergyLink["others"]) =>
+    others.flatMap(({ slug, note }) => {
+      const found = items.find((i) => i.slug === slug);
+      if (!found) return [];
+      const { name, image, rarity } = found;
+      return [{ item: { slug, name, image, rarity }, note }];
+    });
+
   return (
-    <div className="space-y-10">
+    <div className="@container space-y-14">
       {filled.map(([title, links]) => (
         <section key={title}>
-          <h3 className="mb-4 text-3xl">{title}</h3>
-          <div className="space-y-6">
-            {links.map((link) => (
-              <Mechanic key={link.synergy.id} link={link} items={items} onPick={onPick} />
+          <h3 className="mb-6 text-3xl">{title}</h3>
+          <div className="space-y-9">
+            {links.map(({ synergy, others }) => (
+              <div
+                key={synergy.id}
+                className="grid gap-x-10 gap-y-3 @4xl:grid-cols-[minmax(0,20rem)_minmax(0,1fr)]"
+              >
+                <div>
+                  <h4 className="font-label text-xl font-medium">{synergy.name}</h4>
+                  <p className="mt-0.5 max-w-prose text-mute">{synergy.why}</p>
+                </div>
+                <SynergyItems key={item.slug} entries={withItems(others)} onPick={onPick} />
+              </div>
             ))}
           </div>
         </section>
       ))}
-    </div>
-  );
-}
-
-function Mechanic({
-  link: { synergy, others },
-  items,
-  onPick,
-}: {
-  link: SynergyLink;
-  items: Item[];
-  onPick: (slug: string) => void;
-}) {
-  const [all, setAll] = useState(false);
-  const known = others.flatMap(({ slug, note }) => {
-    const item = items.find((i) => i.slug === slug);
-    return item ? [{ item, note }] : [];
-  });
-  if (!known.length) return null;
-  // One hidden item would take no less room than the button that reveals it.
-  const shown = all || known.length <= LIMIT + 1 ? known : known.slice(0, LIMIT);
-  return (
-    <div className="border-t border-line pt-4">
-      <h4 className="font-label text-xl font-medium">{synergy.name}</h4>
-      <p className="mt-0.5 max-w-prose text-mute">{synergy.why}</p>
-      <ul className="mt-3 grid gap-x-6 gap-y-1 sm:grid-cols-2">
-        {shown.map(({ item, note }) => (
-          <li key={item.slug} style={{ "--tier": rarities[item.rarity].color } as React.CSSProperties}>
-            <button
-              onClick={() => onPick(item.slug)}
-              className="flex w-full items-center gap-3 p-1.5 text-left hover:bg-raised"
-            >
-              <span className="tile w-13 shrink-0">
-                <ItemArt item={item} />
-              </span>
-              <span className="min-w-0">
-                <span className="block leading-tight font-medium">{item.name}</span>
-                <span className="block text-base leading-snug text-mute">{note}</span>
-              </span>
-            </button>
-          </li>
-        ))}
-      </ul>
-      {shown.length < known.length && (
-        <button className="chip mt-3" onClick={() => setAll(true)}>
-          Show all {known.length}
-        </button>
+      {unsure.length > 0 && (
+        <section className="bg-panel p-5 sm:p-6">
+          <h3 className="text-3xl">Could be wrong</h3>
+          <p className="mt-2 mb-3 max-w-prose text-mute">
+            We think these go together, but we couldn&apos;t confirm it.
+          </p>
+          <SynergyItems key={item.slug} entries={withItems(unsure)} onPick={onPick} />
+        </section>
       )}
     </div>
   );
