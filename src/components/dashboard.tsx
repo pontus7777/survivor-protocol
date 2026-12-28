@@ -1,6 +1,7 @@
 import Link from "next/link";
 import { expansionIds, expansions, rarities, rarityIds } from "@/lib/game";
 import type { Item, Survivor } from "@/lib/types";
+import { ExpansionLabel, ExpansionLegend } from "./expansion-legend";
 import { SurvivorArt } from "./survivor-art";
 import { TeleporterScene } from "./teleporter-scene";
 
@@ -39,19 +40,17 @@ export function Dashboard({ items, survivors }: { items: Item[]; survivors: Surv
       <div className="mx-auto max-w-7xl space-y-16 px-4 pt-12 sm:px-6">
         <section>
           <h2 className="mb-5 text-4xl">Choose your survivor</h2>
-          <ul
-            className="grid grid-cols-[repeat(auto-fill,minmax(84px,1fr))] gap-2 lg:grid-cols-11"
-            style={{ "--tier": "#f5923a" } as React.CSSProperties}
-          >
+          <ul className="grid grid-cols-[repeat(auto-fill,minmax(84px,1fr))] gap-2 lg:grid-cols-11">
             {survivors.map((s) => (
-                <li key={s.slug}>
-                  <Link href={`/survivors?s=${s.slug}`} className="tile content-center gap-2">
+                <li key={s.slug} style={{ "--tier": expansions[s.expansion].color } as React.CSSProperties}>
+                  <Link href={`/survivors/${s.slug}`} className="tile content-center gap-2 border-(--tier)/70!">
                     <SurvivorArt survivor={s} className="size-14" />
                     <span className="font-label text-base leading-none text-ink">{s.name}</span>
                   </Link>
                 </li>
             ))}
           </ul>
+          <ExpansionLegend className="mt-4 text-lg" />
         </section>
 
         <section className="grid gap-10 lg:grid-cols-[1.6fr_1fr]">
@@ -88,7 +87,9 @@ export function Dashboard({ items, survivors }: { items: Item[]; survivors: Surv
             <ul className="frame divide-y divide-line px-6 py-2">
               {expansionIds.map((id) => (
                 <li key={id} className="py-3.5">
-                  <p className="text-lg font-medium">{expansions[id].name}</p>
+                  <p className="text-lg">
+                    <ExpansionLabel id={id} />
+                  </p>
                   <p className="text-mute">
                     {items.filter((i) => i.expansion === id).length} items,{" "}
                     {survivors.filter((s) => s.expansion === id).length} survivors. Released{" "}
