@@ -1,0 +1,885 @@
+[
+  {
+    "id": "critical-strikes",
+    "name": "Critical strikes",
+    "why": "The more often you land critical strikes, the more you get from items that react to them.",
+    "from": {
+      "lens-makers-glasses": "10% critical chance per copy",
+      "hikers-boots": "Up to 10% critical chance per copy, for hitting enemies from above",
+      "ocular-hud": "Every hit is a critical strike for 8 seconds",
+      "predatory-instincts": "5% critical chance from the first copy",
+      "harvesters-scythe": "5% critical chance from the first copy",
+      "shatterspleen": "5% critical chance from the first copy"
+    },
+    "to": {
+      "predatory-instincts": "Critical strikes raise your attack speed",
+      "harvesters-scythe": "Critical strikes heal you",
+      "shatterspleen": "Critical strikes make enemies bleed",
+      "laser-scope": "Critical strikes deal 100% more damage per copy"
+    },
+    "against": {
+      "lost-seers-lenses": "Replaces every Lens-Maker's Glasses, usually your main source of critical chance"
+    }
+  },
+  {
+    "id": "luck",
+    "name": "Luck",
+    "why": "Luck rolls a failed chance again. One extra roll turns 10% into 19%.",
+    "from": {
+      "57-leaf-clover": "One extra roll per copy",
+      "ultimate-meal": "Two extra rolls per copy while you're at full health"
+    },
+    "to": {
+      "lens-makers-glasses": "Critical chance is rolled, so luck helps until you reach 100%",
+      "atg-missile-mk-1": "Fires on 19% of hits instead of 10% with one extra roll",
+      "ukulele": "Chains on about 44% of hits instead of 25% with one extra roll",
+      "sentient-meat-hook": "Hooks more often. A clover beats another Meat Hook here",
+      "molten-perforator": "Fires on 19% of hits instead of 10% with one extra roll",
+      "charged-perforator": "Strikes on 19% of hits instead of 10% with one extra roll",
+      "sticky-bomb": "Sticks more often",
+      "tri-tip-dagger": "Causes bleeding more often",
+      "stun-grenade": "Stuns more often",
+      "electric-boomerang": "Flies more often",
+      "runic-lens": "Calls its meteor more often",
+      "bandolier": "Drops ammo packs more often",
+      "ghors-tome": "Drops gold more often",
+      "happiest-mask": "Raises ghosts more often",
+      "sonorous-whispers": "Elites drop items more often",
+      "chance-doll": "Upgrades shrine rewards more often",
+      "sale-star": "Extra copies pay out more often",
+      "brittle-crown": "Hits give gold more often",
+      "noxious-thorn": "Causes bleeding more often",
+      "lost-seers-lenses": "One clover nearly doubles its instant kills",
+      "polylute": "Strikes on about 44% of hits instead of 25% with one extra roll",
+      "needletick": "Causes Collapse more often",
+      "tentabauble": "Roots more often",
+      "sauteed-worms": "Summons its wyrm more often",
+      "nightmare-demon": "Haunts more often",
+      "sanguine-chalice": "Causes bleeding more often",
+      "vile-censer": "Stuns more often",
+      "dream-crucible": "Takes over cooldowns more often",
+      "spinel-tonic": "The risk of a Tonic Affliction drops from 20% to 4% with one extra roll"
+    },
+    "against": {
+      "purity": "Every successful chance has to succeed again, so 10% becomes 1%"
+    }
+  },
+  {
+    "id": "on-kill",
+    "name": "On-kill effects without a kill",
+    "why": "These set off your on-kill items by themselves, even when nothing nearby is dying.",
+    "from": {
+      "forgive-me-please": "Each doll counts as 8 kills over 8 seconds",
+      "nightmare-demon": "Its explosion sets off all your on-kill items"
+    },
+    "to": {
+      "ceremonial-dagger": "Three homing daggers each time",
+      "gasoline": "Burns the area each time",
+      "will-o-the-wisp": "A lava pillar each time",
+      "frost-relic": "The storm grows each time",
+      "resonance-disc": "Charges the disc",
+      "whispering-fragment": "Counts towards new spirits",
+      "interstellar-desk-plant": "Healing plants pile up in one spot",
+      "monster-tooth": "A healing orb each time",
+      "topaz-brooch": "Barrier each time",
+      "infusion": "Permanent health each time",
+      "bandolier": "A chance at an ammo pack each time",
+      "ghors-tome": "A chance at gold each time",
+      "hunters-harpoon": "A burst of speed each time",
+      "chronic-expansion": "A damage buff each time",
+      "soulbound-catalyst": "Shortens your equipment cooldown each time"
+    }
+  },
+  {
+    "id": "burn",
+    "name": "Stronger burns",
+    "why": "Ignition Tank makes every burn you cause deal far more damage. Kjaro's Band and Will-o'-the-wisp look like fire but don't burn, so they gain nothing.",
+    "from": { "ignition-tank": "Burns deal 300% more damage per copy" },
+    "to": {
+      "gasoline": "Burns everyone near a kill",
+      "molten-perforator": "Its magma balls burn",
+      "sauteed-worms": "Its wyrm burns what it touches",
+      "molotov-6-pack": "Burns everything it lands on",
+      "helfire-tincture": "Burns enemies much harder, and you too",
+      "ifrits-distinction": "Every hit you land burns",
+      "wake-of-vultures": "Your hits burn while you hold a Blazing elite's power"
+    }
+  },
+  {
+    "id": "missiles",
+    "name": "Missiles",
+    "why": "Pocket I.C.B.M. adds two more missiles to every one these fire.",
+    "from": { "pocket-i-c-b-m": "Three missiles for every one" },
+    "to": {
+      "atg-missile-mk-1": "Three missiles per trigger",
+      "plasma-shrimp": "Three missiles per hit while you have a shield",
+      "bundle-of-fireworks": "Three times the fireworks",
+      "disposable-missile-launcher": "36 missiles instead of 12",
+      "war-bonds": "Three times the missiles, though the extra ones deal half damage"
+    }
+  },
+  {
+    "id": "big-hits",
+    "name": "Hits above 400% damage",
+    "why": "Some items only wake up when one hit deals more than 400% damage. These give any survivor a hit that big.",
+    "from": {
+      "shuriken": "One copy hits hard enough",
+      "atg-missile-mk-1": "Two copies make almost any missile big enough",
+      "h3ad-5t-v2": "The slam always hits hard enough",
+      "essence-of-heresy": "Setting off many Ruin stacks at once hits hard enough"
+    },
+    "to": {
+      "runalds-band": "Needs a hit above 400%",
+      "kjaros-band": "Needs a hit above 400%",
+      "singularity-band": "Needs a hit above 400%",
+      "totem-of-avarice": "Needs a hit above 400%"
+    }
+  },
+  {
+    "id": "runic-lens",
+    "name": "Heavy hits for the meteor",
+    "why": "The harder a hit lands, the likelier Runic Lens is to call its meteor and the more the meteor deals.",
+    "from": {
+      "h3ad-5t-v2": "A long fall comes close to the meteor's limits",
+      "royal-capacitor": "One 3,000% strike",
+      "preon-accumulator": "One of the biggest hits in the game"
+    },
+    "to": { "runic-lens": "Chance and damage both grow with the hit" },
+    "against": { "breaching-fin": "Often knocks enemies out of the meteor's blast" }
+  },
+  {
+    "id": "grouping",
+    "name": "Enemies pulled together",
+    "why": "Area damage hits everyone in range, so it does more when enemies are packed into one spot.",
+    "from": {
+      "primordial-cube": "Pulls in enemies within 30 m",
+      "sentient-meat-hook": "Drags up to 10 enemies together",
+      "singularity-band": "Pulls in enemies within 15 m"
+    },
+    "to": {
+      "will-o-the-wisp": "The pillar hits everyone in range",
+      "runic-lens": "The meteor hits everyone it lands on",
+      "brilliant-behemoth": "Every hit explodes",
+      "sticky-bomb": "The bomb hits everyone in range"
+    }
+  },
+  {
+    "id": "crowbar",
+    "name": "Openers",
+    "why": "Crowbar only works on enemies above 90% health. These hit hard while enemies are still fresh.",
+    "from": { "crowbar": "+75% damage per copy to enemies above 90% health" },
+    "to": {
+      "ceremonial-dagger": "Daggers seek out fresh enemies, and one kill can start a chain",
+      "will-o-the-wisp": "One pillar can kill a whole fresh group and set off more",
+      "royal-capacitor": "All its damage is in one hit",
+      "preon-accumulator": "Most of its damage is in one hit",
+      "h3ad-5t-v2": "All its damage is in one slam"
+    }
+  },
+  {
+    "id": "close-range",
+    "name": "Close range",
+    "why": "Focus Crystal raises all damage to enemies within 13 m, and these do their work at that range.",
+    "from": { "focus-crystal": "+20% damage per copy within 13 m" },
+    "to": {
+      "frost-relic": "The storm circles around you",
+      "mired-urn": "Drains enemies within 13 m, so it heals more too",
+      "h3ad-5t-v2": "The slam lands you next to its target",
+      "helfire-tincture": "Burns enemies within 15 m of you"
+    }
+  },
+  {
+    "id": "shield-hits",
+    "name": "Many small hits",
+    "why": "Plasma Shrimp fires on every hit, however weak, so items that hit many times feed it best.",
+    "from": {
+      "polylute": "Hits the same enemy three times per trigger",
+      "ukulele": "Every enemy in the chain counts as a hit",
+      "bundle-of-fireworks": "Every firework counts as a hit",
+      "visions-of-heresy": "Every shard counts twice"
+    },
+    "to": { "plasma-shrimp": "A missile for every hit while you have a shield" }
+  },
+  {
+    "id": "shield",
+    "name": "Keeping a shield up",
+    "why": "These only work while you have a shield, so more shield keeps them on for longer.",
+    "from": {
+      "personal-shield-generator": "8% of your max health as shield per copy",
+      "transcendence": "Turns nearly all your health into shield",
+      "silence-between-two-strikes": "Turns half your health into shield",
+      "shared-design": "Turns nearly all your health into shield",
+      "wake-of-vultures": "An Overloading elite's power brings a shield",
+      "plasma-shrimp": "Shield worth 10% of your max health",
+      "kinetic-dampener": "Shield worth 4% of your max health"
+    },
+    "to": {
+      "plasma-shrimp": "Only fires while you have a shield",
+      "kinetic-dampener": "Only adds armor while you have a shield"
+    }
+  },
+  {
+    "id": "full-health",
+    "name": "Staying at full health",
+    "why": "Shield takes damage before health does and doesn't count towards full health, so it protects these bonuses.",
+    "from": {
+      "personal-shield-generator": "8% of your max health as shield per copy",
+      "transcendence": "Turns nearly all your health into shield",
+      "plasma-shrimp": "Shield worth 10% of your max health",
+      "kinetic-dampener": "Shield worth 4% of your max health"
+    },
+    "to": {
+      "ultimate-meal": "Only gives luck at full health",
+      "hearty-stew": "Only adds damage at full health"
+    }
+  },
+  {
+    "id": "safe-recharge",
+    "name": "Time to recharge",
+    "why": "Shields come back after 7 seconds without damage. These buy you that time.",
+    "from": {
+      "strides-of-heresy": "Nothing can hit you during Shadowfade",
+      "old-war-stealthkit": "Makes you invisible and faster when you're low"
+    },
+    "to": {
+      "transcendence": "Your whole health bar has to recharge",
+      "shared-design": "Your whole health bar has to recharge"
+    }
+  },
+  {
+    "id": "healing",
+    "name": "More from every heal",
+    "why": "Rejuvenation Rack raises all healing, including natural regeneration.",
+    "from": { "rejuvenation-rack": "+100% healing per copy" },
+    "to": {
+      "nkuhanas-opinion": "Twice the healing charges twice the skulls",
+      "aegis": "More healing past full means more barrier",
+      "corpsebloom": "Counts twice here: one of each gives 8 times the healing",
+      "harvesters-scythe": "Heals double",
+      "leeching-seed": "Heals double",
+      "medkit": "Heals double, so 10 copies fill your health instead of 20",
+      "monster-tooth": "Heals double, so 25 copies fill your health instead of 50",
+      "bustling-fungus": "Heals double",
+      "weeping-fungus": "Heals double",
+      "cautious-slug": "Its regeneration counts as healing",
+      "interstellar-desk-plant": "Heals you double",
+      "lepton-daisy": "Heals you double",
+      "planula": "Heals double",
+      "mired-urn": "Heals double",
+      "sanguine-chalice": "Heals double",
+      "strides-of-heresy": "Heals double",
+      "foreign-fruit": "Heals you to full in one go",
+      "super-massive-leech": "Heals double"
+    },
+    "against": { "hex-of-famine": "Takes off about 29% of your healing with one copy" }
+  },
+  {
+    "id": "healing-payoff",
+    "name": "Healing that does something else",
+    "why": "These turn healing into damage or barrier, so steady healing keeps them going even when you aren't hurt.",
+    "from": {
+      "bustling-fungus": "Heals constantly while you stand still",
+      "weeping-fungus": "Heals constantly while you sprint",
+      "harvesters-scythe": "Heals on every critical strike",
+      "leeching-seed": "Heals on every hit",
+      "sanguine-chalice": "Heals while enemies bleed",
+      "foreign-fruit": "One heal worth half your health",
+      "super-massive-leech": "Heals for 20% of your damage for 8 seconds"
+    },
+    "to": {
+      "nkuhanas-opinion": "Healing charges skulls that attack for you",
+      "aegis": "Healing past full becomes barrier",
+      "stained-scimitar": "Every 10% of max health healed makes a ghost blade"
+    }
+  },
+  {
+    "id": "no-health",
+    "name": "Healing with nothing to fill",
+    "why": "Transcendence and Shared Design leave you with 1 health, and healing doesn't refill shield.",
+    "to": {
+      "rejuvenation-rack": "Its extra healing goes to waste without Aegis or N'kuhana's Opinion",
+      "foreign-fruit": "Heals a share of max health",
+      "medkit": "Heals mostly a share of max health",
+      "monster-tooth": "Heals mostly a share of max health",
+      "bustling-fungus": "Heals a share of max health",
+      "weeping-fungus": "Heals a share of max health",
+      "interstellar-desk-plant": "Heals a share of max health",
+      "eclipse-lite": "Its barrier is a share of max health"
+    },
+    "against": {
+      "transcendence": "Leaves you with 1 health and the rest as shield",
+      "shared-design": "Leaves you with 1 health and the rest as shield"
+    }
+  },
+  {
+    "id": "health-percent",
+    "name": "Percentages on top of flat health",
+    "why": "Percentage bonuses also count the flat health you've added, so the two multiply.",
+    "from": {
+      "transcendence": "+50% max health from the first copy, as shield",
+      "stone-flux-pauldron": "+100% max health per copy",
+      "spinel-tonic": "+50% max health while it lasts",
+      "pearl": "+10% max health per copy",
+      "irradiant-pearl": "+10% max health per copy"
+    },
+    "to": {
+      "bison-steak": "Its 25 health is multiplied",
+      "infusion": "The health it builds up is multiplied"
+    },
+    "against": { "shaped-glass": "Halves your max health, and what these add with it" }
+  },
+  {
+    "id": "quick-fix",
+    "name": "Bigger health and regeneration bonuses",
+    "why": "Quick Fix does nothing alone. It raises the max health and regeneration you get from other items.",
+    "from": { "quick-fix": "+50% to health and regeneration bonuses" },
+    "to": {
+      "hearty-stew": "More regeneration also means more damage",
+      "bison-steak": "Adds max health",
+      "seared-steak": "Adds max health",
+      "infusion": "Adds max health",
+      "titanic-knurl": "Adds both max health and regeneration",
+      "pearl": "Adds max health",
+      "cautious-slug": "Adds regeneration out of combat"
+    }
+  },
+  {
+    "id": "helfire-damage",
+    "name": "Health turned into damage",
+    "why": "Helfire Tincture burns for a share of your max health, so health is damage here.",
+    "from": {
+      "titanic-knurl": "+40 max health per copy",
+      "infusion": "Up to 100 max health per copy",
+      "bison-steak": "+25 max health per copy",
+      "pearl": "+10% max health per copy",
+      "irradiant-pearl": "+10% max health per copy",
+      "stone-flux-pauldron": "+100% max health per copy"
+    },
+    "to": { "helfire-tincture": "Damage grows with your max health" },
+    "against": { "shaped-glass": "Halves your max health, and the burn with it" }
+  },
+  {
+    "id": "helfire-survival",
+    "name": "Living through your own fire",
+    "why": "Helfire Tincture burns you too, in many small ticks. These cancel most of that.",
+    "from": {
+      "repulsion-armor-plate": "Takes 5 off every tick, often nearly all of it",
+      "planula": "Heals 15 on every tick",
+      "bustling-fungus": "Two copies outheal the burn while you stand still",
+      "weeping-fungus": "Two copies outheal the burn while you sprint",
+      "tougher-times": "Can block ticks outright"
+    },
+    "to": { "helfire-tincture": "Burns you as well as enemies" }
+  },
+  {
+    "id": "burning-yourself",
+    "name": "Hurting yourself on purpose",
+    "why": "Helfire Tincture damages you about 5 times a second, and each tick sets these off.",
+    "from": { "helfire-tincture": "Damages you about 5 times a second" },
+    "to": {
+      "razorwire": "Fires at nearby enemies on every tick",
+      "voidsent-flame": "Explodes on you at full health, but only hurts enemies"
+    }
+  },
+  {
+    "id": "small-hits",
+    "name": "Shrugging off small hits",
+    "why": "Planula heals when you're hit. If the hit is small enough, you end up with more health than before.",
+    "from": { "repulsion-armor-plate": "Takes 5 off every hit" },
+    "to": { "planula": "Heals 15 per copy whenever you're hit" }
+  },
+  {
+    "id": "blocked-hits",
+    "name": "Blocked hits",
+    "why": "Razorwire needs you to take damage. A blocked hit doesn't count.",
+    "to": { "razorwire": "Fires when you take damage" },
+    "against": {
+      "tougher-times": "Blocks some hits",
+      "safer-spaces": "Blocks one hit, then recharges"
+    }
+  },
+  {
+    "id": "low-health",
+    "name": "Below 25% health",
+    "why": "Both go off when you drop below 25% health. One clears the area while the other helps you get away.",
+    "from": {
+      "genesis-loop": "A 6,000% explosion around you",
+      "old-war-stealthkit": "Makes you invisible and faster"
+    },
+    "to": {
+      "genesis-loop": "Goes off below 25% health",
+      "old-war-stealthkit": "Goes off below 25% health"
+    },
+    "against": { "unstable-transmitter": "Goes off first, which stops these" }
+  },
+  {
+    "id": "delicate-watch",
+    "name": "Saving your watches",
+    "why": "Delicate Watch breaks below 25% health, but these act first and keep it whole.",
+    "from": {
+      "power-elixir": "Heals you before the watch can break",
+      "unstable-transmitter": "Goes off before the watch can break"
+    },
+    "to": { "delicate-watch": "Breaks below 25% health" }
+  },
+  {
+    "id": "reset-cooldowns",
+    "name": "Resetting item cooldowns",
+    "why": "Some items need seconds to recover after each use. These can skip the wait.",
+    "from": {
+      "blast-shower": "Clears all these cooldowns when you use it",
+      "dream-crucible": "10% chance to take a cooldown on itself instead"
+    },
+    "to": {
+      "runalds-band": "10-second cooldown",
+      "kjaros-band": "10-second cooldown",
+      "singularity-band": "20-second cooldown",
+      "h3ad-5t-v2": "10-second cooldown",
+      "genesis-loop": "15-second cooldown with one copy",
+      "old-war-stealthkit": "30-second cooldown",
+      "safer-spaces": "About 14-second cooldown",
+      "bens-raincoat": "5-second cooldown",
+      "breaching-fin": "Has a cooldown between launches",
+      "totem-of-avarice": "10-second cooldown"
+    }
+  },
+  {
+    "id": "equipment-cooldown",
+    "name": "Using equipment more often",
+    "why": "A shorter equipment cooldown means more uses. With enough of it, some effects never run out.",
+    "from": {
+      "fuel-cell": "15% shorter cooldown and one more charge per copy",
+      "gesture-of-the-drowned": "50% shorter cooldown, but it fires by itself",
+      "soulbound-catalyst": "Every kill takes 4 seconds off the cooldown"
+    },
+    "to": {
+      "spinel-tonic": "If it never runs out, you never risk a Tonic Affliction",
+      "ocular-hud": "Can keep every hit a critical strike",
+      "gorags-opus": "Can keep the whole team in a frenzy",
+      "jade-elephant": "Can keep 500 armor up",
+      "super-massive-leech": "Can keep the healing going",
+      "helfire-tincture": "Can keep the fire burning",
+      "the-back-up": "Can keep the drones around",
+      "glowing-meteorite": "Overlapping uses drop more meteors",
+      "forgive-me-please": "More dolls, up to 3 at once",
+      "disposable-missile-launcher": "More volleys",
+      "royal-capacitor": "Already short at 20 seconds",
+      "foreign-fruit": "Can heal you over and over",
+      "milky-chrysalis": "More time in the air",
+      "primordial-cube": "More black holes",
+      "molotov-6-pack": "More fire",
+      "deus-ex-machina": "More chances to parry",
+      "war-horn": "Every use gives attack speed",
+      "bottled-chaos": "Every use sets off a random equipment too"
+    }
+  },
+  {
+    "id": "held-equipment",
+    "name": "Equipment you want to aim yourself",
+    "why": "These still gain from shorter cooldowns, but timing or placement matters.",
+    "from": {
+      "fuel-cell": "15% shorter cooldown and one more charge per copy",
+      "soulbound-catalyst": "Every kill takes 4 seconds off the cooldown"
+    },
+    "to": {
+      "preon-accumulator": "A 140-second cooldown, too long to waste a shot",
+      "volcanic-egg": "Stops you using skills while you fly",
+      "effigy-of-grief": "Slows you too, so placement matters"
+    },
+    "against": { "gesture-of-the-drowned": "Fires them the moment they're ready, wanted or not" }
+  },
+  {
+    "id": "equipment-uses",
+    "name": "Something on every equipment use",
+    "why": "These react each time you use your equipment, so a short cooldown suits them.",
+    "from": {
+      "gnarled-woodsprite": "15-second cooldown, among the shortest",
+      "royal-capacitor": "20-second cooldown"
+    },
+    "to": {
+      "bottled-chaos": "Sets off a random equipment on every use",
+      "war-horn": "Attack speed on every use. 4 copies cover the Capacitor's whole cooldown"
+    }
+  },
+  {
+    "id": "tonic",
+    "name": "Everything multiplied",
+    "why": "Spinel Tonic multiplies your stats instead of adding to them, so it makes these bonuses bigger too.",
+    "from": { "spinel-tonic": "Multiplies nearly every stat for 20 seconds" },
+    "to": {
+      "war-horn": "70% attack speed becomes 119%",
+      "soldiers-syringe": "15% attack speed becomes 25.5%",
+      "pauls-goat-hoof": "Its speed is multiplied",
+      "cautious-slug": "4 times the regeneration",
+      "titanic-knurl": "4 times the regeneration"
+    }
+  },
+  {
+    "id": "frenzy-overlap",
+    "name": "Two frenzies",
+    "why": "Both give the same kind of frenzy, and you can only have one. The newer one replaces the older, even if it's shorter.",
+    "to": { "berzerkers-pauldron": "Its frenzy can last longer than 7 seconds" },
+    "against": { "gorags-opus": "Cuts the frenzy back to 7 seconds" }
+  },
+  {
+    "id": "multikill",
+    "name": "Killing several at once",
+    "why": "Berzerker's Pauldron needs 4 kills in quick succession. Damage that spreads gets you there.",
+    "from": {
+      "will-o-the-wisp": "Kills set off a wide explosion",
+      "ukulele": "Hits spread to nearby enemies"
+    },
+    "to": { "berzerkers-pauldron": "Needs 4 quick kills" }
+  },
+  {
+    "id": "chain-reaction",
+    "name": "Chain reactions",
+    "why": "Voidsent Flame goes off on fresh enemies, and any it kills set off Gasoline, which spreads to more.",
+    "from": { "voidsent-flame": "Explodes when you hit an enemy at full health" },
+    "to": { "gasoline": "Burns everyone near a kill" }
+  },
+  {
+    "id": "death-mark",
+    "name": "Debuffs for Death Mark",
+    "why": "Death Mark needs 4 different debuffs on an enemy. Two items that cause the same one only count once, and stuns don't count.",
+    "from": {
+      "chronobauble": "Slow on every hit, always",
+      "symbiotic-scorpion": "Permanent armor loss",
+      "tri-tip-dagger": "Bleed",
+      "noxious-thorn": "Bleed",
+      "shatterspleen": "Bleed, on critical strikes",
+      "sawmerang": "Bleed",
+      "needletick": "Collapse",
+      "gasoline": "Burn, near a kill",
+      "molten-perforator": "Burn",
+      "molotov-6-pack": "Burn",
+      "ifrits-distinction": "Burn, on every hit",
+      "helfire-tincture": "Its own hidden burn",
+      "shattering-justice": "Armor loss",
+      "networked-suffering": "Its virus",
+      "tentabauble": "Root",
+      "frost-relic": "A strong slow",
+      "runalds-band": "A strong slow, on big hits",
+      "her-biting-embrace": "A strong slow, on every hit",
+      "spectral-circlet": "A strong slow, on every hit",
+      "mired-urn": "Tar",
+      "breaching-fin": "Its launch debuff",
+      "hooks-of-heresy": "Root",
+      "essence-of-heresy": "Ruin",
+      "effigy-of-grief": "Cripple",
+      "shared-design": "Cripple",
+      "nkuhanas-retort": "Stops healing"
+    },
+    "to": { "death-mark": "At 4 debuffs, the enemy takes 50% more damage" }
+  },
+  {
+    "id": "spread-debuffs",
+    "name": "Spreading debuffs",
+    "why": "When a debuffed enemy dies, Noxious Thorn passes some of its debuffs on, including these rare ones.",
+    "from": { "noxious-thorn": "Passes debuffs to a nearby enemy on a kill" },
+    "to": {
+      "networked-suffering": "The virus can spread",
+      "infernal-mark": "The brand can spread"
+    }
+  },
+  {
+    "id": "bleed-healing",
+    "name": "Healing from bleeding",
+    "why": "Sanguine Chalice heals you whenever your bleeding hurts an enemy, whichever item caused it.",
+    "from": {
+      "tri-tip-dagger": "10% bleed chance per copy",
+      "noxious-thorn": "10% bleed chance",
+      "shatterspleen": "Critical strikes cause bleeding",
+      "stained-scimitar": "Its ghost blades cause bleeding"
+    },
+    "to": { "sanguine-chalice": "Heals you on every tick of bleed" }
+  },
+  {
+    "id": "double-bleed",
+    "name": "Only one bleed per hit",
+    "why": "A hit can't cause two bleeds. With 100% critical chance, Shatterspleen already covers every hit.",
+    "to": { "tri-tip-dagger": "Does less the more often you land critical strikes" },
+    "against": { "shatterspleen": "Every critical strike already bleeds" }
+  },
+  {
+    "id": "electric",
+    "name": "Electric items",
+    "why": "Faulty Conductor's pulse makes electric items always land critical strikes for 7 seconds.",
+    "from": { "faulty-conductor": "Guaranteed critical strikes for electric items" },
+    "to": {
+      "ukulele": "Electric",
+      "polylute": "Electric",
+      "unstable-tesla-coil": "Electric",
+      "charged-perforator": "Electric",
+      "electric-boomerang": "Electric",
+      "luminous-shot": "Electric",
+      "nkuhanas-opinion": "Its skulls count as electric",
+      "little-disciple": "Its wisps count as electric",
+      "genesis-loop": "Its explosion counts as electric",
+      "faraday-spur": "Its discharge counts as electric",
+      "kinetic-dampener": "Its pulse counts as electric",
+      "sauteed-worms": "Its wyrm counts as electric",
+      "royal-capacitor": "Electric",
+      "preon-accumulator": "Electric",
+      "silence-between-two-strikes": "Electric"
+    }
+  },
+  {
+    "id": "parry",
+    "name": "One guaranteed hit",
+    "why": "After a parry with Deus Ex Machina, your next skill hit sets off every on-hit effect you have.",
+    "from": { "deus-ex-machina": "The next skill hit triggers everything" },
+    "to": {
+      "lost-seers-lenses": "Kills any non-boss enemy for certain",
+      "polylute": "Always strikes, and every strike triggers everything again",
+      "ukulele": "Always chains, and passes the guarantee on",
+      "sentient-meat-hook": "Always hooks",
+      "atg-missile-mk-1": "Always fires",
+      "charged-perforator": "Always strikes",
+      "runic-lens": "Always calls the meteor",
+      "sonorous-whispers": "An elite killed by that hit always drops an item"
+    }
+  },
+  {
+    "id": "drones",
+    "name": "Drones and machines",
+    "why": "These upgrade every mechanical ally you have, so each extra machine makes them better.",
+    "from": {
+      "spare-drone-parts": "Machines attack faster and get a chain gun and missiles",
+      "box-of-dynamite": "Machines drop dynamite that stuns"
+    },
+    "to": {
+      "the-back-up": "Four Strike Drones at a time",
+      "empathy-cores": "Two Solus Probes",
+      "orphaned-core": "One Solus unit",
+      "spare-drone-parts": "Brings Col. Droneman",
+      "box-of-dynamite": "Brings Lt. Droneboy"
+    }
+  },
+  {
+    "id": "ally-frenzy",
+    "name": "Faster allies",
+    "why": "Gorag's Opus speeds up all your allies, not just you.",
+    "from": { "gorags-opus": "All allies move 50% faster and attack 100% faster for 7 seconds" },
+    "to": {
+      "squid-polyp": "Turrets fire twice as fast",
+      "happiest-mask": "Ghosts attack and move faster",
+      "orphaned-core": "Its rams hit harder at higher speed"
+    }
+  },
+  {
+    "id": "ally-healing",
+    "name": "Keeping allies alive",
+    "why": "Squid Turrets and ghosts lose health until they die. Healing them makes them last longer.",
+    "from": {
+      "bustling-fungus": "Heals allies in its zone",
+      "interstellar-desk-plant": "Heals allies near the plant"
+    },
+    "to": {
+      "squid-polyp": "Lasts longer than 30 seconds when healed",
+      "happiest-mask": "Ghosts live longer when healed"
+    }
+  },
+  {
+    "id": "interactables",
+    "name": "Something to interact with",
+    "why": "These go off when you use an interactable. In boss arenas there usually isn't one, so bring your own.",
+    "from": {
+      "remote-caffeinator": "A vending machine you can use up to 12 times",
+      "orphaned-core": "Petting the unit counts"
+    },
+    "to": {
+      "bundle-of-fireworks": "8 fireworks each time",
+      "squid-polyp": "A turret each time"
+    }
+  },
+  {
+    "id": "speed",
+    "name": "Speed into damage",
+    "why": "These hit harder or fire faster the quicker you move.",
+    "from": {
+      "pauls-goat-hoof": "+14% speed per copy",
+      "energy-drink": "+25% sprint speed per copy",
+      "mocha": "+7% speed per copy"
+    },
+    "to": {
+      "orphaned-core": "Inherits your speed items and rams harder",
+      "little-disciple": "Fires faster the quicker you sprint",
+      "ritual-helmet": "Its skull hits harder with speed"
+    }
+  },
+  {
+    "id": "best-buddy",
+    "name": "Items Best Buddy can use",
+    "why": "Orphaned Core's ally carries your movement items and sprints almost all the time, so sprint items work for it too.",
+    "from": {
+      "ritual-helmet": "Gives it a second attack that scales with speed",
+      "little-disciple": "Fires wisps while it sprints",
+      "rose-buckler": "Gives it armor while it sprints",
+      "warbanner": "Drops banners when it levels up"
+    },
+    "to": { "orphaned-core": "Its ally is almost always sprinting" }
+  },
+  {
+    "id": "height",
+    "name": "Getting above enemies",
+    "why": "One rewards hitting from above and the other rewards falling far. Both need height.",
+    "from": {
+      "hopoo-feather": "+1 jump per copy",
+      "faraday-spur": "Up to +200% jump height",
+      "h3ad-5t-v2": "Raises your jump height",
+      "earthbound-vessel": "3 extra jumps",
+      "milky-chrysalis": "Fly for 15 seconds",
+      "eccentric-vase": "Ride a tunnel to a high spot"
+    },
+    "to": {
+      "hikers-boots": "Works on enemies below you",
+      "h3ad-5t-v2": "Longer falls deal up to 10,000% damage"
+    }
+  },
+  {
+    "id": "long-jumps",
+    "name": "Longer leaps",
+    "why": "Wax Quail throws you forward, and extra jump height keeps you in the air for longer.",
+    "from": { "h3ad-5t-v2": "Raises your jump height" },
+    "to": { "wax-quail": "Carries you further than 10 m per copy" }
+  },
+  {
+    "id": "pickups",
+    "name": "Things to pick up",
+    "why": "Collector's Compulsion raises all your stats when you pick something up, and these drop pickups all the time.",
+    "from": {
+      "elusive-antlers": "Orbs appear nearby every few seconds",
+      "monster-tooth": "Every kill drops an orb",
+      "bandolier": "Kills can drop ammo packs",
+      "ghors-tome": "Kills can drop gold"
+    },
+    "to": { "collectors-compulsion": "+3% to all stats per pickup, for 20 seconds" }
+  },
+  {
+    "id": "buffs",
+    "name": "Buffs for Growth Nectar",
+    "why": "Growth Nectar gives 4% to all stats for every different buff you have, so items that keep a buff on you are worth more.",
+    "from": {
+      "prison-matrix": "Always on",
+      "sentry-key": "Always on",
+      "wake-of-vultures": "Up to 10 different buffs from elites",
+      "oddly-shaped-opal": "On while you're out of danger",
+      "safer-spaces": "On while the block is ready",
+      "warped-echo": "On while it's ready",
+      "bens-raincoat": "On while it's ready",
+      "breaching-fin": "On while it's ready",
+      "kjaros-band": "On while it's ready. Both bands share one buff",
+      "runalds-band": "On while it's ready. Both bands share one buff",
+      "singularity-band": "On while it's ready",
+      "shuriken": "On while you hold a shuriken",
+      "unstable-tesla-coil": "On while the coil is active",
+      "predatory-instincts": "On after critical strikes",
+      "weeping-fungus": "On while you sprint",
+      "red-whip": "On while you're out of combat",
+      "bolstering-lantern": "On near enemies or allies",
+      "warbanner": "On inside the banner",
+      "chronic-expansion": "On after kills",
+      "collectors-compulsion": "On after pickups",
+      "elusive-antlers": "On after orbs",
+      "faraday-spur": "On while charged",
+      "spinel-tonic": "On for 20 seconds"
+    },
+    "to": { "growth-nectar": "+4% to all stats per buff, up to 4 per copy" }
+  },
+  {
+    "id": "eclipse-lite",
+    "name": "Skills coming off cooldown",
+    "why": "Eclipse Lite gives barrier every time a skill recharges, so more charges and shorter cooldowns mean more barrier.",
+    "from": {
+      "backup-magazine": "Extra Secondary charges to regain",
+      "hardlight-afterburner": "Extra Utility charges to regain",
+      "lysate-cell": "Extra Special charges to regain",
+      "alien-head": "25% shorter cooldowns per copy",
+      "purity": "2 seconds off every cooldown",
+      "brainstalks": "Skills recharge almost instantly after killing an elite",
+      "bandolier": "An ammo pack recharges every skill at once"
+    },
+    "to": { "eclipse-lite": "Barrier whenever a skill recharges" }
+  },
+  {
+    "id": "skill-charges",
+    "name": "Secondary skill",
+    "why": "One gives more uses of your Secondary, and the other rewards each use and shortens its cooldown.",
+    "from": {
+      "backup-magazine": "+1 Secondary charge per copy",
+      "luminous-shot": "20% shorter Secondary cooldown"
+    },
+    "to": {
+      "backup-magazine": "Its charges come back sooner",
+      "luminous-shot": "Every Secondary use stores a charge"
+    }
+  },
+  {
+    "id": "heresy-charges",
+    "name": "More uses of Heresy skills",
+    "why": "The Heresy items replace your skills, and items that add charges work on the new ones too.",
+    "from": { "hardlight-afterburner": "+2 Utility charges per copy and a shorter cooldown" },
+    "to": { "strides-of-heresy": "Up to 9 seconds of safety with three charges" }
+  },
+  {
+    "id": "ruin",
+    "name": "Ruin without a gap",
+    "why": "Essence of Heresy can't add Ruin while its skill is on cooldown. A spare charge fixes that.",
+    "from": { "lysate-cell": "+1 Special charge per copy" },
+    "to": { "essence-of-heresy": "Keeps adding Ruin while it recharges" }
+  },
+  {
+    "id": "hungering-gaze",
+    "name": "Instant reload",
+    "why": "Hungering Gaze gets all its shots back when it recharges, so one ammo pack refills everything.",
+    "from": { "bandolier": "Ammo packs recharge your skills" },
+    "to": { "visions-of-heresy": "One ammo pack refills all its shots" }
+  },
+  {
+    "id": "gold",
+    "name": "Gold to burn",
+    "why": "These turn gold into something better, so steady income keeps them running.",
+    "from": {
+      "brittle-crown": "Hits can give gold",
+      "roll-of-pennies": "Gold whenever you're hit",
+      "ghors-tome": "Kills can drop gold"
+    },
+    "to": {
+      "the-crowdfunder": "Costs gold for every bullet",
+      "longstanding-solitude": "Turns gold into experience, and levels into free unlocks",
+      "remote-caffeinator": "Every can of soda costs gold",
+      "war-bonds": "Stores missiles as you gain gold"
+    },
+    "against": { "longstanding-solitude": "Turns all your gold into experience" }
+  },
+  {
+    "id": "altar",
+    "name": "A second event",
+    "why": "The Altar of Sacrifice counts as an event, so these work there as well as at the teleporter.",
+    "from": { "totem-of-sacrifice": "Starts an altar event anywhere" },
+    "to": {
+      "warbanner": "Drops a banner",
+      "lepton-daisy": "Releases its healing novas",
+      "corpse-lily": "Releases its cloud"
+    }
+  },
+  {
+    "id": "finding-caches",
+    "name": "Finding your deliveries",
+    "why": "These hide something on every stage. Radar Scanner shows you where.",
+    "from": { "radar-scanner": "Reveals everything within 500 m" },
+    "to": {
+      "rusted-key": "Hides a lockbox on each stage",
+      "encrusted-key": "Hides a cache on each stage",
+      "shipping-request-form": "Drops a delivery on each stage"
+    }
+  },
+  {
+    "id": "both-items",
+    "name": "Keep both items",
+    "why": "A delivery normally lets you take one of its two items. Executive Card keeps the other one open.",
+    "from": { "executive-card": "Multishops stay open after you buy" },
+    "to": { "shipping-request-form": "You get both items" }
+  }
+]

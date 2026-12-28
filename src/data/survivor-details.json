@@ -1,0 +1,3213 @@
+{
+ "commando": {
+  "description": "The Commando is a jack-of-all-trades character that is reliable in all situations of the game.",
+  "win": "..and so he left, with new orders and new questions.",
+  "lose": "..and so he vanished, another number among the missing.",
+  "unlock": null,
+  "slots": [
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Double Tap",
+      "icon": "/skills/double-tap.webp",
+      "text": "Rapidly shoot an enemy for {d|100% damage}.",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Phase Round",
+      "icon": "/skills/phase-round.webp",
+      "text": "Fire a {d|piercing} bullet for {d|300% damage}. Deals {d|40%} more damage every time it passes through an enemy.",
+      "cooldown": "3 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Phase Blast",
+      "icon": "/skills/phase-blast.webp",
+      "text": "Fire two close-range blasts that deal {d|8x200% damage} total.",
+      "cooldown": "3 s",
+      "proc": "0.5 x 8",
+      "unlock": {
+       "name": "Rolling Thunder",
+       "how": "As Commando, land the killing blow on an Overloading Worm."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Tactical Dive",
+      "icon": "/skills/tactical-dive.webp",
+      "text": "{u|Roll} a short distance.",
+      "cooldown": "4 s"
+     },
+     {
+      "name": "Tactical Slide",
+      "icon": "/skills/tactical-slide.webp",
+      "text": "{u|Slide} on the ground for a short distance. You can {d|fire while sliding}.",
+      "cooldown": "4 s",
+      "unlock": {
+       "name": "Godspeed",
+       "how": "As Commando, fully charge the first-stage teleporter before the timer hits 5 minutes."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Suppressive Fire",
+      "icon": "/skills/suppressive-fire.webp",
+      "text": "{d|Stunning|Stunning}. Fire repeatedly for {d|100% damage} per bullet. The number of shots increases with attack speed.",
+      "cooldown": "9 s",
+      "proc": "1.0 x 6+"
+     },
+     {
+      "name": "Frag Grenade",
+      "icon": "/skills/frag-grenade.webp",
+      "text": "Throw a grenade that explodes for {d|700% damage}. Can hold up to 2.",
+      "cooldown": "5 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Incorruptible",
+       "how": "As Commando, clear 20 stages in a single run without picking up any Lunar items."
+      }
+     },
+     {
+      "name": "Sabotage",
+      "icon": "/skills/sabotage.webp",
+      "text": "Throw 3 explosives that {u|attach} to surfaces. When {d|attacked}, they {d|zap} enemies for {d|400% damage}.",
+      "cooldown": "7 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Retribution",
+       "how": "As Commando, defeat the final boss after earning 8 karma."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/commando-default.webp",
+    "icon": "/skins/commando-default.webp",
+    "width": 380,
+    "height": 640
+   },
+   {
+    "name": "Hornet",
+    "image": "/survivors/full/commando-hornet.webp",
+    "icon": "/skins/commando-hornet.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Commando, beat the game or obliterate on Monsoon."
+    },
+    "width": 380,
+    "height": 640
+   },
+   {
+    "name": "Helot",
+    "image": "/survivors/full/commando-helot.webp",
+    "icon": "/skins/commando-helot.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Commando, complete the Event on Prime Meridian."
+    },
+    "width": 380,
+    "height": 640
+   },
+   {
+    "name": "Commandeered",
+    "image": "/survivors/full/commando-commandeered.webp",
+    "icon": "/skins/commando-commandeered.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Purge",
+     "how": "As Commando, reject the offering of the Collective."
+    },
+    "width": 380,
+    "height": 640
+   },
+   {
+    "name": "Lacerated",
+    "image": "/survivors/full/commando-lacerated.webp",
+    "icon": "/skins/commando-lacerated.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Dying to Meet You",
+     "how": "As Commando, complete Soulbound Threshold before the 4th Teleporter event."
+    },
+    "width": 466,
+    "height": 712
+   }
+  ]
+ },
+ "huntress": {
+  "description": "The Huntress is an extremely mobile but fragile survivor with a high damage output.",
+  "win": "..and so she left, yearning for her next great hunt.",
+  "lose": "..and so she vanished, never to collect again.",
+  "unlock": null,
+  "slots": [
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Strafe",
+      "icon": "/skills/strafe.webp",
+      "text": "{u|Agile|Agile}. Quickly fire a seeking arrow for {d|150% damage}.",
+      "proc": "1.0"
+     },
+     {
+      "name": "Flurry",
+      "icon": "/skills/flurry.webp",
+      "text": "{u|Agile|Agile}. Draw back a volley of {d|3} seeking arrows for {d|3x100% damage}. Critical Strikes fire {d|6} arrows.",
+      "proc": "0.7 x 3 (0.7 x 6 for critical strike)",
+      "unlock": {
+       "name": "Finishing Touch",
+       "how": "As Huntress, land a killing blow with every possible hit of a single glaive."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Laser Glaive",
+      "icon": "/skills/laser-glaive.webp",
+      "text": "Throw a seeking glaive that bounces up to {d|6} times for {d|250% damage}. Damage increases by {d|10%} per bounce.",
+      "cooldown": "7 s",
+      "proc": "0.8 per bounce"
+     },
+     {
+      "name": "Laser Cyclone",
+      "icon": "/skills/laser-cyclone.webp",
+      "text": "Throw a spinning glaive for {d|600% damage per second}. When catching the glaive, repeat the input to juggle the cyclone. Damage increases by {d|+600%} per juggle.",
+      "cooldown": "3 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Tomb Raider",
+       "how": "As Huntress, obtain an Artifact from the Bulwark's Ambry in 25 minutes or less."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Blink",
+      "icon": "/skills/blink.webp",
+      "text": "{u|Disappear} and {u|teleport} forward.",
+      "cooldown": "7 s"
+     },
+     {
+      "name": "Phase Blink",
+      "icon": "/skills/phase-blink.webp",
+      "text": "{u|Agile|Agile}. {u|Disappear} and {u|teleport} a short distance. Can store up to {u|3} charges.",
+      "cooldown": "2 s per charge",
+      "unlock": {
+       "name": "One Shot, One Kill",
+       "how": "As Huntress, collect and carry 12 Crowbars at once."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Arrow Rain",
+      "icon": "/skills/arrow-rain.webp",
+      "text": "{u|Teleport} into the sky. Target an area to rain arrows, {u|slowing} all enemies and dealing {d|19x110% damage} over 6 seconds.",
+      "cooldown": "12 s",
+      "proc": "0.7 x 19",
+      "corrected": true
+     },
+     {
+      "name": "Ballista",
+      "icon": "/skills/ballista.webp",
+      "text": "{u|Teleport} backwards into the sky. Fire up to {d|3} energy bolts, dealing {d|3x900% damage}.",
+      "cooldown": "12 s",
+      "proc": "1.0 x 3",
+      "unlock": {
+       "name": "Piercing Wind",
+       "how": "As Huntress, start and finish the third stage without falling below 100% health."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/huntress-default.webp",
+    "icon": "/skins/huntress-default.webp",
+    "width": 556,
+    "height": 480
+   },
+   {
+    "name": "Arctic",
+    "image": "/survivors/full/huntress-arctic.webp",
+    "icon": "/skins/huntress-arctic.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Huntress, beat the game or obliterate on Monsoon."
+    },
+    "width": 556,
+    "height": 480
+   },
+   {
+    "name": "Woodland",
+    "image": "/survivors/full/huntress-woodland.webp",
+    "icon": "/skins/huntress-woodland.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Huntress, complete the Event on Prime Meridian."
+    },
+    "width": 556,
+    "height": 480
+   },
+   {
+    "name": "Predator",
+    "image": "/survivors/full/huntress-predator.webp",
+    "icon": "/skins/huntress-predator.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Purge",
+     "how": "As Huntress, reject the offering of the Collective."
+    },
+    "width": 556,
+    "height": 480
+   },
+   {
+    "name": "Vesper",
+    "image": "/survivors/full/huntress-vesper.webp",
+    "icon": "/skins/huntress-vesper.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Dying to Meet You",
+     "how": "As Huntress, complete Soulbound Threshold before the 4th Teleporter event."
+    },
+    "width": 600,
+    "height": 482
+   }
+  ]
+ },
+ "bandit": {
+  "description": "The Bandit is a high-skill combo character that can dish out devastating backstabs while weaving in and out of stealth.",
+  "win": "..and so he left, grateful for his luck.",
+  "lose": "..and so he vanished, full of regret.",
+  "unlock": {
+   "name": "Warrior",
+   "how": "Reach and complete the 3rd Teleporter event without dying."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Backstab",
+      "icon": "/skills/backstab.webp",
+      "text": "All attacks from {d|behind} are {d|Critical Strikes}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Burst",
+      "icon": "/skills/burst.webp",
+      "text": "Fire a shotgun burst for {d|5x100% damage}. Can hold up to 4 shells.",
+      "cooldown": "0.3 s per shot",
+      "proc": "0.5 x 5"
+     },
+     {
+      "name": "Blast",
+      "icon": "/skills/blast.webp",
+      "text": "Fire a rifle blast for {d|330% damage}. Can hold up to 4 bullets.",
+      "cooldown": "0.3 s per shot",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Classic Man",
+       "how": "As Bandit, successfully use 'Lights Out' to reset your cooldowns 15 times in a row."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Serrated Dagger",
+      "icon": "/skills/serrated-dagger.webp",
+      "text": "Lunge and slash for {d|360% damage}. Critical Strikes also cause {hp|hemorrhaging|Hemorrhage}.",
+      "cooldown": "4 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Serrated Shiv",
+      "icon": "/skills/serrated-shiv.webp",
+      "text": "Throw a hidden blade for {d|240% damage}. Critical Strikes also cause {hp|hemorrhaging|Hemorrhage}.",
+      "cooldown": "4 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Sadist",
+       "how": "As Bandit, kill a monster with 20 stacks of Hemorrhage."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Smoke Bomb",
+      "icon": "/skills/smoke-bomb.webp",
+      "text": "{d|Stunning|Stunning}. Deal {d|200% damage}, become {u|invisible}, then deal {d|200% damage} again.",
+      "cooldown": "6 s",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Lights Out",
+      "icon": "/skills/lights-out.webp",
+      "text": "{d|Slayer|Slayer}. Fire a revolver shot for {d|600% damage}. Kills {u|reset all your cooldowns}.",
+      "cooldown": "4 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Desperado",
+      "icon": "/skills/desperado.webp",
+      "text": "{d|Slayer|Slayer}. Fire a revolver shot for {d|600% damage}. Kills grant {d|stacking tokens} for {d|10%} more Desperado damage.",
+      "cooldown": "4 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "B&E",
+       "how": "As Bandit, kill the final boss with 'Lights Out'."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/bandit-default.webp",
+    "icon": "/skins/bandit-default.webp",
+    "width": 434,
+    "height": 648
+   },
+   {
+    "name": "Chilly",
+    "image": "/survivors/full/bandit-chilly.webp",
+    "icon": "/skins/bandit-chilly.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Bandit, beat the game or obliterate on Monsoon."
+    },
+    "width": 434,
+    "height": 648
+   },
+   {
+    "name": "Outlaw",
+    "image": "/survivors/full/bandit-outlaw.webp",
+    "icon": "/skins/bandit-outlaw.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Bandit, complete the Event on Prime Meridian."
+    },
+    "width": 434,
+    "height": 648
+   },
+   {
+    "name": "Pirated",
+    "image": "/survivors/full/bandit-pirated.webp",
+    "icon": "/skins/bandit-pirated.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Accept and Decompile",
+     "how": "As Bandit, accept the offering of the Collective."
+    },
+    "width": 434,
+    "height": 648
+   },
+   {
+    "name": "Plagued",
+    "image": "/survivors/full/bandit-plagued.webp",
+    "icon": "/skins/bandit-plagued.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Memento Mori",
+     "how": "As Bandit, defeat what lies beyond the door of Soulbound Threshold."
+    },
+    "width": 415,
+    "height": 762
+   }
+  ]
+ },
+ "mul-t": {
+  "description": "MUL-T is an aggressive survivor who has the tools necessary for any job!",
+  "win": "..and so it left, ready to recharge.",
+  "lose": "..and so it vanished, inactive forever.",
+  "unlock": {
+   "name": "Verified",
+   "how": "Complete the first Teleporter event 5 times."
+  },
+  "slots": [
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Auto-Nailgun",
+      "icon": "/skills/auto-nailgun.webp",
+      "text": "Rapidly fire nails for {d|70% damage}. Finishes with a blast of {d|12} nails.",
+      "proc": "0.6"
+     },
+     {
+      "name": "Rebar Puncher",
+      "icon": "/skills/rebar-puncher.webp",
+      "text": "Fire a piercing rebar that deals {d|600% damage}.",
+      "proc": "1.0"
+     },
+     {
+      "name": "Scrap Launcher",
+      "icon": "/skills/scrap-launcher.webp",
+      "text": "Fire a rocket that explodes for {d|360% damage}. Hold up to 4.",
+      "cooldown": "1.5 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Pest Control",
+       "how": "As MUL-T, defeat two Beetle Queens without leaving the teleporter zone."
+      }
+     },
+     {
+      "name": "Power-Saw",
+      "icon": "/skills/power-saw.webp",
+      "text": "Saw nearby enemies for {d|1000% damage per second}.",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Gotcha!",
+       "how": "As MUL-T, land the killing blow on an Imp Overlord with the Preon Accumulator."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Second primary",
+    "skills": [
+     {
+      "name": "Rebar Puncher",
+      "icon": "/skills/rebar-puncher.webp",
+      "text": "Fire a piercing rebar that deals {d|600% damage}.",
+      "proc": "1.0"
+     },
+     {
+      "name": "Auto-Nailgun",
+      "icon": "/skills/auto-nailgun.webp",
+      "text": "Rapidly fire nails for {d|70% damage}. Finishes with a blast of {d|12} nails.",
+      "proc": "0.6"
+     },
+     {
+      "name": "Scrap Launcher",
+      "icon": "/skills/scrap-launcher.webp",
+      "text": "Fire a rocket that explodes for {d|360% damage}. Hold up to 4.",
+      "cooldown": "1.5 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Pest Control",
+       "how": "As MUL-T, defeat two Beetle Queens without leaving the teleporter zone."
+      }
+     },
+     {
+      "name": "Power-Saw",
+      "icon": "/skills/power-saw.webp",
+      "text": "Saw nearby enemies for {d|1000% damage per second}.",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Gotcha!",
+       "how": "As MUL-T, land the killing blow on an Imp Overlord with the Preon Accumulator."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Blast Canister",
+      "icon": "/skills/blast-canister.webp",
+      "text": "{d|Stunning|Stunning}. Launch a canister for {d|220% damage}. Drops {d|stun} bomblets for {d|5x44% damage}.",
+      "cooldown": "6 s",
+      "proc": "Canister: 1, Bomblets: 0.3"
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Transport Mode",
+      "icon": "/skills/transport-mode.webp",
+      "text": "{u|Heavy|Heavy}. Zoom forward, gaining {u|200 armor} and {u|220% movement speed}. Deals {d|250% damage} to enemies.",
+      "cooldown": "6 s",
+      "proc": "Charge: 1.0, Ram: 1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Retool",
+      "icon": "/skills/retool.webp",
+      "text": "Passively hold {u|TWO equipment} at once. Activating 'Retool' switches the {u|active Equipment} and {d|MUL-T's primary attack}.",
+      "cooldown": "0.5 s"
+     },
+     {
+      "name": "Power Mode",
+      "icon": "/skills/power-mode.webp",
+      "text": "Enter a heavy stance, equipping both your {d|primary attacks} at once. Gain {u|100 armor}, but lose {hp|a third of your movement speed}.",
+      "cooldown": "5 s",
+      "unlock": {
+       "name": "Seventh Day",
+       "how": "As MUL-T, clear the Void Fields on Stage 7 or later"
+      },
+      "corrected": true
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/mul-t-default.webp",
+    "icon": "/skins/mul-t-default.webp",
+    "width": 589,
+    "height": 758
+   },
+   {
+    "name": "Janitor",
+    "image": "/survivors/full/mul-t-janitor.webp",
+    "icon": "/skins/mul-t-janitor.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As MUL-T, beat the game or obliterate on Monsoon."
+    },
+    "width": 589,
+    "height": 758
+   },
+   {
+    "name": "Sentry",
+    "image": "/survivors/full/mul-t-sentry.webp",
+    "icon": "/skins/mul-t-sentry.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As MUL-T, complete the Event on Prime Meridian."
+    },
+    "width": 589,
+    "height": 758
+   },
+   {
+    "name": "Birdhouse",
+    "image": "/survivors/full/mul-t-birdhouse.webp",
+    "icon": "/skins/mul-t-birdhouse.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Purge",
+     "how": "As MUL-T, reject the offering of the Collective."
+    },
+    "width": 589,
+    "height": 758
+   },
+   {
+    "name": "Yellowcap",
+    "image": "/survivors/full/mul-t-yellowcap.webp",
+    "icon": "/skins/mul-t-yellowcap.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Against All Odds",
+     "how": "As MUL-T, complete a run while holding 10 Hexes."
+    },
+    "width": 591,
+    "height": 806
+   }
+  ]
+ },
+ "engineer": {
+  "description": "The Engineer is a unique class that requires planning and positioning to be successful.",
+  "win": "..and so he left, with newfound inspirations.",
+  "lose": "..and so he vanished, unable to explain what his eyes had seen.",
+  "unlock": {
+   "name": "Engineering Perfection",
+   "how": "Complete 30 stages."
+  },
+  "slots": [
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Bouncing Grenades",
+      "icon": "/skills/bouncing-grenades.webp",
+      "text": "Charge up to {d|8} grenades that deal {d|100% damage} each.",
+      "proc": "1.0 per grenade, up to 1.0 x 8"
+     },
+     {
+      "name": "Laser Cutter",
+      "icon": "/skills/laser-cutter.webp",
+      "text": "Charge up a heavy laser that deals {d|270%-630% damage per second}, and {h|heals} turrets and drones.",
+      "proc": "0.7",
+      "unlock": {
+       "name": "Mad Scientist",
+       "how": "As Engineer, repair an Equipment Drone with an Escape Pod's Fuel Array."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Pressure Mines",
+      "icon": "/skills/pressure-mines.webp",
+      "text": "Place a two-stage mine that deals {d|300% damage}, or {d|900% damage} if fully armed. Can place up to 4.",
+      "cooldown": "8 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Spider Mines",
+      "icon": "/skills/spider-mines.webp",
+      "text": "Place a robot mine that deals {d|600% damage} when an enemy walks nearby. Can place up to 4.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "100% Calculated",
+       "how": "As Engineer, defeat the teleporter boss in less than 5 seconds after it spawns."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Bubble Shield",
+      "icon": "/skills/bubble-shield.webp",
+      "text": "Place an {u|impenetrable shield} that blocks all incoming damage.",
+      "cooldown": "25 s"
+     },
+     {
+      "name": "Thermal Harpoons",
+      "icon": "/skills/thermal-harpoons.webp",
+      "text": "Enter {u|target painting mode} to launch heat-seeking harpoons that deal {d|500% damage} each. Can store up to 4.",
+      "cooldown": "2.5 s",
+      "proc": "1.0 per Harpoon",
+      "unlock": {
+       "name": "Zero Sum",
+       "how": "As Engineer, finish charging the teleporter with zero monsters remaining on the stage."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "TR12 Gauss Auto-Turret",
+      "icon": "/skills/tr12-gauss-auto-turret.webp",
+      "text": "Place a turret that {u|inherits all your items.} Fires a cannon for {d|100% damage}. Can place up to 2.",
+      "cooldown": "30 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "TR58 Carbonizer Turret",
+      "icon": "/skills/tr58-carbonizer-turret.webp",
+      "text": "Place a {u|mobile} turret that {u|inherits all your items.} Fires a laser for {d|200% damage per second} that {u|slows enemies}. Can place up to 2.",
+      "cooldown": "30 s",
+      "proc": "0.6",
+      "unlock": {
+       "name": "Better With Friends",
+       "how": "As Engineer, recruit 12 minions at one time."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/engineer-default.webp",
+    "icon": "/skins/engineer-default.webp",
+    "width": 610,
+    "height": 549
+   },
+   {
+    "name": "EOD Tech",
+    "image": "/survivors/full/engineer-eod-tech.webp",
+    "icon": "/skins/engineer-eod-tech.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Engineer, beat the game or obliterate on Monsoon."
+    },
+    "width": 610,
+    "height": 549
+   },
+   {
+    "name": "HC Tech",
+    "image": "/survivors/full/engineer-hc-tech.webp",
+    "icon": "/skins/engineer-hc-tech.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Engineer, complete the Event on Prime Meridian."
+    },
+    "width": 610,
+    "height": 549
+   },
+   {
+    "name": "Salvaged",
+    "image": "/survivors/full/engineer-salvaged.webp",
+    "icon": "/skins/engineer-salvaged.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Purge",
+     "how": "As Engineer, reject the offering of the Collective."
+    },
+    "width": 610,
+    "height": 549
+   },
+   {
+    "name": "Nautilus",
+    "image": "/survivors/full/engineer-nautilus.webp",
+    "icon": "/skins/engineer-nautilus.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Memento Mori",
+     "how": "As Engineer, defeat what lies beyond the door of Soulbound Threshold."
+    },
+    "width": 635,
+    "height": 589
+   }
+  ]
+ },
+ "artificer": {
+  "description": "The Artificer is a high burst damage survivor who excels in fighting large groups and bosses alike.",
+  "win": "..and so she left, in love with a new passion: to explore.",
+  "lose": "..and so she vanished, her place forever vacant",
+  "unlock": {
+   "name": "Pause.",
+   "how": "Free the survivor suspended in time."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "ENV Suit",
+      "icon": "/skills/env-suit.webp",
+      "text": "Holding the Jump key causes the Artificer to {u|hover in the air}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Flame Bolt",
+      "icon": "/skills/flame-bolt.webp",
+      "text": "{d|Ignite|Ignite}. {u|Rapid|Rapid}. Fire a bolt for {d|280% damage}. Hold up to 4.",
+      "cooldown": "1.3 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Plasma Bolt",
+      "icon": "/skills/plasma-bolt.webp",
+      "text": "{u|Rapid|Rapid}. Fire a bolt for {d|280% damage} that {d|explodes} in a small area. Hold up to 4.",
+      "cooldown": "1.3 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Massacre",
+       "how": "As Artificer, perform a multikill of 20 enemies."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Charged Nano-Bomb",
+      "icon": "/skills/charged-nano-bomb.webp",
+      "text": "{d|Stunning|Stunning}. Charge up a {d|exploding} nano-bomb that deals {d|400%-2000%} damage.",
+      "cooldown": "5 s",
+      "proc": "Explosion: 1.0, Sparks: 0.3"
+     },
+     {
+      "name": "Cast Nano-Spear",
+      "icon": "/skills/cast-nano-spear.webp",
+      "text": "{u|Freezing|Freezing}. Charge up a {d|piercing} nano-spear that deals {d|400%-1200%} damage.",
+      "cooldown": "5 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Chunked!",
+       "how": "As Artificer, fully defeat the teleporter boss in a one-second burst of damage."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Snapfreeze",
+      "icon": "/skills/snapfreeze.webp",
+      "text": "{u|Freezing|Freezing}. Create a barrier that hurts enemies for {d|100% damage}.",
+      "cooldown": "12 s",
+      "proc": "1.0 x 12"
+     },
+     {
+      "name": "Tectonic Blast",
+      "icon": "/skills/tectonic-blast.webp",
+      "text": "Fire a spread of shards that deal {d|8x100% damage} and {u|oil|Oil} enemies.",
+      "cooldown": "7 s",
+      "proc": "0.5 x 8",
+      "unlock": {
+       "name": "One Giant Leap",
+       "how": "As Artificer, reach the final boss on the moon without activating a pillar."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Flamethrower",
+      "icon": "/skills/flamethrower.webp",
+      "text": "{d|Ignite|Ignite}. Burn all enemies in front of you for {d|22x95% damage}.",
+      "cooldown": "5 s",
+      "proc": "1.0 x 22+",
+      "corrected": true
+     },
+     {
+      "name": "Ion Surge",
+      "icon": "/skills/ion-surge.webp",
+      "text": "{d|Stunning|Stunning}. Burst into the sky, dealing {d|800% damage}.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Orbital Bombardment",
+       "how": "As Artificer, kill 15 enemies before touching the ground."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/artificer-default.webp",
+    "icon": "/skins/artificer-default.webp",
+    "width": 420,
+    "height": 611
+   },
+   {
+    "name": "Chrome",
+    "image": "/survivors/full/artificer-chrome.webp",
+    "icon": "/skins/artificer-chrome.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Artificer, beat the game or obliterate on Monsoon."
+    },
+    "width": 420,
+    "height": 611
+   },
+   {
+    "name": "Meridian",
+    "image": "/survivors/full/artificer-meridian.webp",
+    "icon": "/skins/artificer-meridian.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Artificer, complete the Event on Prime Meridian."
+    },
+    "width": 420,
+    "height": 611
+   },
+   {
+    "name": "Struct",
+    "image": "/survivors/full/artificer-struct.webp",
+    "icon": "/skins/artificer-struct.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Accept and Decompile",
+     "how": "As Artificer, accept the offering of the Collective."
+    },
+    "width": 420,
+    "height": 611
+   },
+   {
+    "name": "Andradite",
+    "image": "/survivors/full/artificer-andradite.webp",
+    "icon": "/skins/artificer-andradite.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Memento Mori",
+     "how": "As Artificer, defeat what lies beyond the door of Soulbound Threshold."
+    },
+    "width": 437,
+    "height": 733
+   }
+  ]
+ },
+ "mercenary": {
+  "description": "The Mercenary is a high skill melee survivor that uses his many dodges to weave in and out of combat.",
+  "win": "..and so he left, with dreams of good food and a peaceful night.",
+  "lose": "..and so he vanished, reduced to fable.",
+  "unlock": {
+   "name": "True Respite",
+   "how": "Obliterate yourself at the Obelisk."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Cybernetic Enhancements",
+      "icon": "/skills/cybernetic-enhancements.webp",
+      "text": "The Mercenary can {u|jump twice}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Laser Sword",
+      "icon": "/skills/laser-sword.webp",
+      "text": "{u|Agile|Agile}. Slice in front for {d|130% damage}. Every 3rd hit strikes in a greater area and {u|Exposes|Expose} enemies.",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Whirlwind",
+      "icon": "/skills/whirlwind.webp",
+      "text": "Quickly slice horizontally twice, dealing {d|2x200% damage}. If airborne, slice vertically instead.",
+      "cooldown": "2.5 s",
+      "proc": "1.0 x 2"
+     },
+     {
+      "name": "Rising Thunder",
+      "icon": "/skills/rising-thunder.webp",
+      "text": "Unleash a slicing uppercut, dealing {d|550% damage} and sending you airborne.",
+      "cooldown": "2.5 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Demon of the Skies",
+       "how": "As Mercenary, don't touch the ground for 30 seconds."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Blinding Assault",
+      "icon": "/skills/blinding-assault.webp",
+      "text": "{d|Stunning|Stunning}. Dash forward, dealing {d|300% damage}. If you hit an enemy, {d|you can dash again}, up to {d|3} total.",
+      "cooldown": "8 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Focused Assault",
+      "icon": "/skills/focused-assault.webp",
+      "text": "{d|Stunning|Stunning}. Dash forward, dealing {d|700% damage} and {u|Exposing|Expose} enemies after {u|1 second}.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Flash of Blades",
+       "how": "As Mercenary, use 20 abilities in 10 seconds."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Eviscerate",
+      "icon": "/skills/eviscerate.webp",
+      "text": "Target the nearest enemy, attacking them for {d|110% damage} repeatedly. {u|You cannot be hit for the duration}.",
+      "cooldown": "6 s",
+      "proc": "1.0 x 7+"
+     },
+     {
+      "name": "Slicing Winds",
+      "icon": "/skills/slicing-winds.webp",
+      "text": "Fire a wind of blades that attack up to {d|3} enemies for {d|8x100% damage}. The last hit {u|Exposes|Expose} enemies.",
+      "cooldown": "6 s",
+      "proc": "1.0 x 8",
+      "unlock": {
+       "name": "Ethereal",
+       "how": "As Mercenary, complete a Prismatic Trial without falling below 100% health."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/mercenary-default.webp",
+    "icon": "/skins/mercenary-default.webp",
+    "width": 506,
+    "height": 504
+   },
+   {
+    "name": "Oni",
+    "image": "/survivors/full/mercenary-oni.webp",
+    "icon": "/skins/mercenary-oni.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Mercenary, beat the game or obliterate on Monsoon."
+    },
+    "width": 506,
+    "height": 504
+   },
+   {
+    "name": "Frail",
+    "image": "/survivors/full/mercenary-frail.webp",
+    "icon": "/skins/mercenary-frail.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Mercenary, complete the Event on Prime Meridian."
+    },
+    "width": 506,
+    "height": 504
+   },
+   {
+    "name": "The Prisoner",
+    "image": "/survivors/full/mercenary-the-prisoner.webp",
+    "icon": "/skins/mercenary-the-prisoner.webp",
+    "width": 506,
+    "height": 504
+   },
+   {
+    "name": "Murder",
+    "image": "/survivors/full/mercenary-murder.webp",
+    "icon": "/skins/mercenary-murder.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Purge",
+     "how": "As Mercenary, reject the offering of the Collective."
+    },
+    "width": 506,
+    "height": 504
+   },
+   {
+    "name": "Rhizine",
+    "image": "/survivors/full/mercenary-rhizine.webp",
+    "icon": "/skins/mercenary-rhizine.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Against All Odds",
+     "how": "As Mercenary, complete a run while holding 10 Hexes."
+    },
+    "width": 647,
+    "height": 517
+   }
+  ]
+ },
+ "rex": {
+  "description": "REX is a half robot / half plant that uses HP to cast devastating skills from a distance. The plant nor the robot could survive this planet alone – but thankfully they have each other.",
+  "win": "..and so it left, ready to grow into something more.",
+  "lose": "..and so it vanished, still remaining as one.",
+  "unlock": {
+   "name": "Power Plant",
+   "how": "Repair the broken robot with an Escape Pod's Fuel Array."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Natural Toxins",
+      "icon": "/skills/natural-toxins.webp",
+      "text": "Certain attacks {d|Weaken|Weaken} enemies hit, reducing their movement speed, armor, and damage."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "DIRECTIVE: Inject",
+      "icon": "/skills/directive-inject.webp",
+      "text": "Fire 3 syringes for {d|3x80% damage}. The last syringe {d|Weakens|Weaken} and {h|heals for 60% of damage dealt}.",
+      "proc": "0.5 x 3"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Seed Barrage",
+      "icon": "/skills/seed-barrage.webp",
+      "text": "{hp|15% HP|X% HP}. Launch a mortar into the sky for {d|450% damage}.",
+      "cooldown": "0.5 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "DIRECTIVE: Drill",
+      "icon": "/skills/directive-drill.webp",
+      "text": "Launch a series of seed bullets into the sky, raining down for {d|450% damage per second}.",
+      "cooldown": "6 s",
+      "proc": "0.5 x 16",
+      "unlock": {
+       "name": "Bushwhacked",
+       "how": "As REX, complete an entire teleporter event while under 50% health."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "DIRECTIVE: Disperse",
+      "icon": "/skills/directive-disperse.webp",
+      "text": "Fire a {u|Sonic Boom|Sonic Boom} that {d|Weakens|Weaken} all enemies hit.",
+      "cooldown": "5.5 s",
+      "proc": "0.0"
+     },
+     {
+      "name": "Bramble Volley",
+      "icon": "/skills/bramble-volley.webp",
+      "text": "{hp|20% HP|X% HP}. Fire a {u|Sonic Boom|Sonic Boom} that {d|damages} enemies for {d|550% damage}. {h|Heals for every target hit}.",
+      "cooldown": "5.5 s",
+      "proc": "0.5",
+      "unlock": {
+       "name": "Dunked",
+       "how": "As REX, kill a Clay Dunestrider on Abandoned Aqueduct by throwing it into a pit."
+      }
+     },
+     {
+      "name": "Proliferation",
+      "icon": "/skills/proliferation.webp",
+      "text": "{hp|20% HP|X% HP}. Throw a flower that shoots for {d|200%} damage. Use the {u|Utility skill} on the flower to teleport to it, consuming it and healing for {h|20% HP}. Can place up to two.",
+      "cooldown": "5.5 s",
+      "proc": "Offshoot: 1.0",
+      "unlock": {
+       "name": "Invasive Growth",
+       "how": "As REX, beat the game with at least 5 different Lunar items."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Tangling Growth",
+      "icon": "/skills/tangling-growth.webp",
+      "text": "{hp|25% HP|X% HP}. Fire a flower that {d|roots} for {d|200% damage}. {h|Heals for every target hit}.",
+      "cooldown": "12 s",
+      "proc": "Projectile: 1.0, Roots: 0.0"
+     },
+     {
+      "name": "DIRECTIVE: Harvest",
+      "icon": "/skills/directive-harvest.webp",
+      "text": "Fire a bolt that deals {d|330% damage} and {d|injects} an enemy. On death, drop multiple {h|healing fruits} that heal for {h|25% HP}.",
+      "cooldown": "6 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Full of Life",
+       "how": "As REX, heal for 1000 health at once."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/rex-default.webp",
+    "icon": "/skins/rex-default.webp",
+    "width": 594,
+    "height": 653
+   },
+   {
+    "name": "Smoothie",
+    "image": "/survivors/full/rex-smoothie.webp",
+    "icon": "/skins/rex-smoothie.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As REX, beat the game or obliterate on Monsoon."
+    },
+    "width": 594,
+    "height": 653
+   },
+   {
+    "name": "Verdant",
+    "image": "/survivors/full/rex-verdant.webp",
+    "icon": "/skins/rex-verdant.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As REX, complete the Event on Prime Meridian."
+    },
+    "width": 594,
+    "height": 653
+   },
+   {
+    "name": "Merge Branch",
+    "image": "/survivors/full/rex-merge-branch.webp",
+    "icon": "/skins/rex-merge-branch.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Accept and Decompile",
+     "how": "As REX, accept the offering of the Collective."
+    },
+    "width": 594,
+    "height": 653
+   },
+   {
+    "name": "Indurate",
+    "image": "/survivors/full/rex-indurate.webp",
+    "icon": "/skins/rex-indurate.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Memento Mori",
+     "how": "As REX, defeat what lies beyond the door of Soulbound Threshold."
+    },
+    "width": 654,
+    "height": 608
+   }
+  ]
+ },
+ "loader": {
+  "description": "The Loader is a slow but powerful bruiser that can use her grappling hook to uniquely navigate the environment.",
+  "win": "..and so she left, heart still racing.",
+  "lose": "..and so she vanished, her momentum halted forever.",
+  "unlock": {
+   "name": "Guidance Offline",
+   "how": "Defeat the unique guardian of Siren's Call."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Scrap Barrier",
+      "icon": "/skills/scrap-barrier.webp",
+      "text": "The Loader is {u|immune} to fall damage. Striking enemies with the Loader's gauntlets grants a {h|temporary barrier}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Knuckleboom",
+      "icon": "/skills/knuckleboom.webp",
+      "text": "Swing at nearby enemies for {d|320% damage}.",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Grapple Fist",
+      "icon": "/skills/grapple-fist.webp",
+      "text": "Fire your gauntlet forward, {u|pulling} you to the target.",
+      "cooldown": "5 s"
+     },
+     {
+      "name": "Spiked Fist",
+      "icon": "/skills/spiked-fist.webp",
+      "text": "{d|Stunning|Stunning}. Fire your gauntlet forward, dealing {d|320% damage}. {u|Pulls} you to heavy targets. Light targets are {u|pulled to YOU} instead.",
+      "cooldown": "5 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Swing By",
+       "how": "As Loader, reach and proceed through the Celestial Portal in 25 minutes or less."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Charged Gauntlet",
+      "icon": "/skills/charged-gauntlet.webp",
+      "text": "{u|Heavy|Heavy}. Charge up a {u|piercing} punch for {d|600%-2700% damage}.",
+      "cooldown": "5 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Thunder Gauntlet",
+      "icon": "/skills/thunder-gauntlet.webp",
+      "text": "{u|Heavy|Heavy}. Charge up a {u|single-target} punch for {d|2100% damage} that {d|shocks} enemies in a cone for {d|900% damage}.",
+      "cooldown": "5 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Earthshatter",
+       "how": "As Loader, land a Charged Gauntlet hit at 300mph or higher."
+      },
+      "corrected": true
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "M551 Pylon",
+      "icon": "/skills/m551-pylon.webp",
+      "text": "Throw a floating pylon that {d|zaps} up to {d|6} nearby enemies for {d|100% damage}. Can be {u|grappled}.",
+      "cooldown": "20 s",
+      "proc": "0.5"
+     },
+     {
+      "name": "Thunderslam",
+      "icon": "/skills/thunderslam.webp",
+      "text": "{d|Stunning|Stunning}. Slam your fists down, dealing {d|2000%} damage on impact.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "The Thunderdome",
+       "how": "As Loader, kill three other Loaders in the Bulwark's Ambry."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/loader-default.webp",
+    "icon": "/skins/loader-default.webp",
+    "width": 456,
+    "height": 727
+   },
+   {
+    "name": "Classic",
+    "image": "/survivors/full/loader-classic.webp",
+    "icon": "/skins/loader-classic.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Loader, beat the game or obliterate on Monsoon."
+    },
+    "width": 456,
+    "height": 727
+   },
+   {
+    "name": "Neoteric",
+    "image": "/survivors/full/loader-neoteric.webp",
+    "icon": "/skins/loader-neoteric.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Loader, complete the Event on Prime Meridian."
+    },
+    "width": 456,
+    "height": 727
+   },
+   {
+    "name": "Unloaded",
+    "image": "/survivors/full/loader-unloaded.webp",
+    "icon": "/skins/loader-unloaded.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Accept and Decompile",
+     "how": "As Loader, accept the offering of the Collective."
+    },
+    "width": 456,
+    "height": 727
+   },
+   {
+    "name": "Truffle",
+    "image": "/survivors/full/loader-truffle.webp",
+    "icon": "/skins/loader-truffle.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Against All Odds",
+     "how": "As Loader, complete a run while holding 10 Hexes."
+    },
+    "width": 557,
+    "height": 877
+   }
+  ]
+ },
+ "acrid": {
+  "description": "Acrid is a melee-range hybrid who uses powerful poisons to melt tanky enemies.",
+  "win": "..and so it left, with delusions of freedom.",
+  "lose": "..and so it vanished, taken for the final time.",
+  "unlock": {
+   "name": "...To Be Left Alone",
+   "how": "Stabilize the Cell in the Void Fields."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Poison",
+      "icon": "/skills/poison.webp",
+      "text": "{h|Poisonous|Poisonous} attacks apply a powerful damage-over-time."
+     },
+     {
+      "name": "Blight",
+      "icon": "/skills/blight.webp",
+      "text": "Attacks that apply {h|Poison} apply stacking {d|Blight} instead, dealing {d|60% damage per second}.",
+      "unlock": {
+       "name": "Easy Prey",
+       "how": "As Acrid, land the killing blow on 50 total enemies that have 1 hit point left."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Vicious Wounds",
+      "icon": "/skills/vicious-wounds.webp",
+      "text": "Maul an enemy for {d|200% damage}. Every 3rd hit is {h|Regenerative|Regenerative} and deals {d|400% damage}.",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Neurotoxin",
+      "icon": "/skills/neurotoxin.webp",
+      "text": "{h|Poisonous|Poisonous}. Spit toxic bile for {d|240% damage}.",
+      "cooldown": "2 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Ravenous Bite",
+      "icon": "/skills/ravenous-bite.webp",
+      "text": "{h|Poisonous|Poisonous}. {d|Slayer|Slayer}. {h|Regenerative|Regenerative}. Bite an enemy for {d|320% damage}.",
+      "cooldown": "2 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Bad Medicine",
+       "how": "As Acrid, land the final blow on a Scavenger."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Caustic Leap",
+      "icon": "/skills/caustic-leap.webp",
+      "text": "{h|Poisonous|Poisonous}. {d|Stunning|Stunning}. Leap in the air, dealing {d|320% damage}. Leave acid that deals {d|25% damage}.",
+      "cooldown": "6 s",
+      "proc": "Leap: 1.0, Pool: 0.1"
+     },
+     {
+      "name": "Frenzied Leap",
+      "icon": "/skills/frenzied-leap.webp",
+      "text": "{d|Stunning|Stunning}. Leap in the air, dealing {d|550% damage}. {u|Reduce} the cooldown by {u|2s} for every enemy hit.",
+      "cooldown": "10 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Pandemic",
+       "how": "As Acrid, inflict Poison 1000 total times."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Epidemic",
+      "icon": "/skills/epidemic.webp",
+      "text": "{h|Poisonous|Poisonous}. Release a deadly disease that deals {d|100% damage}. The disease spreads to up to {d|20} targets.",
+      "cooldown": "10 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Cloying Breath",
+      "icon": "/skills/cloying-breath.webp",
+      "text": "{h|Poisonous|Poisonous}. Emit a lingering cloud of toxic breath for {d|240% damage per second}.",
+      "cooldown": "12 s",
+      "proc": "0.4",
+      "unlock": {
+       "name": "Miracle",
+       "how": "As Acrid, beat the game after sequencing your items at least once."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/acrid-default.webp",
+    "icon": "/skins/acrid-default.webp",
+    "width": 565,
+    "height": 726
+   },
+   {
+    "name": "Albino",
+    "image": "/survivors/full/acrid-albino.webp",
+    "icon": "/skins/acrid-albino.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Acrid, beat the game or obliterate on Monsoon."
+    },
+    "width": 565,
+    "height": 726
+   },
+   {
+    "name": "Iguania",
+    "image": "/survivors/full/acrid-iguania.webp",
+    "icon": "/skins/acrid-iguania.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Acrid, complete the Event on Prime Meridian."
+    },
+    "width": 565,
+    "height": 726
+   },
+   {
+    "name": "Rewild",
+    "image": "/survivors/full/acrid-rewild.webp",
+    "icon": "/skins/acrid-rewild.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Purge",
+     "how": "As Acrid, reject the offering of the Collective."
+    },
+    "width": 565,
+    "height": 726
+   },
+   {
+    "name": "Primal",
+    "image": "/survivors/full/acrid-primal.webp",
+    "icon": "/skins/acrid-primal.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Dying to Meet You",
+     "how": "As Acrid, complete Soulbound Threshold before the 4th Teleporter event."
+    },
+    "width": 573,
+    "height": 701
+   }
+  ]
+ },
+ "captain": {
+  "description": "The Captain is a unique survivor that can control the battlefield with utility and damage - with help from the UES Safe Travels.",
+  "win": "..and so he left, with a new tale to tell.",
+  "lose": "..and so he vanished, free from a lifetime of paperwork.",
+  "unlock": {
+   "name": "Washed Away",
+   "how": "Beat the game."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Defensive Microbots",
+      "icon": "/skills/defensive-microbots.webp",
+      "text": "Passively gain {u|Microbots} that {u|shoot down nearby enemy projectiles}. {u|Drones} are also given {u|Microbots}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Vulcan Shotgun",
+      "icon": "/skills/vulcan-shotgun.webp",
+      "text": "Fire a blast of pellets that deal {d|8x120% damage}. Charging the attack narrows the {u|spread}.",
+      "proc": "0.75 x 8"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Power Tazer",
+      "icon": "/skills/power-tazer.webp",
+      "text": "{d|Shocking|Shocking}. Fire a fast tazer that deals {d|100% damage}. Travels farther if bounced.",
+      "cooldown": "6 s",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Orbital Probe",
+      "icon": "/skills/orbital-probe.webp",
+      "text": "{d|Stunning|Stunning}. Request up to {d|3} Orbital Probes from the {d|UES Safe Travels}. Each probe deals {d|1000% damage}.",
+      "cooldown": "11 s",
+      "proc": "1.0 per probe"
+     },
+     {
+      "name": "OGM-72 'DIABLO' Strike",
+      "icon": "/skills/ogm-72-diablo-strike.webp",
+      "text": "{d|Stunning|Stunning}. Request a {d|kinetic strike} from the {d|UES Safe Travels}. After {u|20 seconds}, it deals {d|40,000% damage} to ALL characters.",
+      "cooldown": "40 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Smushed",
+       "how": "As Captain, kill the final boss using a Supply Beacon."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Orbital Supply Beacon",
+      "icon": "/skills/orbital-supply-beacon.webp",
+      "text": "Request a {u|permanent} Supply Beacon. Can only be requested {u|twice per stage}.",
+      "proc": "0.0"
+     }
+    ]
+   },
+   {
+    "slot": "First beacon",
+    "skills": [
+     {
+      "name": "Beacon: Healing",
+      "icon": "/skills/beacon-healing.webp",
+      "text": "{h|Heal} all nearby allies for {h|10%} of their {h|maximum health} every second."
+     },
+     {
+      "name": "Beacon: Shocking",
+      "icon": "/skills/beacon-shocking.webp",
+      "text": "Periodically {d|Shock} all nearby enemies, immobilizing them."
+     },
+     {
+      "name": "Beacon: Resupply",
+      "icon": "/skills/beacon-resupply.webp",
+      "text": "{u|Recharge Equipment} on use.",
+      "unlock": {
+       "name": "Wanderlust",
+       "how": "As Captain, visit 10 different environments in a single run."
+      }
+     },
+     {
+      "name": "Beacon: Hacking",
+      "icon": "/skills/beacon-hacking.webp",
+      "text": "{u|Hack} all nearby purchasables to a cost of {u|$0} over time.",
+      "unlock": {
+       "name": "Worth Every Penny",
+       "how": "As Captain, repair and recruit a TC-280 Prototype."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Second beacon",
+    "skills": [
+     {
+      "name": "Beacon: Shocking",
+      "icon": "/skills/beacon-shocking.webp",
+      "text": "Periodically {d|Shock} all nearby enemies, immobilizing them."
+     },
+     {
+      "name": "Beacon: Healing",
+      "icon": "/skills/beacon-healing.webp",
+      "text": "{h|Heal} all nearby allies for {h|10%} of their {h|maximum health} every second."
+     },
+     {
+      "name": "Beacon: Resupply",
+      "icon": "/skills/beacon-resupply.webp",
+      "text": "{u|Recharge Equipment} on use.",
+      "unlock": {
+       "name": "Wanderlust",
+       "how": "As Captain, visit 10 different environments in a single run."
+      }
+     },
+     {
+      "name": "Beacon: Hacking",
+      "icon": "/skills/beacon-hacking.webp",
+      "text": "{u|Hack} all nearby purchasables to a cost of {u|$0} over time.",
+      "unlock": {
+       "name": "Worth Every Penny",
+       "how": "As Captain, repair and recruit a TC-280 Prototype."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/captain-default.webp",
+    "icon": "/skins/captain-default.webp",
+    "width": 338,
+    "height": 737
+   },
+   {
+    "name": "Admiral",
+    "image": "/survivors/full/captain-admiral.webp",
+    "icon": "/skins/captain-admiral.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Captain, beat the game or obliterate on Monsoon."
+    },
+    "width": 338,
+    "height": 737
+   },
+   {
+    "name": "Colonel",
+    "image": "/survivors/full/captain-colonel.webp",
+    "icon": "/skins/captain-colonel.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Captain, complete the Event on Prime Meridian."
+    },
+    "width": 338,
+    "height": 737
+   },
+   {
+    "name": "Private",
+    "image": "/survivors/full/captain-private.webp",
+    "icon": "/skins/captain-private.webp",
+    "expansion": "ac",
+    "unlock": {
+     "name": "Accept and Decompile",
+     "how": "As Captain, accept the offering of the Collective."
+    },
+    "width": 338,
+    "height": 737
+   },
+   {
+    "name": "Adrift",
+    "image": "/survivors/full/captain-adrift.webp",
+    "icon": "/skins/captain-adrift.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Memento Mori",
+     "how": "As Captain, defeat what lies beyond the door of Soulbound Threshold."
+    },
+    "width": 426,
+    "height": 816
+   }
+  ]
+ },
+ "heretic": {
+  "description": "The Heretic is a powerful character who can only be accessed through extraordinary means.",
+  "win": "..and so they left, bitterly avenged and deeply lost.",
+  "lose": "..and so they vanished, two stories ending as one.",
+  "unlock": null,
+  "slots": [
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Hungering Gaze",
+      "icon": "/skills/hungering-gaze.webp",
+      "text": "Fire a flurry of {u|tracking shards} that detonate after a delay, dealing {d|120%} base damage. Hold up to 12 charges that reload after 2 seconds.",
+      "cooldown": "2 s since the last shot was fired",
+      "proc": "Initial hit: 0.1, Explosion: 1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Slicing Maelstrom",
+      "icon": "/skills/slicing-maelstrom.webp",
+      "text": "Charge up a projectile that deals {d|875% damage per second} to nearby enemies, exploding after {u|3} seconds to deal {d|700% damage} and {d|root|Lunar Root} enemies for {u|3} seconds. Recharges after 5 seconds.",
+      "cooldown": "5 s",
+      "proc": "Maelstrom: 0.2, Explosion: 1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Shadowfade",
+      "icon": "/skills/shadowfade.webp",
+      "text": "Fade away, becoming {u|intangible} and gaining {u|+30% movement speed}. {h|Heal} for {h|18.2% of your maximum health}. Lasts 3 seconds.",
+      "cooldown": "6 s after the effect ends"
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Ruin",
+      "icon": "/skills/ruin.webp",
+      "text": "Dealing damage adds a stack of {d|Ruin|Ruin} for 10 seconds. Activating the skill {d|detonates} all Ruin stacks at unlimited range, dealing {d|300% damage} plus {d|120% damage per stack of Ruin}. Recharges after 8 seconds.",
+      "cooldown": "8 s",
+      "proc": "1.0"
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/heretic-default.webp",
+    "icon": null,
+    "width": 699,
+    "height": 800
+   }
+  ]
+ },
+ "railgunner": {
+  "description": "The Railgunner is a long-range, single target survivor that can instantly kill any high priority target - and from any range.",
+  "win": "..and so she left, ready to take her shot.",
+  "lose": "..and so she vanished, out of sight.",
+  "unlock": null,
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Magnetic Accelerator",
+      "icon": "/skills/magnetic-accelerator.webp",
+      "text": "All {d|Critical Strike Chance} is converted into {d|Critical Strike Damage}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "XQR Smart Round System",
+      "icon": "/skills/xqr-smart-round-system.webp",
+      "text": "Fire aggressive tracking rounds for {d|100% damage}.",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "M99 Sniper",
+      "icon": "/skills/m99-sniper.webp",
+      "text": "Activate your {u|long-range scope}, highlighting {d|Weak Points|Weak Point} and transforming your weapon into a piercing {d|1000% damage} railgun.",
+      "proc": "1.0",
+      "forms": [
+       {
+        "name": "Active Reload",
+        "icon": "/skills/active-reload.webp",
+        "text": "Perfectly time your reload to recover faster and to boost the damage of your next shot by {d|+500% base damage}."
+       }
+      ]
+     },
+     {
+      "name": "HH44 Marksman",
+      "icon": "/skills/hh44-marksman.webp",
+      "text": "Activate your {u|short-range scope}, highlighting {d|Weak Points|Weak Point} and transforming your weapon into a quick {d|400% damage} railgun.",
+      "unlock": {
+       "name": "Marksman",
+       "how": "As Railgunner, fire 30 consecutive sniper shots without missing a Weak Point."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Concussion Device",
+      "icon": "/skills/concussion-device.webp",
+      "text": "Throw out a device that {u|pushes} you and all nearby enemies away. Can hold up to 2.",
+      "cooldown": "6 s",
+      "proc": "0.0"
+     },
+     {
+      "name": "Polar Field Device",
+      "icon": "/skills/polar-field-device.webp",
+      "text": "Throw out a device that {u|slows down} all nearby {u|enemies and projectiles}.",
+      "cooldown": "12 s",
+      "proc": "0.0",
+      "unlock": {
+       "name": "Annihilator",
+       "how": "As Railgunner, deal 1,000,000 damage in one shot."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Supercharge",
+      "icon": "/skills/supercharge.webp",
+      "text": "Fire a {d|piercing} round for {d|4000% damage} and {d|150% Weak Point damage}. Afterwards, {hp|all your weapons are disabled} for {hp|5} seconds.",
+      "cooldown": "15 s"
+     },
+     {
+      "name": "Cryocharge",
+      "icon": "/skills/cryocharge.webp",
+      "text": "{u|Freezing|Freezing}. Fire a {d|piercing} round for {d|2000% damage}.",
+      "cooldown": "15 s",
+      "unlock": {
+       "name": "Trickshot",
+       "how": "As Railgunner, get 3 kills with a single Supercharge shot while airborne."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/railgunner-default.webp",
+    "icon": "/skins/railgunner-default.webp",
+    "width": 516,
+    "height": 498
+   },
+   {
+    "name": "Marksman",
+    "image": "/survivors/full/railgunner-marksman.webp",
+    "icon": "/skins/railgunner-marksman.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Railgunner, beat the game or obliterate on Monsoon."
+    },
+    "width": 516,
+    "height": 498
+   },
+   {
+    "name": "Deadeye",
+    "image": "/survivors/full/railgunner-deadeye.webp",
+    "icon": "/skins/railgunner-deadeye.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Railgunner, complete the Event on Prime Meridian."
+    },
+    "width": 516,
+    "height": 498
+   },
+   {
+    "name": "Crypsis",
+    "image": "/survivors/full/railgunner-crypsis.webp",
+    "icon": "/skins/railgunner-crypsis.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Against All Odds",
+     "how": "As Railgunner, complete a run while holding 10 Hexes."
+    },
+    "width": 516,
+    "height": 498
+   }
+  ]
+ },
+ "void-fiend": {
+  "description": "The Void Fiend is a corrupted survivor that fluctuates between a controlled and corrupted form, each with different strengths and weaknesses. Managing this curse has become its fate.",
+  "win": "..and so it comes... for all of us.",
+  "lose": "..and so it vanished, a whisper in the darkness.",
+  "unlock": {
+   "name": "Dragged Below",
+   "how": "Escape the Planetarium or complete wave 50 in Simulacrum."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Void Corruption",
+      "icon": "/skills/void-corruption.webp",
+      "text": "At full {v|Corruption|Corruption}, transform your abilities into more aggressive forms."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Drown",
+      "icon": "/skills/drown.webp",
+      "text": "Fire a {u|slowing} long-range beam for {d|300% damage}.",
+      "proc": "1.0",
+      "forms": [
+       {
+        "name": "Corrupted Drown",
+        "icon": "/skills/corrupted-drown.webp",
+        "text": "Fire a short-range beam for {d|2000% damage}.",
+        "proc": "0.625"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Flood",
+      "icon": "/skills/flood.webp",
+      "text": "Fire a plasma missile for {d|600% damage}. Fully charge it for an explosive plasma ball instead, dealing {d|1100% damage}.",
+      "cooldown": "4 s",
+      "proc": "1.0",
+      "forms": [
+       {
+        "name": "Corrupted Flood",
+        "icon": "/skills/corrupted-flood.webp",
+        "text": "Fire an arcing plasma bomb for {d|1100% damage}.",
+        "cooldown": "4 s",
+        "proc": "1.0"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Trespass",
+      "icon": "/skills/trespass.webp",
+      "text": "{u|Disappear} into the Void, {u|cleansing all debuffs} while moving in an {u|upward arc}.",
+      "cooldown": "5 s",
+      "forms": [
+       {
+        "name": "Corrupted Trespass",
+        "icon": "/skills/corrupted-trespass.webp",
+        "text": "{u|Disappear} into the Void, {u|cleansing all debuffs} while moving at a fast {u|forward angle}.",
+        "cooldown": "5 s"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Suppress",
+      "icon": "/skills/suppress.webp",
+      "text": "Crush {v|25% Corruption} to heal yourself for {h|25% maximum health}.",
+      "forms": [
+       {
+        "name": "Corrupted Suppress",
+        "icon": "/skills/corrupted-suppress.webp",
+        "text": "Crush {hp|25% maximum health} to gain {v|25% Corruption}."
+       }
+      ]
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/void-fiend-default.webp",
+    "icon": "/skins/void-fiend-default.webp",
+    "width": 417,
+    "height": 496
+   },
+   {
+    "name": "Purified",
+    "image": "/survivors/full/void-fiend-purified.webp",
+    "icon": "/skins/void-fiend-purified.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Void Fiend, beat the game or obliterate on Monsoon."
+    },
+    "width": 417,
+    "height": 496
+   },
+   {
+    "name": "Sanctified",
+    "image": "/survivors/full/void-fiend-sanctified.webp",
+    "icon": "/skins/void-fiend-sanctified.webp",
+    "expansion": "sots",
+    "unlock": {
+     "name": "Cleared Prime Meridian",
+     "how": "As Void Fiend, complete the Event on Prime Meridian."
+    },
+    "width": 417,
+    "height": 496
+   },
+   {
+    "name": "Justified",
+    "image": "/survivors/full/void-fiend-justified.webp",
+    "icon": "/skins/void-fiend-justified.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Against All Odds",
+     "how": "As Void Fiend, complete a run while holding 10 Hexes."
+    },
+    "width": 456,
+    "height": 580
+   }
+  ]
+ },
+ "seeker": {
+  "description": "As a meditative mid-range brawler, Seeker utilizes powerful healing to sustain herself and her team.",
+  "win": "..and so she left, burdened with knowledge.",
+  "lose": "..and so she vanished, replacement en route.",
+  "unlock": null,
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Inner Strength",
+      "icon": "/skills/inner-strength.webp",
+      "text": "Abilities are enhanced with each {u|Tranquility to a maximum of 7}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Spirit Punch",
+      "icon": "/skills/spirit-punch.webp",
+      "text": "Fire {d|piercing} disembodied fists at enemies for {d|250% damage}. Every 3rd hit explodes dealing {d|350% damage}.",
+      "proc": "1.0 x 3"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Unseen Hand",
+      "icon": "/skills/unseen-hand.webp",
+      "text": "{d|Stunning|Stunning}. Launch a {d|piercing} phantasmal hand from the ground, dealing {d|750% damage}. {h|Heals for 2.6% of the damage dealt}.",
+      "cooldown": "6 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Soul Spiral",
+      "icon": "/skills/soul-spiral.webp",
+      "text": "Manifest spiraling orbs dealing {d|150% damage}. Hits grant {h|temporary barrier}. {u|Exhilarate|Exhilarate} on activation at max orbs.",
+      "cooldown": "7 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Airborne Souls",
+       "how": "As Seeker, hit three or more airborne enemies with a single use of the exploding third hit of Spirit Punch."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Sojourn",
+      "icon": "/skills/sojourn.webp",
+      "text": "{d|Stunning|Stunning}. Take {u|flight} and explode, dealing {d|500% damage}. Exchange {hp|25% health} per second for {d|increased damage}.",
+      "cooldown": "8 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Reprieve",
+      "icon": "/skills/reprieve.webp",
+      "text": "Gain {h|barrier} and take {u|flight}. Total {h|barrier} loss or impact creates a {u|cyclone|Cyclone}, {h|healing} allies, and dealing {d|200% damage} per second.",
+      "cooldown": "9 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Scorched Earth",
+       "how": "As Seeker, deal 500,000% damage with one use of Sojourn's explosion."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Meditate",
+      "icon": "/skills/meditate.webp",
+      "text": "{u|Focus your mind|Focus} to blast enemies for {d|300% damage}, {h|heal} nearby allies, and gain {u|Tranquility|Tranquility}. Reaching max {u|Tranquility|Tranquility} {h|Revives|Revive} and grants {h|Saving Grace|Saving Grace}.",
+      "cooldown": "14 s",
+      "proc": "0.8"
+     },
+     {
+      "name": "Palm Blast",
+      "icon": "/skills/palm-blast.webp",
+      "text": "{u|Charge} a {d|piercing}, spectral hand that deals {d|400%-700% damage} and {h|heals} allies. {d|Multihit|Multihit} three characters to gain {u|Tranquility|Tranquility} and {h|barrier}. Reaching max Tranquility {h|Revives} and grants {h|Saving Grace}.",
+      "cooldown": "12 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Clear Mind",
+       "how": "As Seeker, meditate 20 times consecutively without missing an input in a single run."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/seeker-default.webp",
+    "icon": "/skins/seeker-default.webp",
+    "width": 600,
+    "height": 505
+   },
+   {
+    "name": "Beyond",
+    "image": "/survivors/full/seeker-beyond.webp",
+    "icon": "/skins/seeker-beyond.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Seeker, beat the game or obliterate on Monsoon."
+    },
+    "width": 600,
+    "height": 505
+   },
+   {
+    "name": "Vengeance",
+    "image": "/survivors/full/seeker-vengeance.webp",
+    "icon": "/skins/seeker-vengeance.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Dying to Meet You",
+     "how": "As Seeker, complete Soulbound Threshold before the 4th Teleporter event."
+    },
+    "width": 637,
+    "height": 566
+   }
+  ]
+ },
+ "chef": {
+  "description": "A survivor of high class, CHEF specialises in only the most exquisite meals and combos. As a culinary master, CHEF uses a variety of practiced skills in tandem for additional benefits.",
+  "win": "..and so it left, unchanged in every way.",
+  "lose": "..and so it vanished, warranty expired.",
+  "unlock": {
+   "name": "Order Up!",
+   "how": "Complete the Wok's recipe in Reformed Altar."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "CHEF's Kiss",
+      "icon": "/skills/chefs-kiss.webp",
+      "text": "Killing enemies with 2 or more skills cooks them up and drops a {h|healing} food item."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Dice",
+      "icon": "/skills/dice.webp",
+      "text": "{u|Rapid|Rapid}. Throw a {d|piercing} cleaver at enemies for {d|200% damage}. Holding the attack {d|doubles recall damage}.",
+      "proc": "Tossed/suspended: 1.0, Charged: 1.5",
+      "forms": [
+       {
+        "name": "Boosted Dice",
+        "icon": "/skills/boosted-dice.webp",
+        "text": "Throws cleavers in all directions, dealing {d|400% damage}.",
+        "proc": "2.25"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Sear",
+      "icon": "/skills/sear.webp",
+      "text": "{d|Ignite|Ignite}. Scorch nearby enemies for {d|10x55% damage}.",
+      "cooldown": "6 s",
+      "proc": "1.0 x 10+",
+      "corrected": true,
+      "forms": [
+       {
+        "name": "Boosted Sear",
+        "icon": "/skills/boosted-sear.webp",
+        "text": "Scorch nearby enemies and fire three fireballs dealing {d|700% damage}. Flaming oil blobs leave ignited {u|oil pools|Oil Pool} on impact.",
+        "proc": "1.0"
+       }
+      ]
+     },
+     {
+      "name": "Ice Box",
+      "icon": "/skills/ice-box.webp",
+      "text": "{u|Frost|Frost}. Launch ice cubes for {d|3x150% damage}.",
+      "cooldown": "5 s",
+      "proc": "1.0 x 3",
+      "unlock": {
+       "name": "It's Getting Hot In Here!",
+       "how": "As CHEF apply 20 stacks of Burn at once to the final boss."
+      },
+      "forms": [
+       {
+        "name": "Boosted Ice Box",
+        "icon": "/skills/boosted-ice-box.webp",
+        "text": "{u|Freezing|Freezing}. Launches 1 large ice cube for {d|1500% damage}.",
+        "proc": "1.0"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Roll",
+      "icon": "/skills/roll.webp",
+      "text": "{d|Stunning|Stunning}. Charge the rolling pin to {u|speed} forward, dealing {d|300%-600% damage}.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "forms": [
+       {
+        "name": "Boosted Roll",
+        "icon": "/skills/boosted-roll.webp",
+        "text": "{hp|Bleeding}. Speed forward while spinning cutlery to deal an additional {d|200% damage} to all nearby enemies.",
+        "proc": "1.0"
+       }
+      ]
+     },
+     {
+      "name": "Oil Spill",
+      "icon": "/skills/oil-spill.webp",
+      "text": "Twirl upwards then slam down, exploding with {u|oil|Oil} for {d|200% damage}. {d|Launch again|Second Helping} by reactivating this ability before landing, up to {d|4} total.",
+      "cooldown": "10 s",
+      "proc": "Hit: 1.0, Oil pool: 0.1",
+      "unlock": {
+       "name": "You've Always Been Crazy",
+       "how": "As CHEF hit five airborne enemies with one instance of Roll."
+      },
+      "forms": [
+       {
+        "name": "Boosted Oil Spill",
+        "icon": "/skills/boosted-oil-spill.webp",
+        "text": "Twirl upwards then slam down, exploding with {u|activated} {u|oil|Oil} for {d|200% damage}. {d|Launch again|Second Helping} by reactivating this ability before landing.",
+        "proc": "1.0"
+       }
+      ]
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Yes, CHEF!",
+      "icon": "/skills/yes-chef.webp",
+      "text": "Emit a blast attack dealing {d|400% damage}, inflicting {d|Ignite|Ignite} or {u|Frost|Frost}. {u|Boosts} the next Skill used.",
+      "cooldown": "10 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Barbecued Bison Recipe Complete",
+       "how": "As CHEF complete 10 recipes by searing an oiled bison with Sear."
+      }
+     },
+     {
+      "name": "Glaze",
+      "icon": "/skills/glaze.webp",
+      "text": "Fire globs of {u|oil|Oil} in quick succession, dealing {d|7x250% damage}.",
+      "cooldown": "12 s",
+      "proc": "1.0 x 7"
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/chef-default.webp",
+    "icon": "/skins/chef-default.webp",
+    "width": 549,
+    "height": 631
+   },
+   {
+    "name": "PRES-10",
+    "image": "/survivors/full/chef-pres-10.webp",
+    "icon": "/skins/chef-pres-10.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As CHEF, beat the game or obliterate on Monsoon."
+    },
+    "width": 549,
+    "height": 631
+   },
+   {
+    "name": "KIL-N",
+    "image": "/survivors/full/chef-kil-n.webp",
+    "icon": "/skins/chef-kil-n.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Dying to Meet You",
+     "how": "As CHEF, complete Soulbound Threshold before the 4th Teleporter event."
+    },
+    "width": 607,
+    "height": 698
+   }
+  ]
+ },
+ "false-son": {
+  "description": "The False Son is a slow but stalwart close-range warrior. With extreme health and defense, False Son can weather any storm. Use False Son's durability to stay in the fray and capitalize on his slow but deadly skills.",
+  "win": "..and so he left, drawn to a call in the darkness.",
+  "lose": "..and so he vanished, a gift unspent.",
+  "unlock": {
+   "name": "Purified Freedom",
+   "how": "Purify the Heart of the False Son using the Halcyon Seed."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Lunar Tampering",
+      "icon": "/skills/lunar-tampering.webp",
+      "text": "Every unused Lunar Spike gives {u|+5% attack speed} and {u|+2.5 armor}. Used spikes give {u|+5% movement speed} and {h|+2.5 health regeneration}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Club of the Forsaken",
+      "icon": "/skills/club-of-the-forsaken.webp",
+      "text": "Swing for {d|450% damage}. Hold the primary and secondary buttons to charge a slam for {d|1000% damage}.",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Lunar Spikes",
+      "icon": "/skills/lunar-spikes.webp",
+      "text": "{u|Lunar Ruin|Lunar Ruin}. {u|Agile|Agile}. Throw a Lunar Spike for {d|200% damage}. Gain more Lunar Spikes through {h|Growth|Growth}.",
+      "cooldown": "4 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Lunar Stakes",
+      "icon": "/skills/lunar-stakes.webp",
+      "text": "{u|Lunar Ruin|Lunar Ruin}. Fire a {d|piercing}, {d|lightning|Lunar Lightning} infused Lunar Stake for {d|300% damage}. Gain more Lunar Stakes through {h|Growth|Growth}. Counts as {u|2} Lunar Spikes.",
+      "cooldown": "11 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Protein Heavy Diet",
+       "how": "As False Son, gain up to 40 Lunar Spikes through Growth."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Step of the Brothers",
+      "icon": "/skills/step-of-the-brothers.webp",
+      "text": "Dash a short distance, generating an explosion of {d|200% damage} for every enemy hit. {u|Two uses}.",
+      "cooldown": "8 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Meridian's Will",
+      "icon": "/skills/meridians-will.webp",
+      "text": "{d|Stunning|Stunning}. {u|Teleport} and explode for {d|150% damage} and {u|pull} enemies. Triple your passive's benefits for {u|4s}. {h|Growth|Growth} increases this duration.",
+      "cooldown": "10 s",
+      "proc": "0.0",
+      "unlock": {
+       "name": "Family Bonding",
+       "how": "As False Son, have Aurelionite kill the final boss while the final boss is inflicted with at least one Lunar Ruin."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Laser of the Father",
+      "icon": "/skills/laser-of-the-father.webp",
+      "text": "{u|Charge} a rapidly hitting laser dealing {d|240%-1400% damage} for {u|4 seconds} and {u|refill Lunar Spikes}. Increases in {u|duration} through {h|Growth|Growth}.",
+      "cooldown": "15 s",
+      "proc": "0.45"
+     },
+     {
+      "name": "Laser Burst",
+      "icon": "/skills/laser-burst.webp",
+      "text": "Fire a piercing laser for {d|1250% damage}, refilling {u|50%} Lunar Spikes. Increases in stock by {h|Growth|Growth}.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Stare Them Down",
+       "how": "As False Son, kill 15 enemies with one activation of Laser of the Father."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/false-son-default.webp",
+    "icon": "/skins/false-son-default.webp",
+    "width": 507,
+    "height": 787
+   },
+   {
+    "name": "Unchained",
+    "image": "/survivors/full/false-son-unchained.webp",
+    "icon": "/skins/false-son-unchained.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As False Son, beat the game or obliterate on Monsoon."
+    },
+    "width": 507,
+    "height": 787
+   },
+   {
+    "name": "Envoy",
+    "image": "/survivors/full/false-son-envoy.webp",
+    "icon": "/skins/false-son-envoy.webp",
+    "expansion": "hc",
+    "unlock": {
+     "name": "Against All Odds",
+     "how": "As False Son, complete a run while holding 10 Hexes."
+    },
+    "width": 507,
+    "height": 787
+   }
+  ]
+ },
+ "operator": {
+  "description": "Operator is an evasive frontline commander. He uses drones as a force multiplier, leveraging battlefield chaos at opportune moments.",
+  "win": "..and so he left, calculating his next act.",
+  "lose": "..and so he vanished, his designs unfulfilled.",
+  "unlock": null,
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Drone Tech",
+      "icon": "/skills/drone-tech.webp",
+      "text": "Start each stage with {u|2} drone companions."
+     }
+    ]
+   },
+   {
+    "slot": "Drone",
+    "skills": [
+     {
+      "name": "Gunner Drone Mk 2",
+      "icon": "/skills/gunner-drone-mk-2.webp",
+      "text": "A customized gunner drone will spawn with you at the start of each stage. Automatically repairs when downed."
+     },
+     {
+      "name": "Healing Drone Mk 2",
+      "icon": "/skills/healing-drone-mk-2.webp",
+      "text": "A customized healing drone will spawn with you at the start of each stage. Automatically repairs when downed."
+     },
+     {
+      "name": "Transport Drone Mk 2",
+      "icon": "/skills/transport-drone-mk-2.webp",
+      "text": "A customized transport drone will spawn with you at the start of each stage. Automatically repairs when downed.",
+      "unlock": {
+       "name": "Putting Together a Team",
+       "how": "As Operator, recruit 5 different drones."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "H3-11 OCR Custom",
+      "icon": "/skills/h3-11-ocr-custom.webp",
+      "text": "{u|Rapid|Rapid}. Fire a pistol shot that deals {d|150%-600% damage} and {d|ricochets|Ricochet} on kill. {u|Restores charge over time.}",
+      "cooldown": "0.5 s",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "ADMIN-OVERRIDE",
+      "icon": "/skills/admin-override.webp",
+      "text": "Command a drone to activate its {d|Special skill}. Can store a charge for each drone you control.",
+      "cooldown": "4 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "CMD-SWARM",
+      "icon": "/skills/cmd-swarm.webp",
+      "text": "Enter {u|target-painting mode} to command your drones to ram enemies for {d|450%} damage. Critical Strikes also {d|ignite|Ignite}.",
+      "cooldown": "3 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "That All You Got?",
+       "how": "As Operator, kill 4 different types of monsters with a single ricochet."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Ascent Protocol",
+      "icon": "/skills/ascent-protocol.webp",
+      "text": "Command a drone to lift you into the air for a {u|controlled fall} to the ground. Can be {u|reactivated} to leap to another drone.",
+      "cooldown": "7 s (2.5 s for mid-air relaunch)"
+     },
+     {
+      "name": "FIREWALL",
+      "icon": "/skills/firewall.webp",
+      "text": "Command a drone to charge up a {u|shield} that blocks damage. Release to fire it forward for {d|200%-600% damage}.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Not So Different",
+       "how": "As Operator, defeat the Teleporter boss on Conduit Canyon without touching the ground."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Ejection Core",
+      "icon": "/skills/ejection-core.webp",
+      "text": "Launch a drone that knocks enemies into the air for {d|300% damage}. Enemies are {u|Nano-Bugged|Nano Bug} until they hit the ground.",
+      "cooldown": "8 s",
+      "proc": "1.0 (initial hit) / 0.5 (Nano Bug hits)"
+     },
+     {
+      "name": "Amp Core",
+      "icon": "/skills/amp-core.webp",
+      "text": "Launch a drone that charges up by absorbing damage. After a short duration, it explodes, dealing {d|300-2000% damage}.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "That Just Happened",
+       "how": "As Operator, keep an Elder Lemurian airborne for 10 seconds."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/operator-default.webp",
+    "icon": "/skins/operator-default.webp",
+    "width": 432,
+    "height": 631
+   },
+   {
+    "name": "Drone Division",
+    "image": "/survivors/full/operator-drone-division.webp",
+    "icon": "/skins/operator-drone-division.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Operator, beat the game or obliterate on Monsoon."
+    },
+    "width": 432,
+    "height": 631
+   }
+  ]
+ },
+ "drifter": {
+  "description": "The Drifter is a resourceful survivor who's quick to claim every opportunity whilst gathering Junk to spend on powerful skills.",
+  "win": "..and so she left, with everything she loved.",
+  "lose": "..and so she vanished, smothered by a larger obsession.",
+  "unlock": {
+   "name": "Lost in Transit",
+   "how": "Free the survivor from the vault in Solutional Haunt."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Trash to Treasure",
+      "icon": "/skills/trash-to-treasure.webp",
+      "text": "{u|Recycle|Recycle}. Gain stackable buffs by carrying {u|Item Scrap}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Blunt Force",
+      "icon": "/skills/blunt-force.webp",
+      "text": "Bash enemies for {d|170% damage}. The third hit deals {d|350%} damage and {u|stuns|Stunning} enemies. Has a chance to drop {u|Junk|Junk}.",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Cleanup",
+      "icon": "/skills/cleanup.webp",
+      "text": "Toss a volley of debris for {d|4x100% damage}, as well as the {u|random projectile} in your bag. Can consume {u|2 Junk|Junk} to bypass cooldown.",
+      "cooldown": "6 s",
+      "proc": "1.0 x 4"
+     },
+     {
+      "name": "Junk Cube",
+      "icon": "/skills/junk-cube.webp",
+      "text": "Slam down a Junk Cube for {d|400% damage}. Hitting a Junk Cube will launch it, impacting enemies for {d|400% damage} {u|up to 3 times before exploding|Unstable} for {d|800%} damage. Can consume {u|4 Junk|Junk} to bypass cooldown.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Trash Compactor",
+       "how": "As Drifter, carry 20 temporary items at once."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Repossess",
+      "icon": "/skills/repossess.webp",
+      "text": "Leap forward and bag a {d|monster} or {u|interactable}. Use again to throw your bag's contents. Captured objects are {d|Bludgeoned|Bludgeon}.",
+      "cooldown": "7 s",
+      "proc": "0.0 Slam / 1.0 Throw",
+      "forms": [
+       {
+        "name": "Bludgeon",
+        "icon": "/skills/bludgeon.webp",
+        "text": "Bash enemies with your bagged object for {d|280% damage} that scales with the object's mass. Drops {u|Junk|Junk} and damages the object with each hit. Monsters break out after 3 hits.",
+        "proc": "1.0 / 0.0 against bagged object"
+       },
+       {
+        "name": "Discard",
+        "icon": "/skills/discard.webp",
+        "text": "Toss the held object from your bag. {u|Stun|Stunning} on impact and deal {d|280% damage} that scales with the object's mass. Drops {u|Junk|Junk}.",
+        "cooldown": "1",
+        "proc": "1.0"
+       }
+      ]
+     },
+     {
+      "name": "Tornado Slam",
+      "icon": "/skills/tornado-slam.webp",
+      "text": "Spin forwards, smacking enemies for {d|220% damage} per hit with a chance to drop {u|Junk|Junk}, and then slam for {d|600%}. {u|Ricochets} off of heavy enemies. Cancel with Primary Skill or by jumping.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "In The Bag",
+       "how": "As Drifter, defeat a boss from the challenge of the Mountain by tossing a Shrine of the Mountain."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Salvage",
+      "icon": "/skills/salvage.webp",
+      "text": "Consume {u|8 Junk|Junk} to spawn {u|4 temporary items}.",
+      "cooldown": "30 s"
+     },
+     {
+      "name": "Tinker",
+      "icon": "/skills/tinker.webp",
+      "text": "{u|Stunning|Stunning}. Consume {u|8 Junk|Junk} to cast a shockwave for {d|100% damage} that applies a {u|random debuff} and {u|tinkers} with an {u|item pickup|Tinker: Item} or {u|item-holding interactable|Tinker: Interactable}. {u|Effects vary based on target.}",
+      "cooldown": "30 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Leave No Trace",
+       "how": "As Drifter, claim the contents of the lost backpack in the vault of Solutional Haunt."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/drifter-default.webp",
+    "icon": "/skins/drifter-default.webp",
+    "width": 472,
+    "height": 453
+   },
+   {
+    "name": "Collector",
+    "image": "/survivors/full/drifter-collector.webp",
+    "icon": "/skins/drifter-collector.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Drifter, beat the game or obliterate on Monsoon."
+    },
+    "width": 472,
+    "height": 453
+   }
+  ]
+ },
+ "enforcer": {
+  "description": "The Enforcer is a bastion of defensive and offensive capabilities using his impenetrable shield and ample firepower.",
+  "win": "..and so he left, questioning the cost of peace.",
+  "lose": "..and so he vanished, leaving only a pile of armor behind.",
+  "unlock": null,
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "Big Man",
+      "icon": "/skills/big-man.webp",
+      "text": "{u|Massive|Massive}. Enforcer takes {u|reduced knockback}, and {d|deals 400% damage} on high speed impact with the ground.",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Trenchbroom",
+      "icon": "/skills/trenchbroom.webp",
+      "text": "{hp|Tracer|Tracer}. Fire a slug for {d|350% damage}. In {u|Defensive Stance|Defensive Stance}, rapidly fire a {u|piercing shell} for {d|6x70% damage}.",
+      "proc": "1.0"
+     },
+     {
+      "name": "Shrapnel Grenade",
+      "icon": "/skills/shrapnel-grenade.webp",
+      "text": "Fire an arcing grenade for {d|500% damage}. In {u|Defensive Stance|Defensive Stance}, fire a cluster grenade for {d|3x300% damage}.",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Burning Lead",
+       "how": "As Enforcer, shoot a Magma Worm 24 times in 12 seconds."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Steel Protection",
+      "icon": "/skills/steel-protection.webp",
+      "text": "Take a {u|Defensive Stance|Defensive Stance}. Reactivate to exit your shield, {d|knocking away}, {d|stunning|Stunning}, and {u|parrying|Parrying} enemies for {d|300% damage}.",
+      "cooldown": "4 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Surge Protection",
+      "icon": "/skills/surge-protection.webp",
+      "text": "Take an {u|Expanded, Time-Limited|Expanded, Time-Limited}, {u|Defensive Stance|Defensive Stance}. On expiration, {hp|expend all extra health} into a large explosion for {d|250% damage} which scales with {hp|shield and barrier}.",
+      "cooldown": "6 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "+PARRY",
+       "how": "As Enforcer, parry a Wandering Vagrant's supernova."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Shield Tackle",
+      "icon": "/skills/shield-tackle.webp",
+      "text": "Take a {u|Defensive Stance} and charge forwards, knocking enemies back for {d|600% damage per second}. {u|Hold} to consume more charges for {d|increased distance}.",
+      "cooldown": "6 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Ripcord",
+      "icon": "/skills/ripcord.webp",
+      "text": "{u|Launch} a remote-detonated grenade. {u|Retrigger} to create a {d|Pulling Blast|Pulling Blast} for {d|300% damage}, {hp|Taunting|Taunt} enemies and {u|knocking yourself back}.",
+      "cooldown": "8 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Safe and Sound",
+       "how": "As Enforcer, block the attacks of 12 enemies during a single teleporter event."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Rally Point",
+      "icon": "/skills/rally-point.webp",
+      "text": "Slam for {d|400% damage}, placing a {u|Holdout Beacon|Holdout Beacon} that grants {h|Temporary Barrier|Temporary Barrier} on kill and {u|teleports stationary minions} to your side.",
+      "cooldown": "24 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Crash Point",
+      "icon": "/skills/crash-point.webp",
+      "text": "Leap high into the air, then crash down for {d|700% damage}.",
+      "cooldown": "7 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Indomitable",
+       "how": "As Enforcer, survive an entire Stone Titan's laser without blocking."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/enforcer-default.webp",
+    "icon": "/skins/enforcer-default.webp",
+    "width": 633,
+    "height": 847
+   },
+   {
+    "name": "Palisade",
+    "image": "/survivors/full/enforcer-palisade.webp",
+    "icon": "/skins/enforcer-palisade.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Enforcer, beat the game or obliterate on Monsoon."
+    },
+    "width": 634,
+    "height": 848
+   },
+   {
+    "name": "Impasse",
+    "image": "/survivors/full/enforcer-impasse.webp",
+    "icon": "/skins/enforcer-impasse.webp",
+    "unlock": {
+     "name": "Dying to Meet You",
+     "how": "As Enforcer, complete Soulbound Threshold before the 4th Teleporter event."
+    },
+    "width": 634,
+    "height": 848
+   }
+  ]
+ },
+ "acolyte": {
+  "description": "The Acolyte is a close-ranged whirlwind of death, conducting sacrifices to unleash the Anima Harvester that is bound to her. Balance shall be restored to Petrichor V.",
+  "win": "..and so she left, awakened to a dream of balance.",
+  "lose": "..and so she vanished, undone by nightmare visions.",
+  "unlock": {
+   "name": "A Broken Ritual",
+   "how": "Revive the survivor within Soulbound Threshold."
+  },
+  "slots": [
+   {
+    "slot": "Passive",
+    "skills": [
+     {
+      "name": "N'kuhana's Grace",
+      "icon": "/skills/nkuhanas-grace.webp",
+      "text": "The Acolyte {hp|cannot heal}. All healing and {hp|40% of damage taken} is converted into {h|recoverable health|Recoverable Health} and {d|attack speed}."
+     },
+     {
+      "name": "N'kuhana's Favor",
+      "icon": "/skills/nkuhanas-favor.webp",
+      "text": "The Acolyte {hp|cannot heal}. All healing is converted into {d|attack speed}."
+     }
+    ]
+   },
+   {
+    "slot": "Primary",
+    "skills": [
+     {
+      "name": "Blade Slice",
+      "icon": "/skills/blade-slice.webp",
+      "text": "{u|Rapid|Rapid}. Strike for {d|150% damage}. Activate {u|Jump} or {u|Sprint} while holding primary to {d|quickstrike|Quickstrike} for {d|200% damage}, up to {u|3} times.",
+      "cooldown": "8 s (quickstrike charges)",
+      "proc": "0.7"
+     }
+    ]
+   },
+   {
+    "slot": "Secondary",
+    "skills": [
+     {
+      "name": "Bola Throw",
+      "icon": "/skills/bola-throw.webp",
+      "text": "{u|Agile|Agile}. {d|Stunning|Stunning}. Throw a bola that gathers up to {d|5} enemies for {d|200% damage}, then {u|Extract|Extraction} their souls towards you.",
+      "cooldown": "7 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Soul Jar",
+      "icon": "/skills/soul-jar.webp",
+      "text": "{u|Agile}. Throw a jar that deals {d|150% damage} and {u|haunts} enemies. {u|Haunted} enemies take {d|50% damage per second} and release seeking wights on death.",
+      "cooldown": "6 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Bloodbath",
+       "how": "As Acolyte, kill 15 enemies within one transformation into the Anima Harvester."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Utility",
+    "skills": [
+     {
+      "name": "Blade Sling",
+      "icon": "/skills/blade-sling.webp",
+      "text": "{u|Agile|Agile}. {d|Stunning|Stunning}. Throw a spinning glaive that deals {d|200% damage per second}. Reactivate to dash to it, dealing {d|300% damage}.",
+      "cooldown": "7.5 s",
+      "proc": "1.0"
+     },
+     {
+      "name": "Javelin",
+      "icon": "/skills/javelin.webp",
+      "text": "{u|Agile|Agile}. {d|Stunning|Stunning}. Throw a piercing glaive for {d|400% damage}. Explodes on large enemies and terrain for {d|400% damage}. Reactivate to dash for {d|300% damage}.",
+      "cooldown": "7.5 s",
+      "proc": "1.0",
+      "unlock": {
+       "name": "Not Even Close",
+       "how": "As Acolyte, keep an Elder Lemurian airborne for 11 seconds."
+      }
+     }
+    ]
+   },
+   {
+    "slot": "Special",
+    "skills": [
+     {
+      "name": "Sacrifice",
+      "icon": "/skills/sacrifice.webp",
+      "text": "{u|Rapid|Rapid}. Deal {d|1000% damage}, and gain 2 {d|Convictions}. Kills grant an extra Conviction. At {d|7} Convictions, invoke your {hp|Litany|Litany}.",
+      "cooldown": "10 s",
+      "proc": "1.0"
+     }
+    ]
+   },
+   {
+    "slot": "Litany",
+    "skills": [
+     {
+      "name": "Dark Summons",
+      "icon": "/skills/dark-summons.webp",
+      "text": "{d|Stunning|Stunning}. Transform into the {d|Anima Harvester}. While transformed, convert all {hp|missing health} into {h|recoverable health}.",
+      "forms": [
+       {
+        "name": "Torrential Slash",
+        "icon": "/skills/torrential-slash.webp",
+        "text": "Slash forwards, firing a wave of energy for {d|300% damage}. Enemies below {hp|25%} health are {hp|instantly killed}.",
+        "proc": "1.0"
+       },
+       {
+        "name": "Harrowing Chains",
+        "icon": "/skills/harrowing-chains.webp",
+        "text": "Release up to {d|5} seeking chains for {d|250% damage}. Targets are {u|pulled} towards you, dealing {d|250% damage} on impact.",
+        "cooldown": "5 s",
+        "proc": "1.0"
+       },
+       {
+        "name": "Soul Storm",
+        "icon": "/skills/soul-storm.webp",
+        "text": "Unleash a storm of souls, {d|stunning} enemies and dealing {d|300% damage per second}. Reactivate to empower the storm, dealing {d|1200% damage per second}.",
+        "cooldown": "5 s (1.25 s for reactivation)",
+        "proc": "1.0 (blasts) / 0.2 (storm)"
+       },
+       {
+        "name": "Banish",
+        "icon": "/skills/banish.webp",
+        "text": "Banish the {d|Anima Harvester}.",
+        "cooldown": "2.5 s"
+       }
+      ]
+     },
+     {
+      "name": "Anima Echo",
+      "icon": "/skills/anima-echo.webp",
+      "text": "{d|Stunning|Stunning}. Invoke an {d|Echo of Acolyte}. During the Litany, your melee attacks hit an extra time, and all {hp|missing health} is converted into {h|recoverable health}.",
+      "unlock": {
+       "name": "Hit List",
+       "how": "As Acolyte, land a killing blow with Sacrifice on 20 different types of monsters in a single run."
+      }
+     }
+    ]
+   }
+  ],
+  "skins": [
+   {
+    "name": "Default",
+    "image": "/survivors/full/acolyte-default.webp",
+    "icon": "/skins/acolyte-default.webp",
+    "width": 449,
+    "height": 586
+   },
+   {
+    "name": "Twilight",
+    "image": "/survivors/full/acolyte-twilight.webp",
+    "icon": "/skins/acolyte-twilight.webp",
+    "unlock": {
+     "name": "Mastery",
+     "how": "As Acolyte, beat the game or obliterate on Monsoon."
+    },
+    "width": 475,
+    "height": 635
+   },
+   {
+    "name": "Vessel",
+    "image": "/survivors/full/acolyte-vessel.webp",
+    "icon": "/skins/acolyte-vessel.webp",
+    "unlock": {
+     "name": "Memento Mori",
+     "how": "As Acolyte, defeat what lies beyond the door of Soulbound Threshold."
+    },
+    "width": 635,
+    "height": 793
+   }
+  ]
+ }
+}

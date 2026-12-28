@@ -6,6 +6,7 @@ import { ItemDescription } from "@/components/item-description";
 import { StackCalculator } from "@/components/stack-calculator";
 import { getItem, getItems } from "@/lib/data";
 import { categories, expansions, rarities, wikiUrl } from "@/lib/game";
+import { itemDescription, itemTitle } from "@/lib/seo";
 import { formatValue, hasCurve, stackTypes, valueAt } from "@/lib/stacking";
 
 const samples = [1, 2, 5, 10];
@@ -16,7 +17,7 @@ export async function generateStaticParams() {
 
 export async function generateMetadata({ params }: PageProps<"/items/[slug]">): Promise<Metadata> {
   const item = await getItem((await params).slug);
-  return item ? { title: item.name, description: item.description ?? undefined } : {};
+  return item ? { title: itemTitle(item), description: itemDescription(item) } : {};
 }
 
 export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {

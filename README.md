@@ -30,11 +30,17 @@ The site then reads items and survivors from the database. Changes there show up
 
 | Path | What it holds |
 | --- | --- |
-| `src/config/site.ts` | Site name and navigation. Rename the site here. |
+| `src/config/site.ts` | Site name, address and navigation. Rename or move the site here. |
 | `src/data` | Item and survivor data. After an edit, run `npm run db:seed-file` to update the seed. |
-| `public/items`, `public/survivors` | Icons, named by slug |
+| `src/data/synergies.json` | Which items help or hurt each other, grouped by game mechanic, with a reason for each |
+| `src/data/survivor-details.json` | Survivor skills, skins and unlocks. Not in the database yet. |
+| `public/items`, `public/survivors` | Icons, named by slug. `public/survivors/full` has the character select pictures. |
+| `public/skills`, `public/skins` | Skill and skin icons |
 | `public/hero` | Front page background video, in two sizes, and its still. The stage names and their times are in `src/components/hero.tsx`. |
 | `src/lib/stacking.ts` | Stacking formulas behind the calculators |
+| `src/lib/seo.ts` | Item page titles and descriptions for search engines |
+| `src/lib/preview-image.tsx` | Picture shown when a link is shared |
+| `src/app/sitemap.ts` | List of pages for search engines |
 | `src/lib/game.ts` | Rarity colors, expansions and stat formulas |
 | `src/components` | Page sections and interface parts |
 | `supabase` | Database schema and seed data |
