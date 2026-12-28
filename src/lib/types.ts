@@ -199,3 +199,64 @@ export interface EnvironmentRoute {
   /** A stop lists its places, or takes every normal environment of a stage. */
   stops: { label: string; stage?: StageId; places?: string[]; text?: string }[];
 }
+
+export interface CombatStats {
+  health: number;
+  healthPerLevel: number;
+  damage: number;
+  damagePerLevel: number;
+  speed: number;
+  armor: number;
+}
+
+export type MonsterKind = "special" | "boss" | "tough" | "common" | "summoned";
+
+/** Texts can link to other pages with [[Name]], as in Environment. */
+export interface MonsterPage {
+  slug: string;
+  name: string;
+  /** The line under a boss's name in its health bar. */
+  title: string | null;
+  kind: MonsterKind;
+  family: string | null;
+  expansion: ExpansionId;
+  /** The game's internal names, as they appear in run reports. */
+  bodies: string[];
+  /** Other monsters this page covers, as the environments list them. */
+  aliases: string[];
+  /** Has a logbook picture in public/monsters/art. */
+  art: boolean;
+  /** Small picture in public/monsters, without the ending. */
+  icon: string;
+  about: string;
+  stats: CombatStats | null;
+  /** Its health grows faster than its stats say as a run goes on. */
+  uniqueScaling: boolean;
+  /** Later phases and smaller versions with their own stats. */
+  forms: { name: string; stats: CombatStats }[];
+  /** One hit above this share of its health, in percent, interrupts it. */
+  stagger: number | null;
+  /** Hits are in percent of its base damage. An attack can belong to one of the forms. */
+  attacks: {
+    name: string;
+    text: string;
+    form?: string;
+    hits: { percent: number; note: string | null }[];
+    /** Seconds until it can attack like this again, before Eclipse 7 halves it. */
+    cooldown?: number;
+  }[];
+  beat: string[];
+  /** Fights for the void, so it gets no speed or cooldown bonus from Eclipse. */
+  voidTeam: boolean;
+  /** What changes in this fight from an Eclipse level on. */
+  eclipse: { level: number; text: string }[];
+  /** Where it appears, for monsters that don't follow the environments' lists. */
+  where: string | null;
+  familyEvent: { name: string; when: string } | null;
+  /** Ids of status effects. */
+  effects: string[];
+  /** Slug of its boss item. */
+  drop: string | null;
+  doubts: { question: string; why: string }[];
+  wiki: string;
+}
