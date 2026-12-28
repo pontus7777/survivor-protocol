@@ -1,7 +1,7 @@
 "use client";
 
 import Link from "next/link";
-import { useState } from "react";
+import { Fragment, useState } from "react";
 import {
   type EffectGroup,
   type EffectKind,
@@ -19,7 +19,18 @@ import { fold } from "./item-browser";
 
 export type EffectItem = Pick<Item, "slug" | "name" | "image" | "rarity">;
 
-export function EffectBrowser({ sections, items }: { sections: EffectSection[]; items: EffectItem[] }) {
+/** The monster page for each "from" text that starts with a monster's name. */
+type MonsterLinks = Record<string, { name: string; slug: string }>;
+
+export function EffectBrowser({
+  sections,
+  items,
+  monsters,
+}: {
+  sections: EffectSection[];
+  items: EffectItem[];
+  monsters: MonsterLinks;
+}) {
   const [query, setQuery] = useState("");
   const [kind, setKind] = useState<EffectKind | null>(null);
   const [owned, setOwned] = useState<ExpansionId[]>(expansionIds);
@@ -129,7 +140,7 @@ export function EffectBrowser({ sections, items }: { sections: EffectSection[]; 
                   <p className="mt-2 max-w-prose">{s.why}</p>
                 </div>
                 {s.groups.map((g) => (
-                  <Group key={g.id} group={g} itemsOf={itemsOf} />
+                  <Group key={g.id} group={g} itemsOf={itemsOf} monsters={monsters} />
                 ))}
               </section>
             ))}
@@ -169,7 +180,15 @@ function GroupIndex({ sections }: { sections: EffectSection[] }) {
   );
 }
 
-function Group({ group, itemsOf }: { group: EffectGroup; itemsOf: (e: StatusEffect) => EffectItem[] }) {
+function Group({
+  group,
+  itemsOf,
+  monsters,
+}: {
+  group: EffectGroup;
+  itemsOf: (e: StatusEffect) => EffectItem[];
+  monsters: MonsterLinks;
+}) {
   const { id, name, why, survivor, effects } = group;
   return (
     <div id={id} className="mt-12 scroll-mt-4">
@@ -195,14 +214,22 @@ function Group({ group, itemsOf }: { group: EffectGroup; itemsOf: (e: StatusEffe
       {why && <p className="mb-4 max-w-prose text-mute">{why}</p>}
       <ul className="grid gap-3 xl:grid-cols-2">
         {effects.map((e) => (
-          <Effect key={e.id} effect={e} items={itemsOf(e)} />
+          <Effect key={e.id} effect={e} items={itemsOf(e)} monsters={monsters} />
         ))}
       </ul>
     </div>
   );
 }
 
-function Effect({ effect, items }: { effect: StatusEffect; items: EffectItem[] }) {
+function Effect({
+  effect,
+  items,
+  monsters,
+}: {
+  effect: StatusEffect;
+  items: EffectItem[];
+  monsters: MonsterLinks;
+}) {
   const { id, name, kind, icons, what, how, stacks, lasts, from, expansion } = effect;
   const { name: kindName, color } = effectKinds[kind];
   return (
@@ -242,7 +269,16 @@ function Effect({ effect, items }: { effect: StatusEffect; items: EffectItem[] }
         {(from || items.length > 0) && (
           <div className="mt-3">
             <h5 className="sr-only">Comes from</h5>
-            {from && <p className="font-label text-base leading-snug">{from.join(" · ")}</p>}
+            {from && (
+              <p className="font-label text-base leading-snug">
+                {from.map((text, i) => (
+                  <Fragment key={text}>
+                    {i > 0 && " · "}
+                    <Source text={text} monster={monsters[text]} />
+                  </Fragment>
+                ))}
+              </p>
+            )}
             {items.length > 0 && (
               <ul className="mt-2 flex flex-wrap gap-x-4 gap-y-2">
                 {items.map((i) => (
@@ -265,6 +301,22 @@ function Effect({ effect, items }: { effect: StatusEffect; items: EffectItem[] }
         )}
       </div>
     </li>
+  );
+}
+
+function Source({ text, monster }: { text: string; monster?: { name: string; slug: string } }) {
+  if (!monster) return text;
+  return (
+    <>
+      <Link
+        href={`/monsters/${monster.slug}`}
+        prefetch={false}
+        className="underline decoration-mute underline-offset-4 hover:text-ember"
+      >
+        {monster.name}
+      </Link>
+      {text.slice(monster.name.length)}
+    </>
   );
 }
 

@@ -38,7 +38,7 @@ function Nav({ path }: { path: string | null }) {
             key={href}
             href={href}
             aria-current={active ? "page" : undefined}
-            className="flex min-h-11 grow basis-1/3 items-center justify-center border-b-2 border-transparent px-2 font-label text-lg font-medium text-mute hover:text-ink aria-[current=page]:border-ember aria-[current=page]:text-ink sm:grow-0 sm:basis-auto md:px-3 lg:min-h-16 lg:px-1.25 xl:px-3"
+            className="flex min-h-11 grow basis-1/3 items-center justify-center border-b-2 border-transparent px-2 font-label text-lg font-medium text-mute hover:text-ink aria-[current=page]:border-ember aria-[current=page]:text-ink sm:grow-0 sm:basis-auto md:px-3 lg:min-h-16 lg:px-1.25 lg:text-base xl:px-3 xl:text-lg"
           >
             {label}
           </Link>

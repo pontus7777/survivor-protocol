@@ -1,0 +1,5219 @@
+[
+  {
+    "slug": "alloy-hunter",
+    "name": "Alloy Hunter",
+    "title": "Seer's Chosen",
+    "kind": "special",
+    "family": null,
+    "expansion": "ac",
+    "bodies": [
+      "VultureHunterBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "alloy-hunter",
+    "about": "Flies into the [[Conduit Canyon]] boss fight, kills the Solus Control Unit at 75% health and takes its place.",
+    "stats": {
+      "health": 3600,
+      "healthPerLevel": 1080,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 3,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Laser run",
+        "text": "Flies in a line over you and leaves lasers that go off a moment later. Two or three times in a row.",
+        "hits": []
+      },
+      {
+        "name": "Spear landing",
+        "text": "Throws her spear, which switches off your items nearby, then sits on it and fires lasers from her wings.",
+        "hits": []
+      },
+      {
+        "name": "Orbital strike",
+        "text": "Below 50% health a big strike hits your position before she lands.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Get right behind her when she sits on the spear. She turns slowly and can't hit you there.",
+      "Below half health, wait for the orbital strike before you go in.",
+      "Don't get hit several times in a row. That also switches off your items for a few seconds.",
+      "Let the teleporter finish and clear the stage before you hurt the Control Unit. Then it is one against one.",
+      "[[Trophy Hunter's Tricorn]] skips her: let her arrive, then shoot her."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "inventory-disabled"
+    ],
+    "drop": "faulty-conductor",
+    "doubts": [
+      {
+        "question": "How much damage do her attacks do?",
+        "why": "The wiki describes them but gives no numbers."
+      }
+    ],
+    "wiki": "Alloy Hunter",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "alloy-worship-unit",
+    "name": "Alloy Worship Unit",
+    "title": "Friend of Vultures",
+    "kind": "special",
+    "family": "Solus",
+    "expansion": "base",
+    "bodies": [
+      "SuperRoboBallBossBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "alloy-worship-unit",
+    "about": "The secret boss of [[Siren's Call]]. Break six Alloy Vulture nests to wake it. It always drops a legendary item for everyone.",
+    "stats": {
+      "health": 2500,
+      "healthPerLevel": 750,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 7,
+      "armor": 30
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Supercharged Shot",
+        "text": "Twelve orbs in a wide fan. Each leaves a small circle that slows and hurts for 6 seconds.",
+        "hits": [
+          {
+            "percent": 10,
+            "note": "circle, 3 times a second"
+          }
+        ]
+      },
+      {
+        "name": "Supercharged Detonation",
+        "text": "Below 50% health. Three big circles explode after 3 seconds, and it gains a shield as big as its health for 6 seconds.",
+        "hits": [
+          {
+            "percent": 400,
+            "note": "per circle"
+          }
+        ]
+      },
+      {
+        "name": "Probe Launch",
+        "text": "Calls 3 Solus Probes.",
+        "hits": [],
+        "cooldown": 45
+      }
+    ],
+    "beat": [
+      "Stay off the ground. Its circles cover most of the floor.",
+      "Save a movement skill for the three big circles, because they slow you.",
+      "Never stand right in front of it. Several orbs at once can kill you from full health.",
+      "Dodge instead of shooting while its shield is up.",
+      "You don't have to fight it. The teleporter works without it."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "full-shield",
+      "slows"
+    ],
+    "drop": null,
+    "doubts": [
+      {
+        "question": "How much damage does each orb do?",
+        "why": "The wiki gives a number for the circles but not for the orbs. It does warn that a few orbs can kill you."
+      }
+    ],
+    "wiki": "Alloy Worship Unit",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 7,
+        "text": "Its shield is up almost all the time once it falls below half health. Save your strongest attacks for that moment."
+      }
+    ]
+  },
+  {
+    "slug": "anima-harvester",
+    "name": "Anima Harvester",
+    "title": "Avatar of N'kuhana",
+    "kind": "special",
+    "family": null,
+    "expansion": "hc",
+    "bodies": [
+      "ReaperBossBody",
+      "ReaperBossMalachiteBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "anima-harvester",
+    "about": "The boss of [[Soulbound Threshold]], fought in two phases. The second one curses you with three Hexes.",
+    "stats": {
+      "health": 3510,
+      "healthPerLevel": 1053,
+      "damage": 13.5,
+      "damagePerLevel": 2.7,
+      "speed": 12,
+      "armor": 20
+    },
+    "uniqueScaling": true,
+    "forms": [
+      {
+        "name": "Phase 2",
+        "stats": {
+          "health": 2100,
+          "healthPerLevel": 630,
+          "damage": 15,
+          "damagePerLevel": 3,
+          "speed": 12,
+          "armor": 20
+        }
+      }
+    ],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Assail",
+        "text": "Swings left and right, and each swing also sends out a wave.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": "swing"
+          },
+          {
+            "percent": 200,
+            "note": "wave"
+          }
+        ]
+      },
+      {
+        "name": "Reap",
+        "text": "Teleports next to you and strikes.",
+        "hits": []
+      },
+      {
+        "name": "Brambles",
+        "text": "Fired in threes at where you are going.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "per bramble"
+          }
+        ]
+      },
+      {
+        "name": "Bramble Storm",
+        "text": "Phase 1, below 50% health. About 90 brambles in 9 seconds.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "per bramble"
+          }
+        ],
+        "cooldown": 115
+      },
+      {
+        "name": "Soul Storm",
+        "text": "A slow storm that follows you, grows and lifts you up.",
+        "hits": []
+      },
+      {
+        "name": "Extract Soul",
+        "text": "Pulls your soul out of your body. Walk back to your body before it reaches the pit.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Change direction often. The brambles aim ahead of you.",
+      "At half health it calls up to two bosses. Kill them before it drops to 20%, or it eats them and heals.",
+      "Walk away from the storm early, before it grows.",
+      "It heals 20% of the damage it does, so not getting hit shortens the fight.",
+      "Expect three random Hexes at the start of phase 2. They stay for the rest of the run."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "siphon"
+    ],
+    "drop": null,
+    "doubts": [
+      {
+        "question": "Are these all of its attacks?",
+        "why": "The game doesn't name or describe them. The wiki worked them out from the game's files and says the list may be incomplete."
+      }
+    ],
+    "wiki": "Anima Harvester",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "artifact-reliquary",
+    "name": "Artifact Reliquary",
+    "title": "Stabilized",
+    "kind": "special",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "ArtifactShellBody"
+    ],
+    "aliases": [],
+    "art": false,
+    "icon": "artifact-reliquary",
+    "about": "The floating shell in [[Bulwark's Ambry]] that holds an artifact. Weapons can't hurt it.",
+    "stats": null,
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Homing lasers",
+        "text": "Fires lasers in a pattern that follow you. They get faster and turn better as it breaks.",
+        "hits": []
+      },
+      {
+        "name": "Shock wave",
+        "text": "Pushes everyone away each time you use a key.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Use an [[Artifact Key]] on it. Each key takes a quarter of its health, so you need four.",
+      "Kill monsters to get the next key, and bring it over right away.",
+      "Don't save up keys. Using one removes all the others too.",
+      "Stay near the main platform. Monsters stop coming if everyone leaves it, and then no keys drop."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Artifact Reliquary",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "You can't meet it. The artifact portal doesn't open in Eclipse."
+      }
+    ]
+  },
+  {
+    "slug": "aurelionite",
+    "name": "Aurelionite",
+    "title": "Titanic Goldweaver",
+    "kind": "special",
+    "family": "Golem",
+    "expansion": "base",
+    "bodies": [
+      "TitanGoldBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "aurelionite",
+    "about": "A golden Stone Titan with a sword, and the boss of the [[Gilded Coast]]. You can't hurt her until every Halcyon Beacon is on.",
+    "stats": {
+      "health": 2100,
+      "healthPerLevel": 630,
+      "damage": 40,
+      "damagePerLevel": 8,
+      "speed": 5,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Stone Sword",
+        "text": "Six explosions in a line, 10 m apart, towards where you are going.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per explosion, 6 in a line"
+          }
+        ]
+      },
+      {
+        "name": "Eye Laser",
+        "text": "The Titan's laser together with 24 homing shots.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "laser, if every tick hits"
+          },
+          {
+            "percent": 100,
+            "note": "per shot, 24 shots"
+          }
+        ]
+      },
+      {
+        "name": "Stone Construct",
+        "text": "Rocks above her head that fire homing shots.",
+        "hits": [
+          {
+            "percent": 30,
+            "note": "per shot, 13 shots"
+          }
+        ]
+      }
+    ],
+    "beat": [
+      "Take enough gold with you. Every beacon costs money.",
+      "Save your burst and equipment for when the last beacon turns on. The beacons switch off again after a while.",
+      "Step sideways out of the sword line, not back along it.",
+      "Hide behind rocks for the laser, as with a [[Stone Titan]]."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": "halcyon-seed",
+    "doubts": [],
+    "wiki": "Aurelionite",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "corroded-wurm",
+    "name": "Corroded Wurm",
+    "title": "Faithful to the Grave",
+    "kind": "special",
+    "family": null,
+    "expansion": "hc",
+    "bodies": [
+      "GildedWurmOrbBody",
+      "GildedWurmLaserBody"
+    ],
+    "aliases": [],
+    "art": false,
+    "icon": "corroded-wurm",
+    "about": "Two worms that take over in the second phase of the [[Echo of Providence]] fight. One throws orbs, the other makes laser pillars.",
+    "stats": {
+      "health": 480,
+      "healthPerLevel": 144,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 30,
+      "armor": 15
+    },
+    "uniqueScaling": true,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Contact",
+        "text": "Hurts whatever it touches, at most once a second.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": null
+          }
+        ]
+      },
+      {
+        "name": "Impact",
+        "text": "A 20 m blast where it dives into the ground. It also sets you on fire.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": null
+          }
+        ]
+      },
+      {
+        "name": "Malachite orbs",
+        "text": "The orb Wurm. Six orbs fly out, wait, then speed at you. Each hit adds [[Soul Cost]].",
+        "hits": [
+          {
+            "percent": 180,
+            "note": "per orb, 6 orbs"
+          }
+        ]
+      },
+      {
+        "name": "Laser pillars",
+        "text": "The laser Wurm. Five pillars move outwards in a star for about 10 seconds.",
+        "hits": [
+          {
+            "percent": 312.5,
+            "note": "per second"
+          }
+        ]
+      }
+    ],
+    "beat": [
+      "Stay more than 20 m from where they dive.",
+      "Run between the laser pillars. They start 2 seconds after the dive and spread apart as they move out.",
+      "Keep one Wurm in sight at a time and kill them one by one.",
+      "Watch your maximum health. Every orb that hits takes about 9% of it for 8 seconds."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "soul-cost",
+      "burn"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Corroded Wurm",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "echo-of-providence",
+    "name": "Echo of Providence",
+    "title": "Fading Memory",
+    "kind": "special",
+    "family": null,
+    "expansion": "hc",
+    "bodies": [
+      "ProvBody",
+      "ProvDesperationBody",
+      "ProvFinalBody",
+      "ProvidenceShadowCloneBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "echo-of-providence",
+    "about": "The secret boss of [[Terminal Lucidity]]. Four phases in a row, and two Corroded Wurms take its place in the second.",
+    "stats": {
+      "health": 1200,
+      "healthPerLevel": 360,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 8,
+      "armor": 20
+    },
+    "uniqueScaling": true,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Sword swipe",
+        "text": "A cut with its sword.",
+        "hits": [],
+        "cooldown": 6
+      },
+      {
+        "name": "Teleport slam",
+        "text": "Teleports, then comes down hard.",
+        "hits": [],
+        "cooldown": 15
+      },
+      {
+        "name": "Dash",
+        "text": "Chases you with a dash.",
+        "hits": [],
+        "cooldown": 10
+      },
+      {
+        "name": "Arena attack",
+        "text": "Hits the whole arena. In phase 3 it comes back almost twice as fast, and it can also send shadow clones with lasers.",
+        "hits": [],
+        "cooldown": 70
+      },
+      {
+        "name": "Final pulse",
+        "text": "A long charged attack.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Save healing and equipment. The four phases come right after each other.",
+      "Phase 4: stay inside the safe area. The fog outside slows you by 60%.",
+      "Phase 4: be quick. Your maximum health keeps shrinking.",
+      "Phase 2 is the [[Corroded Wurm|Corroded Wurms]]. Kill both to go on."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "healing-disabled",
+      "permanent-curse",
+      "soul-cost"
+    ],
+    "drop": null,
+    "doubts": [
+      {
+        "question": "What do its attacks really do?",
+        "why": "They have no names in the game, and the wiki calls its own descriptions best guesses. Damage and which phase uses which attack aren't known."
+      },
+      {
+        "question": "Does the fog work like this?",
+        "why": "The wiki says it looks like the fog in The Wake, but hasn't confirmed it."
+      }
+    ],
+    "wiki": "Echo of Providence",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "false-son",
+    "name": "False Son",
+    "title": "Eye of the Storm",
+    "kind": "special",
+    "family": null,
+    "expansion": "sots",
+    "bodies": [
+      "FalseSonBossBody",
+      "FalseSonBossBodyLunarShard",
+      "FalseSonBossBodyBrokenLunarShard"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "false-son",
+    "about": "The final boss of the Path of the Colossus, on top of [[Prime Meridian]]. Three phases on an arena that keeps getting smaller.",
+    "stats": {
+      "health": 1000,
+      "healthPerLevel": 300,
+      "damage": 18,
+      "damagePerLevel": 3.6,
+      "speed": 14,
+      "armor": 23
+    },
+    "uniqueScaling": true,
+    "forms": [
+      {
+        "name": "Phase 2",
+        "stats": {
+          "health": 1100,
+          "healthPerLevel": 330,
+          "damage": 18,
+          "damagePerLevel": 3.6,
+          "speed": 12,
+          "armor": 29
+        }
+      },
+      {
+        "name": "Phase 3",
+        "stats": {
+          "health": 1200,
+          "healthPerLevel": 360,
+          "damage": 18,
+          "damagePerLevel": 3.6,
+          "speed": 10,
+          "armor": 26
+        }
+      }
+    ],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Fissure Slam",
+        "text": "Slams his club, and five pillars of fire run outwards.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "club"
+          },
+          {
+            "percent": 400,
+            "note": "blast"
+          },
+          {
+            "percent": 240,
+            "note": "pillar, once a second"
+          }
+        ],
+        "cooldown": 8
+      },
+      {
+        "name": "Corrupted Paths",
+        "text": "Dashes up to you and slams at once.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": null
+          }
+        ],
+        "cooldown": 4
+      },
+      {
+        "name": "Tainted Offering",
+        "text": "Nine spikes like a shotgun that cause [[Lunar Ruin]]. Phase 1 only.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": "per spike, 9 spikes"
+          }
+        ],
+        "cooldown": 6
+      },
+      {
+        "name": "Lunar Rain",
+        "text": "From phase 2. Seven stone pillars fall down. You can hide behind them, but they explode after 23 seconds.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "landing blast"
+          }
+        ],
+        "cooldown": 20
+      },
+      {
+        "name": "Laser Gaze",
+        "text": "From phase 2. The statue in the background follows you with a laser for 9 seconds.",
+        "hits": [],
+        "cooldown": 35
+      },
+      {
+        "name": "Prime Devastator",
+        "text": "Phase 3. A slam, four lightning orbs, and a bolt that switches off all your skills.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "slam"
+          },
+          {
+            "percent": 600,
+            "note": "per orb"
+          }
+        ],
+        "cooldown": 45
+      }
+    ],
+    "beat": [
+      "Hide from the statue's laser behind the arena's outer rocks or a pillar. You can't outrun it.",
+      "Use an Aurelionite Geode to get your skills back in phase 3. Stand near one when the phase starts and don't waste them before.",
+      "Sprint sideways away from his melee attacks. He gets slower each phase.",
+      "Jump sideways when he fires the nine spikes.",
+      "Phase 2 also brings Stone Golems. Move away from the pillars before they explode.",
+      "He steals [[Halcyon Seed]] in phase 3, and then Aurelionite fights for him. Bring one only if you want to unlock False Son as a survivor."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "lunar-ruin",
+      "skills-disabled",
+      "armor-boost"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "False Son (Boss)",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "You can fight him, but you can't end the run here. You still have to beat [[Mithrix]]."
+      }
+    ]
+  },
+  {
+    "slug": "mithrix",
+    "name": "Mithrix",
+    "title": "King of Nothing",
+    "kind": "special",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "BrotherBody",
+      "BrotherHurtBody",
+      "BrotherThroneBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "mithrix",
+    "about": "The final boss, on top of the moon. Four phases, and in the last one he takes your items.",
+    "stats": {
+      "health": 1000,
+      "healthPerLevel": 300,
+      "damage": 16,
+      "damagePerLevel": 3.2,
+      "speed": 15,
+      "armor": 20
+    },
+    "uniqueScaling": true,
+    "forms": [
+      {
+        "name": "Phase 4",
+        "stats": {
+          "health": 1400,
+          "healthPerLevel": 420,
+          "damage": 3,
+          "damagePerLevel": 0.6,
+          "speed": 4,
+          "armor": 20
+        }
+      }
+    ],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Hammer Smash",
+        "text": "Stops, winds up and smashes the ground in a 12 m radius. In phase 3 it also leaves a pillar of blue fire for 45 seconds.",
+        "hits": [
+          {
+            "percent": 1200,
+            "note": null
+          }
+        ],
+        "cooldown": 4
+      },
+      {
+        "name": "Hammer Swing",
+        "text": "A swipe that carries him forward.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": null
+          }
+        ],
+        "cooldown": 5
+      },
+      {
+        "name": "Needle Barrage",
+        "text": "Up to 12 homing needles while he runs at you from far away.",
+        "hits": [
+          {
+            "percent": 60,
+            "note": "per needle, 12 needles"
+          }
+        ],
+        "cooldown": 6
+      },
+      {
+        "name": "Shock Wave",
+        "text": "Jumps high up and slams the middle of the arena 3 seconds later. A ring of waves goes out and [[Cripple|cripples]].",
+        "hits": [
+          {
+            "percent": 400,
+            "note": null
+          }
+        ],
+        "cooldown": 30
+      },
+      {
+        "name": "Spinning pillars",
+        "text": "Phase 3 only. Nine lines of fire turn around him, five times in a row, each time in a random direction.",
+        "hits": [
+          {
+            "percent": 900,
+            "note": null
+          }
+        ],
+        "cooldown": 8
+      },
+      {
+        "name": "Lunar Orbs",
+        "text": "Phase 4 only. Pounds the ground, and eight orbs spiral out and back.",
+        "hits": [
+          {
+            "percent": 600,
+            "note": "blast"
+          },
+          {
+            "percent": 400,
+            "note": "per orb"
+          }
+        ],
+        "form": "Phase 4",
+        "cooldown": 8
+      }
+    ],
+    "beat": [
+      "Phases 1 and 3: walk away from the hammer and hit him right after it lands. He stands still for a moment.",
+      "Jump over the shockwave ring as it reaches you.",
+      "Phase 2: he sits out of reach. Kill the flying Chimeras first, then the Golems.",
+      "Spinning pillars: stand between two lines and move with them.",
+      "Phase 4: he takes your items and uses them. Every bit of damage gives items back, so hit him with whatever you have, like equipment.",
+      "[[Purity]], [[Medkit|Medkits]] and [[Defensive Microbots]] make phase 4 much harder once he has them."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "cripple",
+      "armor-boost",
+      "immune",
+      "throne-shield",
+      "unmovable"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Mithrix",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 4,
+        "text": "He runs so fast that his swings can carry him past you."
+      },
+      {
+        "level": 7,
+        "text": "He jumps into the sky twice as often, and each jump clears the debuffs you put on him."
+      }
+    ]
+  },
+  {
+    "slug": "solus-heart",
+    "name": "Solus Heart",
+    "title": "Virtual Super Ego",
+    "kind": "special",
+    "family": "Solus",
+    "expansion": "ac",
+    "bodies": [
+      "SolusHeartBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-heart",
+    "about": "The final boss of Alloyed Collective. You fight on floating cubes above a floor that hurts you and switches off your items.",
+    "stats": {
+      "health": 8100,
+      "healthPerLevel": 2430,
+      "damage": 11,
+      "damagePerLevel": 2.2,
+      "speed": "1E-13",
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "White projectiles",
+        "text": "Aim at the cubes. Cubes they hit disappear for a while.",
+        "hits": []
+      },
+      {
+        "name": "Blue and red orbs",
+        "text": "Big groups of orbs that fly at you after a short wait.",
+        "hits": []
+      },
+      {
+        "name": "Laser pillars",
+        "text": "White lasers sweep over the arena and destroy the cubes on their way.",
+        "hits": []
+      },
+      {
+        "name": "Giant form",
+        "text": "After each third of its health it turns into a giant and slams everything except the outer edge.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Shoot the projectiles. Each one counts as a kill, so on-kill items such as [[Will-o'-the-wisp]] clear them all.",
+      "Get off glowing red cubes. They are about to break.",
+      "Dodge the laser pillars no matter what. Dropping to the floor for a few seconds is better than being hit.",
+      "Run to the outer edge when the giant charges its slam. Stay away from the edges the rest of the time.",
+      "When it is beaten, taking its offer ends your run. Killing it gives you a legendary item and the run goes on."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [
+      {
+        "question": "How much damage do its attacks do?",
+        "why": "The wiki describes them but gives no numbers."
+      }
+    ],
+    "wiki": "Solus Heart",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "You can fight it, but you can't end the run here. Its offer is turned down for you, you get a legendary item and the run goes on."
+      }
+    ]
+  },
+  {
+    "slug": "solus-wing",
+    "name": "Solus Wing",
+    "title": "The Alloyed Collective",
+    "kind": "special",
+    "family": "Solus",
+    "expansion": "ac",
+    "bodies": [
+      "SolusWingBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-wing",
+    "about": "The boss of [[Solutional Haunt]]. Its body is almost immune, so you have to break its four Memory Modules.",
+    "stats": {
+      "health": 6069,
+      "healthPerLevel": 1821,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 100,
+      "armor": 1000
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Giant laser",
+        "text": "A big beam that can't go through solid walls, even if it looks like it does.",
+        "hits": []
+      },
+      {
+        "name": "Energy walls",
+        "text": "Walls of energy you have to jump over.",
+        "hits": []
+      },
+      {
+        "name": "Grid lasers",
+        "text": "Lasers across the lower floors at low health.",
+        "hits": []
+      },
+      {
+        "name": "Overheating",
+        "text": "In the last phase the arena heats up. [[Overheat]] turns into [[Burn]].",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Only shoot the four Memory Modules: three around the eye, one on top. Each one takes about 20% of its health.",
+      "Hurt all four evenly, then break them quickly one after another to skip to the last phase.",
+      "In the last phase, break the Coolant Distributors and it burns to death while you dodge. Or break the Heat Vents to make the arena safe.",
+      "Use ziplines and ramps to get over the energy walls.",
+      "Leave the bottom floor when its health is low."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "weakpoint-destroyed",
+      "overheat",
+      "coolant"
+    ],
+    "drop": null,
+    "doubts": [
+      {
+        "question": "How much damage do its attacks do?",
+        "why": "The wiki doesn't list its attacks with numbers."
+      }
+    ],
+    "wiki": "Solus Wing",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "twisted-scavenger",
+    "name": "Twisted Scavenger",
+    "title": null,
+    "kind": "special",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "ScavLunar1Body",
+      "ScavLunar2Body",
+      "ScavLunar3Body",
+      "ScavLunar4Body"
+    ],
+    "aliases": [
+      "Kipkip the Gentle",
+      "Wipwip the Wild",
+      "Twiptwip the Devotee",
+      "Guragura the Lucky"
+    ],
+    "art": false,
+    "icon": "kipkip-the-gentle",
+    "about": "The secret ending boss in [[A Moment, Whole]]. You meet one of four, each with its own fixed items. Beating it ends the run with 10 Lunar Coins.",
+    "stats": {
+      "health": 3230,
+      "healthPerLevel": 969,
+      "damage": 4,
+      "damagePerLevel": 0.8,
+      "speed": 3,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [
+      {
+        "name": "Wipwip the Wild",
+        "stats": {
+          "health": 4845,
+          "healthPerLevel": 1454,
+          "damage": 2.5,
+          "damagePerLevel": 0.5,
+          "speed": 3,
+          "armor": 20
+        }
+      }
+    ],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Heavy Shotgun",
+        "text": "Three blasts of four shots. Guragura uses [[Visions of Heresy]] instead.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "per shot, 12 shots"
+          }
+        ]
+      },
+      {
+        "name": "Thqwibs",
+        "text": "Eight small bombs that set off its on-kill items.",
+        "hits": [
+          {
+            "percent": 400,
+            "note": "per bomb, 8 bombs"
+          }
+        ]
+      },
+      {
+        "name": "Scavenge Item",
+        "text": "Below 50% health it sits down and finds more items.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Stay more than 80 m away once it is below 75% health. It can't use its equipment from there.",
+      "Kipkip the Gentle heals a lot. You need strong, steady damage or a way to stop healing, such as [[N'kuhana's Retort]].",
+      "Wipwip the Wild has [[Will-o'-the-wisp]] and [[Brilliant Behemoth]], so its bombs explode much further.",
+      "Twiptwip the Devotee calls down a [[Glowing Meteorite]]. Keep moving and look at the ground.",
+      "Guragura the Lucky attacks fast and makes you [[Bleed]]. Don't let the bombs touch you, because they set off its bands."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Twisted Scavenger",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "You can't meet it. Celestial Orbs and [[Beads of Fealty]] don't appear in Eclipse."
+      }
+    ]
+  },
+  {
+    "slug": "voidling",
+    "name": "Voidling",
+    "title": "Diviner of the Deep",
+    "kind": "special",
+    "family": null,
+    "expansion": "sotv",
+    "bodies": [
+      "VoidRaidCrabBody",
+      "MiniVoidRaidCrabBodyBase",
+      "MiniVoidRaidCrabBodyPhase1",
+      "MiniVoidRaidCrabBodyPhase2",
+      "MiniVoidRaidCrabBodyPhase3"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "voidling",
+    "about": "The final boss at the end of the void path. It is enormous, and you chase it through three arenas.",
+    "stats": {
+      "health": 2000,
+      "healthPerLevel": 600,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 45,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Homing Swarm",
+        "text": "30 missiles in five bursts.",
+        "hits": [
+          {
+            "percent": 30,
+            "note": "per missile, 30 missiles"
+          }
+        ],
+        "cooldown": 10
+      },
+      {
+        "name": "Laser Burst",
+        "text": "Five lasers at you. The last one leaves a deadly pool for 45 seconds.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per laser"
+          },
+          {
+            "percent": 200,
+            "note": "last laser"
+          },
+          {
+            "percent": 80,
+            "note": "pool, 5 times a second"
+          }
+        ],
+        "cooldown": 10
+      },
+      {
+        "name": "Sweeping Beam",
+        "text": "Below 80% health a thick beam turns around it twice, through walls.",
+        "hits": [
+          {
+            "percent": 133.33,
+            "note": "per tick, about 5 ticks as it passes"
+          }
+        ],
+        "cooldown": 40
+      },
+      {
+        "name": "Black Hole",
+        "text": "From phase 2, below 40% health. Pulls you in for 10 seconds and kills on touch, even through extra lives.",
+        "hits": [],
+        "cooldown": 60
+      }
+    ],
+    "beat": [
+      "Bring movement and range. [[Hopoo Feather|Hopoo Feathers]] and [[Wax Quail]] help with every part of this fight.",
+      "Run towards it during the missiles. They can't turn sharply enough.",
+      "Go under or above it to avoid the beam. Cover doesn't help.",
+      "When it stands up tall, run away at once or get behind something big. The black hole comes next.",
+      "Phase 3: stay inside its 150 m bubble. The [[Void Fog]] outside hurts all the time.",
+      "The portal between phases heals you fully."
+    ],
+    "where": "Only in [[The Planetarium]], at the end of the void path.",
+    "familyEvent": null,
+    "effects": [
+      "void-fog"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Voidling",
+    "voidTeam": true,
+    "eclipse": [
+      {
+        "level": 1,
+        "text": "[[Void Locus]] is closed. Beat [[Mithrix]] first, then pet the glass frog at the start of [[Commencement]] ten times. That costs 10 Lunar Coins."
+      },
+      {
+        "level": 1,
+        "text": "If you die here the run counts as a loss, even though you beat Mithrix."
+      }
+    ]
+  },
+  {
+    "slug": "beetle-queen",
+    "name": "Beetle Queen",
+    "title": "Swarm Mother",
+    "kind": "boss",
+    "family": "Beetle",
+    "expansion": "base",
+    "bodies": [
+      "BeetleQueen2Body"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "beetle-queen",
+    "about": "Spits acid in a wide fan and calls Beetle Guards to do the rest.",
+    "stats": {
+      "health": 2100,
+      "healthPerLevel": 630,
+      "damage": 25,
+      "damagePerLevel": 5,
+      "speed": 6,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Acid Shot",
+        "text": "Six acid balls in a fan. Each leaves an acid pool for 15 seconds.",
+        "hits": [
+          {
+            "percent": 130,
+            "note": "per ball, 6 balls"
+          },
+          {
+            "percent": 26,
+            "note": "pool, twice a second"
+          }
+        ],
+        "cooldown": 10
+      },
+      {
+        "name": "Beetlejuice Spawn",
+        "text": "Flying beetles that follow you. They do no damage, but each stack of [[Beetle Juice]] takes 5% of your speed, attack speed and damage.",
+        "hits": [],
+        "cooldown": 20
+      },
+      {
+        "name": "Summon Beetles",
+        "text": "Calls 2 Beetle Guards.",
+        "hits": [],
+        "cooldown": 28
+      }
+    ],
+    "beat": [
+      "Stay at a distance. Up close, all six balls can hit you at once.",
+      "Shoot the flying beetles. They have 80 health and count as kills for your items.",
+      "Kill the Guards with area damage. If they come back too fast, ignore them and kill the Queen first.",
+      "Don't stand in the green pools."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Beetle",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "beetle-juice"
+    ],
+    "drop": "queens-gland",
+    "doubts": [],
+    "wiki": "Beetle Queen",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "clay-dunestrider",
+    "name": "Clay Dunestrider",
+    "title": "Ravenous Symbiont",
+    "kind": "boss",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "ClayBossBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "clay-dunestrider",
+    "about": "A walking pot of tar. At low health it grabs everything nearby and drinks it to heal.",
+    "stats": {
+      "health": 2100,
+      "healthPerLevel": 630,
+      "damage": 20,
+      "damagePerLevel": 4,
+      "speed": 9,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Recover",
+        "text": "Below 25% health it pulls in everyone within 50 m and heals for all damage it does. Within 10 m that is deadly.",
+        "hits": [
+          {
+            "percent": 3.33,
+            "note": "3 times a second"
+          },
+          {
+            "percent": 33.3,
+            "note": "6 times a second within 10 m"
+          }
+        ],
+        "cooldown": 60
+      },
+      {
+        "name": "Clay Pot Barrage",
+        "text": "Eleven pots, one after another, that cover you in [[Tar]].",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per pot, 11 pots"
+          }
+        ],
+        "cooldown": 10
+      },
+      {
+        "name": "Rolling Tar Balls",
+        "text": "Three balls roll after you and explode in an 8 m radius.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": "per ball, 3 balls"
+          }
+        ],
+        "cooldown": 20
+      }
+    ],
+    "beat": [
+      "Get more than 50 m away when it plants itself. That breaks the tendrils.",
+      "Kill the small monsters around it before it reaches 25% health. It heals from them too.",
+      "Bring it to just above 25%, wait for it to stand up for the tar balls, then use everything you have.",
+      "High ground stops most of the rolling balls."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "tar",
+      "armor-boost"
+    ],
+    "drop": "mired-urn",
+    "doubts": [],
+    "wiki": "Clay Dunestrider",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "grandparent",
+    "name": "Grandparent",
+    "title": "Aberrant Caretaker",
+    "kind": "boss",
+    "family": "Parent",
+    "expansion": "base",
+    "bodies": [
+      "GrandParentBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "grandparent",
+    "about": "Sits still and grows a second sun. Stay in its light and you burn to death.",
+    "stats": {
+      "health": 3625,
+      "healthPerLevel": 1088,
+      "damage": 26,
+      "damagePerLevel": 5.2,
+      "speed": 0,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Solar Flare",
+        "text": "Below 50% health it hangs a sun above itself for 14 seconds. Its light adds [[Overheat]] within 200 m, and then [[Burn]].",
+        "hits": [],
+        "cooldown": 30
+      },
+      {
+        "name": "Rock Throw",
+        "text": "A big rock that explodes in a 20 m radius and breaks into five small ones.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "big rock"
+          },
+          {
+            "percent": 30,
+            "note": "per small rock, 5 rocks"
+          }
+        ],
+        "cooldown": 2
+      },
+      {
+        "name": "Gravity Orb",
+        "text": "A slow orb that goes through walls and pulls you in from 20 m.",
+        "hits": [],
+        "cooldown": 10
+      }
+    ],
+    "beat": [
+      "Get into shadow when the sun appears. Cover must be between you and the sun up high, not the Grandparent.",
+      "Fight from far away. Rocks and orbs are easier to dodge and shelter is closer.",
+      "Hide well and the sun kills the other monsters for you. It hurts your drones too.",
+      "With two of them, kill one fully before you bring the other below half health.",
+      "Don't stand where it appears. It throws you across the map."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "overheat",
+      "burn"
+    ],
+    "drop": "planula",
+    "doubts": [],
+    "wiki": "Grandparent",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "Being thrown around by its arrival or its rocks can now kill you when you land. Stay back while it appears."
+      }
+    ]
+  },
+  {
+    "slug": "grovetender",
+    "name": "Grovetender",
+    "title": "Wisp Cultivator",
+    "kind": "boss",
+    "family": "Wisp",
+    "expansion": "base",
+    "bodies": [
+      "GravekeeperBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "grovetender",
+    "about": "Sends out a swarm of homing wisps and drags you in with chains.",
+    "stats": {
+      "health": 2800,
+      "healthPerLevel": 840,
+      "damage": 23,
+      "damagePerLevel": 4.6,
+      "speed": 10,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Disciple Swarm",
+        "text": "18 small wisps that follow you for up to 20 seconds. Each has 20 health.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per wisp, 18 wisps"
+          }
+        ],
+        "cooldown": 7
+      },
+      {
+        "name": "Scorched Chains",
+        "text": "Thirteen chains in a spread that pull you to it. Used below 90% health.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per chain"
+          }
+        ],
+        "cooldown": 1
+      }
+    ],
+    "beat": [
+      "Shoot the wisps or lead them into a wall. Area damage clears them all at once.",
+      "Break line of sight when it winds up the chains, which takes 2 seconds.",
+      "Stay within 15 m or behind cover. It only throws chains from 15 to 90 m.",
+      "The wisps find you even when you are invisible."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Wisp",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": "little-disciple",
+    "doubts": [],
+    "wiki": "Grovetender",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "imp-overlord",
+    "name": "Imp Overlord",
+    "title": "Lord of the Red Plane",
+    "kind": "boss",
+    "family": "Imp",
+    "expansion": "base",
+    "bodies": [
+      "ImpBossBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "imp-overlord",
+    "about": "Teleports on top of you and claws the ground. Its spikes make you bleed.",
+    "stats": {
+      "health": 2800,
+      "healthPerLevel": 840,
+      "damage": 16,
+      "damagePerLevel": 3.2,
+      "speed": 13,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Decimate",
+        "text": "Hits the ground around it for 3 seconds, within 12 m.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": "per hit, 5 hits"
+          }
+        ],
+        "cooldown": 1
+      },
+      {
+        "name": "Blink",
+        "text": "Disappears and lands on a red circle 2 seconds later, in a 14 m radius.",
+        "hits": [
+          {
+            "percent": 400,
+            "note": null
+          }
+        ],
+        "cooldown": 9
+      },
+      {
+        "name": "Void Spike",
+        "text": "A fan of six spikes that cause [[Bleed]]. Those that miss stay in the ground for 5 seconds.",
+        "hits": [
+          {
+            "percent": 30,
+            "note": "per spike, 6 spikes"
+          }
+        ],
+        "cooldown": 3
+      }
+    ],
+    "beat": [
+      "Leave the red circle. It shows up 2 seconds before he lands.",
+      "Stay out of 15 m. Within that range he always uses Decimate.",
+      "Don't run back over your own path. The ground there is full of spikes.",
+      "Fighting up close? Hug the top of its body, where the claws don't reach."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Imp",
+      "when": "after stage 4"
+    },
+    "effects": [
+      "bleed"
+    ],
+    "drop": "shatterspleen",
+    "doubts": [],
+    "wiki": "Imp Overlord",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "lynx-totem",
+    "name": "Lynx Totem",
+    "title": "N'kuhana's Faithful",
+    "kind": "boss",
+    "family": "Lynx",
+    "expansion": "hc",
+    "bodies": [
+      "TotemBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "lynx-totem",
+    "about": "A jumping stone tower. It raises spires that heal it and calls Lynx hunters, then sacrifices them.",
+    "stats": {
+      "health": 2500,
+      "healthPerLevel": 750,
+      "damage": 20,
+      "damagePerLevel": 4,
+      "speed": 4,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Ground Pound",
+        "text": "Jumps and slams a 15 m radius, sends out a shockwave, and raises up to 2 spires.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "slam"
+          },
+          {
+            "percent": 100,
+            "note": "shockwave"
+          },
+          {
+            "percent": 250,
+            "note": "spire coming up"
+          }
+        ],
+        "cooldown": 13
+      },
+      {
+        "name": "Summon",
+        "text": "Two orbs that burst in a 12 m radius and bring up to 3 Lynx each.",
+        "hits": [
+          {
+            "percent": 150,
+            "note": "burst"
+          }
+        ],
+        "cooldown": 22
+      },
+      {
+        "name": "Sacrifice Ally",
+        "text": "Kills one of its own within 32 m to make up to six soul traps around itself.",
+        "hits": [],
+        "cooldown": 13
+      }
+    ],
+    "beat": [
+      "Jump over the shockwave ring.",
+      "Destroy the spires. Each one heals everything within 10 m, about 7 to 9 seconds after it appears.",
+      "Leave the marks on the ground. Spires come up under you.",
+      "Kill the Lynx quickly. That also leaves it nothing to sacrifice.",
+      "Stun and freeze don't seem to work on it, so rely on damage."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Lynx",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "lynx-poison"
+    ],
+    "drop": "whispering-fragment",
+    "doubts": [
+      {
+        "question": "Can it be stunned or frozen?",
+        "why": "The wiki says it looks immune, based on the game's files. We haven't tested it."
+      }
+    ],
+    "wiki": "Lynx Totem",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "magma-worm",
+    "name": "Magma Worm",
+    "title": "Ancient Lava Swimmer",
+    "kind": "boss",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "MagmaWormBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "magma-worm",
+    "about": "Dives in and out of the ground and sets fire to whatever it touches.",
+    "stats": {
+      "health": 2400,
+      "healthPerLevel": 720,
+      "damage": 10,
+      "damagePerLevel": 2,
+      "speed": 20,
+      "armor": 15
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Contact",
+        "text": "Its head hits hard and [[Burn|burns]] you.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ]
+      },
+      {
+        "name": "Leaping stance",
+        "text": "For 14 seconds it jumps higher and throws five fireballs each time it goes through the ground.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per fireball, 5 fireballs"
+          }
+        ],
+        "cooldown": 30
+      }
+    ],
+    "beat": [
+      "Fight in the open. In caves you can't see where it comes out.",
+      "Ping it to follow it under the ground.",
+      "Keep moving to the side of its path, and shoot while it is in the air.",
+      "Get out of the fire before you try to heal. [[Burn]] stops your regeneration."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "burn"
+    ],
+    "drop": "molten-perforator",
+    "doubts": [],
+    "wiki": "Magma Worm",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "overloading-worm",
+    "name": "Overloading Worm",
+    "title": "The Reminder",
+    "kind": "boss",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "ElectricWormBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "overloading-worm",
+    "about": "The Magma Worm with five times the health and damage. The rarest normal boss, so you will only see it late in a run.",
+    "stats": {
+      "health": 12000,
+      "healthPerLevel": 3600,
+      "damage": 50,
+      "damagePerLevel": 10,
+      "speed": 20,
+      "armor": 15
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Contact",
+        "text": "Its head hits for a huge amount.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ]
+      },
+      {
+        "name": "Leaping stance",
+        "text": "For 14 seconds it throws electric orbs that explode twice.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per orb, 5 orbs"
+          }
+        ],
+        "cooldown": 30
+      }
+    ],
+    "beat": [
+      "Fight it from a distance and in the open. Lightning falls near it all the time.",
+      "Playing a melee survivor? Pick up long range items or equipment for the late game.",
+      "It isn't an elite, so items against elites don't work on it.",
+      "Ping it so you can see it under the ground."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": "charged-perforator",
+    "doubts": [],
+    "wiki": "Overloading Worm",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "scavenger",
+    "name": "Scavenger",
+    "title": "Item Hoarder",
+    "kind": "boss",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "ScavBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "scavenger",
+    "about": "A big bag of random items on legs. It uses everything it carries, and drops ten items for you.",
+    "stats": {
+      "health": 3800,
+      "healthPerLevel": 1140,
+      "damage": 4,
+      "damagePerLevel": 0.8,
+      "speed": 3,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Heavy Shotgun",
+        "text": "Three blasts of four shots, each exploding in a 6 m radius. Sets off its items twice as often.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "per shot, 12 shots"
+          }
+        ],
+        "cooldown": 6
+      },
+      {
+        "name": "Thqwibs",
+        "text": "Eight small bombs that explode in a 10 m radius and set off its on-kill items.",
+        "hits": [
+          {
+            "percent": 400,
+            "note": "per bomb, 8 bombs"
+          }
+        ],
+        "cooldown": 8
+      },
+      {
+        "name": "Scavenge Item",
+        "text": "Below 50% health it sits down and finds more items: 5 common, 2 uncommon or 1 legendary.",
+        "hits": [],
+        "cooldown": 19
+      }
+    ],
+    "beat": [
+      "Look at what it wears. Its items are visible on its body.",
+      "Stay more than 80 m away and it can't use its equipment or shoot you.",
+      "Kill it fast once it is below half health. Every time it sits down it gets stronger.",
+      "Fight it on flat ground. Items from its bag can fall off cliffs.",
+      "Only the first one on each stage drops a bag, so skip the others if they are dangerous."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "armor-boost"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Scavenger",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "shruum",
+    "name": "Shruum",
+    "title": "Fungal King",
+    "kind": "boss",
+    "family": null,
+    "expansion": "hc",
+    "bodies": [
+      "BigMushBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "shruum",
+    "about": "A giant mushroom that plants smaller ones, cages you in and bursts out of the ground.",
+    "stats": {
+      "health": 2800,
+      "healthPerLevel": 840,
+      "damage": 7,
+      "damagePerLevel": 1.4,
+      "speed": 6,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Proliferate",
+        "text": "Smashes with its head, pushes everyone within 25 m away and shoots mushrooms that grow into Mushlings.",
+        "hits": [
+          {
+            "percent": 500,
+            "note": "head"
+          },
+          {
+            "percent": 125,
+            "note": "mushroom"
+          }
+        ],
+        "cooldown": 7
+      },
+      {
+        "name": "Mycelium Cage",
+        "text": "Twelve mushroom walls come up in a ring around where you are going to be.",
+        "hits": [
+          {
+            "percent": 250,
+            "note": "per wall"
+          }
+        ],
+        "cooldown": 15
+      },
+      {
+        "name": "Regrowth",
+        "text": "Digs down, comes up under you, floats and lands in a 20 m radius.",
+        "hits": [
+          {
+            "percent": 450,
+            "note": "coming up"
+          },
+          {
+            "percent": 350,
+            "note": "landing"
+          }
+        ],
+        "cooldown": 20
+      }
+    ],
+    "beat": [
+      "Kill the Mushlings. After 14 seconds each one turns into a [[Mini Mushrum]].",
+      "Break one wall to leave the cage. A wall has only 120 health, at any level.",
+      "Leave the marker on the ground when it digs. It comes up after 2.5 seconds.",
+      "Don't touch its cap. That hurts about three times a second."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "lynx-poison"
+    ],
+    "drop": "mycelium-cap",
+    "doubts": [
+      {
+        "question": "Can it be stunned or frozen?",
+        "why": "The wiki says it looks immune, based on the game's files. We haven't tested it."
+      }
+    ],
+    "wiki": "Shruum",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "solus-amalgamator",
+    "name": "Solus Amalgamator",
+    "title": "Incomplete Prototype",
+    "kind": "boss",
+    "family": "Solus",
+    "expansion": "ac",
+    "bodies": [
+      "SolusAmalgamatorBody",
+      "SolusAmalgamatorThrusterBody",
+      "SolusAmalgamatorMissilePodBody",
+      "SolusAmalgamatorFlamethrowerCannonBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-amalgamator",
+    "about": "A machine made of other machines. It loses parts as you hurt it, and the parts keep fighting.",
+    "stats": {
+      "health": 3000,
+      "healthPerLevel": 900,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 7,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Flamethrower",
+        "text": "Burns for 4 seconds. Gone below 75% health.",
+        "hits": [
+          {
+            "percent": 60,
+            "note": "3 times a second"
+          }
+        ],
+        "cooldown": 7
+      },
+      {
+        "name": "Homing Orbs",
+        "text": "Four slow orbs with 75 health each. Gone below 50% health.",
+        "hits": [
+          {
+            "percent": 500,
+            "note": "per orb, 4 orbs"
+          }
+        ],
+        "cooldown": 15
+      },
+      {
+        "name": "Melee explosion",
+        "text": "Charges up and explodes around itself.",
+        "hits": [
+          {
+            "percent": 666,
+            "note": null
+          }
+        ],
+        "cooldown": 5
+      },
+      {
+        "name": "Groundstrike",
+        "text": "A circle on the ground that slows you, then explodes.",
+        "hits": [
+          {
+            "percent": 1000,
+            "note": null
+          }
+        ],
+        "cooldown": 10
+      }
+    ],
+    "beat": [
+      "Leave the ground circle at once. It is its strongest hit.",
+      "Shoot the purple orbs early. They count as kills for your items.",
+      "At 75%, 50% and 25% health parts break off: a flamethrower, two orb launchers, then four rammers. Kill those before you go on.",
+      "Stay out of close range. The explosion comes back every 5 seconds."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Solus",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "burn",
+      "slows"
+    ],
+    "drop": "functional-coupler",
+    "doubts": [
+      {
+        "question": "What are its attacks called?",
+        "why": "The game doesn't name them. These names are the wiki's."
+      }
+    ],
+    "wiki": "Solus Amalgamator",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "solus-control-unit",
+    "name": "Solus Control Unit",
+    "title": "Corrupted AI",
+    "kind": "boss",
+    "family": "Solus",
+    "expansion": "base",
+    "bodies": [
+      "RoboBallBossBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-control-unit",
+    "about": "A flying machine eye that fires fans of orbs and calls Solus Probes.",
+    "stats": {
+      "health": 2500,
+      "healthPerLevel": 750,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 7,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Charged Shot",
+        "text": "Six orbs in a fan, each exploding in a 6 m radius.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per orb, 6 orbs"
+          }
+        ],
+        "cooldown": 6
+      },
+      {
+        "name": "Charged Detonation",
+        "text": "A blue circle that slows you, then explodes after 3 seconds and throws you high up. Used below 25% health.",
+        "hits": [
+          {
+            "percent": 400,
+            "note": null
+          }
+        ],
+        "cooldown": 15
+      },
+      {
+        "name": "Probe Launch",
+        "text": "Calls 3 Solus Probes, if fewer are alive.",
+        "hits": [],
+        "cooldown": 45
+      }
+    ],
+    "beat": [
+      "Don't fight it up close. It turns quickly and several orbs will hit you at once.",
+      "Leave the blue circle right away. It slows you, so a movement skill helps.",
+      "Kill the Probes between its attacks.",
+      "It can never be [[Voidtouched]] by a Void Infestor, because it is a machine."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Solus",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "slows"
+    ],
+    "drop": "empathy-cores",
+    "doubts": [],
+    "wiki": "Solus Control Unit",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "Its blue circle throws you high up, and now the fall can kill you. Keep a jump or a movement skill for the landing."
+      }
+    ]
+  },
+  {
+    "slug": "stone-titan",
+    "name": "Stone Titan",
+    "title": "Crisis Vanguard",
+    "kind": "boss",
+    "family": "Golem",
+    "expansion": "base",
+    "bodies": [
+      "TitanBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "stone-titan",
+    "about": "A giant golem with a laser that burns you down in 3 seconds if you have no cover.",
+    "stats": {
+      "health": 2100,
+      "healthPerLevel": 630,
+      "damage": 40,
+      "damagePerLevel": 8,
+      "speed": 5,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Eye Laser",
+        "text": "Aims for 3 seconds, then burns for 3 seconds. It only fires if you are 20 to 80 m away.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "if all 24 ticks hit"
+          }
+        ],
+        "cooldown": 20
+      },
+      {
+        "name": "Stone Fist",
+        "text": "A fist breaks out of the ground under you and throws you into the air.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": null
+          }
+        ],
+        "cooldown": 10
+      },
+      {
+        "name": "Stone Construct",
+        "text": "A cluster of rocks above its head that fires homing shots for 25 seconds. Starts below 60% health.",
+        "hits": [
+          {
+            "percent": 30,
+            "note": "per shot, 13 shots"
+          }
+        ],
+        "cooldown": 40
+      }
+    ],
+    "beat": [
+      "Fight near a big rock or pillar and hide behind it when the thin red laser points at you.",
+      "No cover? Stand at its feet and circle it. It doesn't fire the laser at targets that close, and it has no melee attack.",
+      "Leave the ring on the ground at once. Fist first, laser second is how it kills people.",
+      "[[Repulsion Armor Plate]] takes a lot off the laser, because it hits 24 times."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Golem",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": "titanic-knurl",
+    "doubts": [],
+    "wiki": "Stone Titan",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "Its fist throws you high up, and now the fall can kill you. Keep a jump or a movement skill for the landing."
+      }
+    ]
+  },
+  {
+    "slug": "void-devastator",
+    "name": "Void Devastator",
+    "title": "Destroyer of Worlds",
+    "kind": "boss",
+    "family": "Void",
+    "expansion": "sotv",
+    "bodies": [
+      "VoidMegaCrabBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "void-devastator",
+    "about": "A giant void crab. It covers the ground in white bombs, then sets them all off with a black one.",
+    "stats": {
+      "health": 2800,
+      "healthPerLevel": 840,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 8,
+      "armor": 20
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 50,
+    "attacks": [
+      {
+        "name": "White Bombs",
+        "text": "Ten small orbs that stick to the ground and wait for up to 15 seconds.",
+        "hits": [
+          {
+            "percent": 80,
+            "note": "per orb, 10 orbs"
+          }
+        ],
+        "cooldown": 3
+      },
+      {
+        "name": "Black Bomb",
+        "text": "Flies to the white orbs and starts a chain of 12 m explosions.",
+        "hits": [
+          {
+            "percent": 600,
+            "note": "bomb"
+          },
+          {
+            "percent": 600,
+            "note": "per white orb it sets off"
+          }
+        ],
+        "cooldown": 4
+      },
+      {
+        "name": "Void Missiles",
+        "text": "Seven pairs of homing missiles. Used below 50% health.",
+        "hits": [
+          {
+            "percent": 30,
+            "note": "per missile, 14 missiles"
+          }
+        ],
+        "cooldown": 8
+      },
+      {
+        "name": "Implosion Cluster",
+        "text": "5 seconds after it dies, everything within 22.5 m dies. Five small orbs do the same where they land.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Get off ground with white orbs on it. The chain can kill you from full health.",
+      "Run far when it dies, and watch the five small orbs.",
+      "It is one of the few bosses you can freeze. Below 30% health that kills it.",
+      "[[Trophy Hunter's Tricorn]] is the most reliable way to get its [[Newly Hatched Zoea]]."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Void",
+      "when": "after stage 5"
+    },
+    "effects": [],
+    "drop": "newly-hatched-zoea",
+    "doubts": [
+      {
+        "question": "Does Eclipse make it faster?",
+        "why": "The wiki says void monsters skip the Eclipse speed and cooldown bonuses. It also says a Void family event puts them on the normal monster side by mistake, so those may still get the bonuses."
+      }
+    ],
+    "wiki": "Void Devastator",
+    "voidTeam": true,
+    "eclipse": []
+  },
+  {
+    "slug": "wandering-vagrant",
+    "name": "Wandering Vagrant",
+    "title": "Gentle Protector",
+    "kind": "boss",
+    "family": "Jellyfish",
+    "expansion": "base",
+    "bodies": [
+      "VagrantBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "wandering-vagrant",
+    "about": "A giant jellyfish. Below a quarter of its health it starts charging an explosion that kills almost anyone.",
+    "stats": {
+      "health": 2100,
+      "healthPerLevel": 630,
+      "damage": 6.5,
+      "damagePerLevel": 1.3,
+      "speed": 6,
+      "armor": 15
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Genesis Supernova",
+        "text": "Glows for 4 seconds, then explodes in an 80 m radius. Used below 25% health.",
+        "hits": [
+          {
+            "percent": 2000,
+            "note": null
+          }
+        ],
+        "cooldown": 15
+      },
+      {
+        "name": "Orb Volley",
+        "text": "Six fast orbs that explode in an 8 m radius.",
+        "hits": [
+          {
+            "percent": 400,
+            "note": "per orb, 6 orbs"
+          }
+        ],
+        "cooldown": 10
+      },
+      {
+        "name": "Homing Orb Bomb",
+        "text": "A slow, big orb that follows you. It has 75 health.",
+        "hits": [
+          {
+            "percent": 600,
+            "note": null
+          }
+        ],
+        "cooldown": 12
+      }
+    ],
+    "beat": [
+      "Know your cover before it reaches 25% health. Anything solid between you and it stops the Supernova completely.",
+      "Shoot the slow orb while it is still far from you.",
+      "Survivors who move well can stand on top of it. Neither orb attack reaches you there, but keep a skill ready to get away.",
+      "Save burst damage for the last quarter, to kill it during the 4 second charge."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Jellyfish",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": "genesis-loop",
+    "doubts": [],
+    "wiki": "Wandering Vagrant",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "xi-construct",
+    "name": "Xi Construct",
+    "title": "Defense System",
+    "kind": "boss",
+    "family": "Construct",
+    "expansion": "sotv",
+    "bodies": [
+      "MegaConstructBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "xi-construct",
+    "about": "A huge flying construct with four turrets on its corners and a beam that melts you.",
+    "stats": {
+      "health": 2800,
+      "healthPerLevel": 840,
+      "damage": 13,
+      "damagePerLevel": 2.6,
+      "speed": 60,
+      "armor": 15
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Xi Cannon",
+        "text": "A beam for 4 seconds that ends in an explosion with a 15 m radius.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "10 times a second"
+          },
+          {
+            "percent": 400,
+            "note": "explosion"
+          }
+        ],
+        "cooldown": 8
+      },
+      {
+        "name": "Xi Barrier",
+        "text": "Below 50% health it hides in a bubble for 10 seconds that blocks shots from outside.",
+        "hits": [],
+        "cooldown": 15
+      },
+      {
+        "name": "Tetra Alpha",
+        "text": "Carries four Alpha Constructs and replaces the ones you kill.",
+        "hits": [],
+        "cooldown": 4
+      }
+    ],
+    "beat": [
+      "Run sideways when its front opens. The beam barely turns.",
+      "Go inside the bubble. From in there you can hit it as normal.",
+      "Kill the corner turrets with on-kill items such as [[Gasoline]]. They keep coming back, so each one is a free trigger.",
+      "It flies away when you get within 30 m, so ranged damage makes this much shorter."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Construct",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": "defense-nucleus",
+    "doubts": [],
+    "wiki": "Xi Construct",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 7,
+        "text": "It hides in its bubble twice as often. Step inside the bubble to keep hitting it."
+      }
+    ]
+  },
+  {
+    "slug": "beetle-guard",
+    "name": "Beetle Guard",
+    "title": null,
+    "kind": "tough",
+    "family": "Beetle",
+    "expansion": "base",
+    "bodies": [
+      "BeetleGuardBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "beetle-guard",
+    "about": "Big, and much faster than it looks. Its slam can take half your health early in a run.",
+    "stats": {
+      "health": 480,
+      "healthPerLevel": 144,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 17,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 15,
+    "attacks": [
+      {
+        "name": "Ground Slam",
+        "text": "Raises both arms and slams the ground around it. Throws you into the air.",
+        "hits": [
+          {
+            "percent": 440,
+            "note": null
+          }
+        ],
+        "cooldown": 3
+      },
+      {
+        "name": "Sunder",
+        "text": "Sends a line of spikes along the ground, up to twice in a row, and pulls you towards it.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ],
+        "cooldown": 8
+      }
+    ],
+    "beat": [
+      "Never stand next to it. Walk out when it raises its arms.",
+      "Step sideways out of the spike line. It is too high for a normal jump.",
+      "Between 10 and 40 m it uses Sunder, so stay further away if you can.",
+      "Hits above 15% of its health stop both attacks."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Beetle",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Beetle Guard",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "Its slam throws you into the air, and now the fall can kill you. Keep a jump or a movement skill for the landing."
+      }
+    ]
+  },
+  {
+    "slug": "bighorn-bison",
+    "name": "Bighorn Bison",
+    "title": null,
+    "kind": "tough",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "BisonBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "bighorn-bison",
+    "about": "Lowers its head, then charges at you in a wide curve.",
+    "stats": {
+      "health": 480,
+      "healthPerLevel": 144,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 3,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 15,
+    "attacks": [
+      {
+        "name": "Charge",
+        "text": "Scrapes its hooves for 1.5 seconds, then runs for up to 4 seconds.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ],
+        "cooldown": 8
+      },
+      {
+        "name": "Headbutt",
+        "text": "Used within 7 m.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ],
+        "cooldown": 3
+      }
+    ],
+    "beat": [
+      "Sidestep or jump when you hear the cowbell. It can't turn sharply.",
+      "Stand in front of a wall. If it runs into one, it is stunned for 3 seconds.",
+      "Up close, circle to its back. It only hits forwards."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Bighorn Bison",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "brass-contraption",
+    "name": "Brass Contraption",
+    "title": null,
+    "kind": "tough",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "BellBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "brass-contraption",
+    "about": "A flying bell that throws three spiked balls. They are fast and hit very hard.",
+    "stats": {
+      "health": 300,
+      "healthPerLevel": 90,
+      "damage": 10,
+      "damagePerLevel": 2,
+      "speed": 10,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Spiked Multishot",
+        "text": "Rings, makes three spiked balls and throws them one after another.",
+        "hits": [
+          {
+            "percent": 500,
+            "note": "per ball, 3 balls"
+          }
+        ],
+        "cooldown": 5
+      }
+    ],
+    "beat": [
+      "Get behind cover when you hear it ring.",
+      "In the open, circle it clockwise. It throws from its right to its left, so the last two balls miss more easily.",
+      "Kill it before the balls appear. Stunning it later doesn't stop the throw.",
+      "Balls stuck in the ground are harmless."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Brass Contraption",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "clay-apothecary",
+    "name": "Clay Apothecary",
+    "title": null,
+    "kind": "tough",
+    "family": null,
+    "expansion": "sotv",
+    "bodies": [
+      "ClayGrenadierBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "clay-apothecary",
+    "about": "Covers you in tar at any range, and hits hardest up close.",
+    "stats": {
+      "health": 1050,
+      "healthPerLevel": 315,
+      "damage": 20,
+      "damagePerLevel": 4,
+      "speed": 5,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 15,
+    "attacks": [
+      {
+        "name": "Tar Slam and Mortar",
+        "text": "Slams the ground in a 15 m radius, and drops a mortar on you 1.5 seconds later. The slam costs it 5% of its own health.",
+        "hits": [
+          {
+            "percent": 150,
+            "note": "slam"
+          },
+          {
+            "percent": 400,
+            "note": "mortar"
+          }
+        ],
+        "cooldown": 8
+      },
+      {
+        "name": "Tar Fling",
+        "text": "Four balls of tar in a spread, up to three times.",
+        "hits": [
+          {
+            "percent": 150,
+            "note": "per ball, 4 balls"
+          }
+        ],
+        "cooldown": 6
+      }
+    ],
+    "beat": [
+      "Fight it from medium range. Up close all four balls hit you.",
+      "Leave the red circle on the ground. The mortar lands there.",
+      "Kill it before smaller monsters. [[Tar]] slows you and makes everything else hit."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "tar"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Clay Apothecary",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "clay-templar",
+    "name": "Clay Templar",
+    "title": null,
+    "kind": "tough",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "ClayBruiserBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "clay-templar",
+    "about": "Carries a minigun. It hits from very far away and doesn't stop until you hide.",
+    "stats": {
+      "health": 700,
+      "healthPerLevel": 210,
+      "damage": 16,
+      "damagePerLevel": 3.2,
+      "speed": 6,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 15,
+    "attacks": [
+      {
+        "name": "Rapid Fire",
+        "text": "Winds up for 1 second, then fires 20 weak bullets a second.",
+        "hits": [
+          {
+            "percent": 32.5,
+            "note": "per bullet, 20 a second"
+          }
+        ]
+      },
+      {
+        "name": "Tar Blast",
+        "text": "Pushes you away and covers you in [[Tar]], within 20 m.",
+        "hits": [],
+        "cooldown": 2
+      }
+    ],
+    "beat": [
+      "Break line of sight. It has to wind up again for a second.",
+      "Stun it. That stops the minigun and resets the wind-up.",
+      "[[Repulsion Armor Plate]] is great here, because it takes a fixed amount off every bullet.",
+      "Run around to its back. It turns slowly while firing."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "tar"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Clay Templar",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "elder-lemurian",
+    "name": "Elder Lemurian",
+    "title": null,
+    "kind": "tough",
+    "family": "Lemurian",
+    "expansion": "base",
+    "bodies": [
+      "LemurianBruiserBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "elder-lemurian",
+    "about": "A grown Lemurian with a flamethrower. Fast, strong, and a run ender when it is an elite.",
+    "stats": {
+      "health": 900,
+      "healthPerLevel": 270,
+      "damage": 16,
+      "damagePerLevel": 3.2,
+      "speed": 13,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 15,
+    "attacks": [
+      {
+        "name": "Fireball Volley",
+        "text": "Five fireballs in a fan, each exploding in a 6 m radius.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": "per fireball, 5 fireballs"
+          }
+        ],
+        "cooldown": 4
+      },
+      {
+        "name": "Fire Breath",
+        "text": "Breathes fire at its own feet for 1.3 seconds and [[Burn|burns]] you.",
+        "hits": [
+          {
+            "percent": 500,
+            "note": "if everything hits"
+          }
+        ],
+        "cooldown": 1
+      }
+    ],
+    "beat": [
+      "Stay out of close range. The flames are its deadliest attack.",
+      "Jump sideways over the fireballs, and stay away from walls.",
+      "The screen shakes when one appears near you. Find it before it finds you.",
+      "Hits above 15% of its health interrupt the flames."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Lemurian",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "burn"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Elder Lemurian",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "greater-wisp",
+    "name": "Greater Wisp",
+    "title": null,
+    "kind": "tough",
+    "family": "Wisp",
+    "expansion": "base",
+    "bodies": [
+      "GreaterWispBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "greater-wisp",
+    "about": "A big green wisp that fires two exploding fireballs at once.",
+    "stats": {
+      "health": 750,
+      "healthPerLevel": 225,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 7,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Greater Fireballs",
+        "text": "Charges for 2 seconds, then fires two fireballs that explode in a 7 m radius.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "per fireball, 2 fireballs"
+          }
+        ],
+        "cooldown": 3
+      }
+    ],
+    "beat": [
+      "Stun it while its hands glow. That cancels both fireballs.",
+      "Don't stand near a wall. The blast hits you even if the fireball misses.",
+      "It still fires in a random direction if it dies while charging, so don't relax too early."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Wisp",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Greater Wisp",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "gup",
+    "name": "Gup",
+    "title": null,
+    "kind": "tough",
+    "family": null,
+    "expansion": "sotv",
+    "bodies": [
+      "GupBody",
+      "GeepBody",
+      "GipBody"
+    ],
+    "aliases": [
+      "Geep",
+      "Gip"
+    ],
+    "art": true,
+    "icon": "gup",
+    "about": "A giant slime. It splits into two Geeps, and each Geep splits into two Gips.",
+    "stats": {
+      "health": 1000,
+      "healthPerLevel": 300,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 12,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [
+      {
+        "name": "Geep",
+        "stats": {
+          "health": 500,
+          "healthPerLevel": 150,
+          "damage": 6,
+          "damagePerLevel": 1.2,
+          "speed": 8,
+          "armor": 0
+        }
+      },
+      {
+        "name": "Gip",
+        "stats": {
+          "health": 250,
+          "healthPerLevel": 75,
+          "damage": 3,
+          "damagePerLevel": 0.6,
+          "speed": 5,
+          "armor": 0
+        }
+      }
+    ],
+    "stagger": 50,
+    "attacks": [
+      {
+        "name": "Spikes",
+        "text": "Spikes shoot out all around it, further than they look.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ],
+        "cooldown": 3
+      },
+      {
+        "name": "Mitosis",
+        "text": "A dead Gup becomes two Geeps with half its strength. A dead Geep becomes two Gips.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Keep far away. The hit area is a box, so it reaches further at the corners.",
+      "On-kill items such as [[Gasoline]] and [[Will-o'-the-wisp]] go off seven times on one Gup.",
+      "Kill the whole family for three times the gold of a single Gup.",
+      "Move at once if one appears next to you."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Gup",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Gup",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "halcyonite",
+    "name": "Halcyonite",
+    "title": null,
+    "kind": "tough",
+    "family": "Golem",
+    "expansion": "sots",
+    "bodies": [
+      "HalcyoniteBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "halcyonite",
+    "about": "A stone swordsman. Finishing a Halcyon Shrine always summons a [[Gilded]] one, and later it shows up on its own.",
+    "stats": {
+      "health": 900,
+      "healthPerLevel": 270,
+      "damage": 20,
+      "damagePerLevel": 4,
+      "speed": 6.6,
+      "armor": 10
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 15,
+    "attacks": [
+      {
+        "name": "Sword Swipe",
+        "text": "A wide cut, 20 m across.",
+        "hits": [
+          {
+            "percent": 150,
+            "note": null
+          }
+        ],
+        "cooldown": 3
+      },
+      {
+        "name": "Sword Thrust",
+        "text": "A quick stab that reaches 24 m and pushes you away.",
+        "hits": [
+          {
+            "percent": 150,
+            "note": null
+          }
+        ],
+        "cooldown": 5
+      },
+      {
+        "name": "Whirlwind",
+        "text": "Spins after you for 5 seconds.",
+        "hits": [
+          {
+            "percent": 90,
+            "note": "per second"
+          }
+        ],
+        "cooldown": 10
+      },
+      {
+        "name": "Triple Laser",
+        "text": "Three Golem lasers in a row, from 30 to 120 m away.",
+        "hits": [
+          {
+            "percent": 250,
+            "note": "per laser, 3 lasers"
+          }
+        ],
+        "cooldown": 10
+      }
+    ],
+    "beat": [
+      "Run it off a cliff. It chases you in a straight line and doesn't look where it goes.",
+      "Keep away for the full 5 seconds of Whirlwind. It still hurts after the spin seems over.",
+      "If the tip of its sword glows gold, the swipe is coming, not the spin.",
+      "Use cover against the three lasers."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Golem",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [
+      {
+        "question": "How much damage does each laser do?",
+        "why": "The wiki calls it an upgraded Stone Golem laser but gives no number. We show the Golem's 250%."
+      }
+    ],
+    "wiki": "Halcyonite",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "lunar-chimera-golem",
+    "name": "Lunar Chimera (Golem)",
+    "title": null,
+    "kind": "tough",
+    "family": "Lunar",
+    "expansion": "base",
+    "bodies": [
+      "LunarGolemBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "lunar-chimera-golem",
+    "about": "A walking cannon from the moon. It slides across the map to reach you.",
+    "stats": {
+      "health": 1615,
+      "healthPerLevel": 485,
+      "damage": 35,
+      "damagePerLevel": 7,
+      "speed": 8,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 50,
+    "attacks": [
+      {
+        "name": "Twinshot",
+        "text": "Charges for 3 seconds, then fires ten wavy balls that explode in an 8 m radius.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per ball, 10 balls"
+          }
+        ],
+        "cooldown": 3
+      }
+    ],
+    "beat": [
+      "Use the 3 second charge to get behind a wall.",
+      "In the open, run sideways and don't stop until all ten balls are fired.",
+      "Don't let it slide next to you. It is one of the fastest monsters when it sprints."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Lunar",
+      "when": "between stages 7 and 12"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Lunar Chimera (Golem)",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "lunar-chimera-wisp",
+    "name": "Lunar Chimera (Wisp)",
+    "title": null,
+    "kind": "tough",
+    "family": "Lunar",
+    "expansion": "base",
+    "bodies": [
+      "LunarWispBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "lunar-chimera-wisp",
+    "about": "A flying minigun. The most dangerous of the three Chimeras.",
+    "stats": {
+      "health": 850,
+      "healthPerLevel": 255,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 18,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Rapid Fire",
+        "text": "Spins up for 3.3 seconds, then fires accurate bullets for 4 seconds.",
+        "hits": [
+          {
+            "percent": 20,
+            "note": "per bullet, 20 a second"
+          }
+        ],
+        "cooldown": 20
+      },
+      {
+        "name": "Tracking Bomb",
+        "text": "A blue orb that follows you and explodes in a 6 m radius. You can shoot it down.",
+        "hits": [
+          {
+            "percent": 500,
+            "note": null
+          }
+        ],
+        "cooldown": 12
+      }
+    ],
+    "beat": [
+      "Kill it before anything else on [[Commencement]].",
+      "Hide when its guns start to spin. It then has to wait 20 seconds.",
+      "Shoot the blue orb while it is still far away. It explodes when destroyed.",
+      "Perfected ones [[Cripple]] you, which makes the bullets very hard to escape."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Lunar",
+      "when": "between stages 7 and 12"
+    },
+    "effects": [
+      "cripple"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Lunar Chimera (Wisp)",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "lynx-berserker",
+    "name": "Lynx Berserker",
+    "title": null,
+    "kind": "tough",
+    "family": "Lynx",
+    "expansion": "hc",
+    "bodies": [
+      "Lynx2Body"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "lynx-berserker",
+    "about": "Yowls, then leaps at you up to three times and slams down.",
+    "stats": {
+      "health": 290,
+      "healthPerLevel": 87,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 8.5,
+      "armor": 5
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 25,
+    "attacks": [
+      {
+        "name": "Two Swipes",
+        "text": "Cuts with one blade, then the other.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per cut, 2 cuts"
+          }
+        ],
+        "cooldown": 1
+      },
+      {
+        "name": "Frenzied Pound",
+        "text": "Leaps up to three times, then slams a 10 m radius and slows you by 50% for 5 seconds.",
+        "hits": [
+          {
+            "percent": 120,
+            "note": null
+          }
+        ],
+        "cooldown": 10
+      }
+    ],
+    "beat": [
+      "Run away from the landing spot when you hear the yowl.",
+      "Hit it in the air. While leaping, a hit above 10% of its health cancels the slam.",
+      "The slow is worse than the damage. Watch for Deadeyes and Assassins around it."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Lynx",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "slows"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Lynx Berserker",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "parent",
+    "name": "Parent",
+    "title": null,
+    "kind": "tough",
+    "family": "Parent",
+    "expansion": "base",
+    "bodies": [
+      "ParentBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "parent",
+    "about": "A glowing giant that teleports up to you and slams the ground.",
+    "stats": {
+      "health": 585,
+      "healthPerLevel": 176,
+      "damage": 16,
+      "damagePerLevel": 3.2,
+      "speed": 11,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Seismic Smash",
+        "text": "Slams both fists down in a 10 m radius. Weaker towards the edge.",
+        "hits": [
+          {
+            "percent": 400,
+            "note": null
+          }
+        ],
+        "cooldown": 2
+      },
+      {
+        "name": "Teleport",
+        "text": "Jumps up to 30 m closer once it has seen you.",
+        "hits": [],
+        "cooldown": 4
+      }
+    ],
+    "beat": [
+      "Move out of the 10 m circle as it raises its fists.",
+      "Expect it to teleport to you. Keep a movement skill ready instead of using it to run.",
+      "It has no ranged attack, so high ground helps."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Parent",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Parent",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "scorch-worm",
+    "name": "Scorch Worm",
+    "title": null,
+    "kind": "tough",
+    "family": null,
+    "expansion": "sots",
+    "bodies": [
+      "ScorchlingBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "scorch-worm",
+    "about": "A young lava worm. It can't be hurt underground, so you have to make it come up.",
+    "stats": {
+      "health": 425,
+      "healthPerLevel": 128,
+      "damage": 20,
+      "damagePerLevel": 4,
+      "speed": 16,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 15,
+    "attacks": [
+      {
+        "name": "Breach",
+        "text": "Bursts out of the ground in a 5 m radius, throws you up and stuns you for 1 second.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ]
+      },
+      {
+        "name": "Lava Bomb",
+        "text": "Lands 1 second later and leaves burning ground for 6.8 seconds.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": "impact"
+          },
+          {
+            "percent": 20,
+            "note": "burning ground, 4 times a second"
+          }
+        ],
+        "cooldown": 8
+      }
+    ],
+    "beat": [
+      "Walk past it to bait the Breach, then attack while it is above ground.",
+      "The fire on the ground stays longer than you can see it. Keep off that spot for 7 seconds.",
+      "Dodge for about 8 seconds and it comes up on its own.",
+      "Be quick with [[Overloading]] ones. Their shield comes back underground."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [
+      "burn"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Scorch Worm",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 3,
+        "text": "It throws you up when it bursts out, and now the fall can kill you. Keep a jump or a movement skill for the landing."
+      }
+    ]
+  },
+  {
+    "slug": "solus-invalidator",
+    "name": "Solus Invalidator",
+    "title": null,
+    "kind": "tough",
+    "family": "Solus",
+    "expansion": "ac",
+    "bodies": [
+      "DefectiveUnitBody",
+      "InvalidBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-invalidator",
+    "about": "Its hits barely hurt, but they switch off all your items for 2.5 seconds.",
+    "stats": {
+      "health": 400,
+      "healthPerLevel": 120,
+      "damage": 10,
+      "damagePerLevel": 2,
+      "speed": 10,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 35,
+    "attacks": [
+      {
+        "name": "Denial Projectile",
+        "text": "A purple orb aimed at where you are going. It marks a circle, then goes off.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": null
+          }
+        ],
+        "cooldown": 4
+      },
+      {
+        "name": "Detonate",
+        "text": "Slams the ground within 12 m if you come close.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": null
+          }
+        ],
+        "cooldown": 10
+      }
+    ],
+    "beat": [
+      "Change direction after it fires. It aims at least 1.5 seconds ahead of you.",
+      "Kill it before big enemies. Without items you lose your healing, your armor and even [[Dio's Best Friend]].",
+      "[[Tougher Times]], [[Safer Spaces]] and [[Ben's Raincoat]] can block it.",
+      "After its slam it stands still for 2.6 seconds."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Solus",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "inventory-disabled"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Solus Invalidator",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "solus-transporter",
+    "name": "Solus Transporter",
+    "title": null,
+    "kind": "tough",
+    "family": "Solus",
+    "expansion": "ac",
+    "bodies": [
+      "IronHaulerBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-transporter",
+    "about": "Drops a gravity well under your feet that slows you, then pulls you in and explodes.",
+    "stats": {
+      "health": 750,
+      "healthPerLevel": 225,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 10,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Gravity Well",
+        "text": "Slows you by 30% within 10 m, then implodes after 2 seconds in a 14 m radius.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ],
+        "cooldown": 12
+      }
+    ],
+    "beat": [
+      "Leave the circle as soon as it appears. You have 2 seconds.",
+      "Save a movement skill for it. Sprinting alone is slower inside.",
+      "Don't shoot through the well. It slows your projectiles to a crawl.",
+      "It mostly picks targets on the ground, so staying in the air helps."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Solus",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Solus Transporter",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "stone-golem",
+    "name": "Stone Golem",
+    "title": null,
+    "kind": "tough",
+    "family": "Golem",
+    "expansion": "base",
+    "bodies": [
+      "GolemBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "stone-golem",
+    "about": "Walks slowly, aims a red laser at you for 3 seconds and then fires it.",
+    "stats": {
+      "health": 480,
+      "healthPerLevel": 144,
+      "damage": 20,
+      "damagePerLevel": 4,
+      "speed": 6.6,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 30,
+    "attacks": [
+      {
+        "name": "Laser",
+        "text": "Tracks you for 3 seconds, then explodes where it hits, in a 4 m radius.",
+        "hits": [
+          {
+            "percent": 250,
+            "note": null
+          }
+        ],
+        "cooldown": 5
+      },
+      {
+        "name": "Seismic Slam",
+        "text": "Hits everything within 5.5 m, also behind it.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ],
+        "cooldown": 1
+      }
+    ],
+    "beat": [
+      "Step behind a rock or tree before the laser fires.",
+      "No cover? Dash sideways at the last moment.",
+      "Hit it hard while it charges. Damage above 30% of its health cancels the laser.",
+      "Keep more than 6 m away so the slam can't reach."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Golem",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Stone Golem",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "void-barnacle",
+    "name": "Void Barnacle",
+    "title": null,
+    "kind": "tough",
+    "family": "Void",
+    "expansion": "sotv",
+    "bodies": [
+      "VoidBarnacleBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "void-barnacle",
+    "about": "A turret that grows out of floors, walls and ceilings. It heals quickly if you leave it.",
+    "stats": {
+      "health": 225,
+      "healthPerLevel": 68,
+      "damage": 6,
+      "damagePerLevel": 1.2,
+      "speed": 0,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 50,
+    "attacks": [
+      {
+        "name": "Ink Shot",
+        "text": "A slow homing shot that explodes on impact or after 3 seconds. No cooldown.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "beat": [
+      "Kill it in one go. It regrows 7.5 health a second at level 1.",
+      "Put a wall between you. The shot is slow and can't turn around corners.",
+      "It never moves, so you can also just leave its range."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Void",
+      "when": "after stage 5"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [
+      {
+        "question": "Does Eclipse make it faster?",
+        "why": "The wiki says void monsters skip the Eclipse speed and cooldown bonuses. It also says a Void family event puts them on the normal monster side by mistake, so those may still get the bonuses."
+      }
+    ],
+    "wiki": "Void Barnacle",
+    "voidTeam": true,
+    "eclipse": []
+  },
+  {
+    "slug": "void-jailer",
+    "name": "Void Jailer",
+    "title": null,
+    "kind": "tough",
+    "family": "Void",
+    "expansion": "sotv",
+    "bodies": [
+      "VoidJailerBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "void-jailer",
+    "about": "Pulls you in from far away, locks you in place and shoots you point blank.",
+    "stats": {
+      "health": 2200,
+      "healthPerLevel": 660,
+      "damage": 14,
+      "damagePerLevel": 2.8,
+      "speed": 7,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 15,
+    "attacks": [
+      {
+        "name": "Void Darts",
+        "text": "Twelve darts in one burst, and each slows you.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": "per dart, 12 darts"
+          }
+        ],
+        "cooldown": 4
+      },
+      {
+        "name": "Nullifying Pull",
+        "text": "Reaches 80 m, drags you to it and holds you for 2 seconds.",
+        "hits": [
+          {
+            "percent": 30,
+            "note": null
+          }
+        ],
+        "cooldown": 10
+      },
+      {
+        "name": "Seeking Implosion",
+        "text": "When it dies, a black hole slowly follows you for 5 seconds, then kills everything within 6 m.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Break line of sight when purple particles stream into its arm.",
+      "Stun it when you get pulled. Hits above 15% of its health stop the darts.",
+      "After the kill, just sprint away. The black hole is slower than you.",
+      "You can still use skills while held, so attack."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Void",
+      "when": "after stage 5"
+    },
+    "effects": [
+      "nullified"
+    ],
+    "drop": null,
+    "doubts": [
+      {
+        "question": "Does Eclipse make it faster?",
+        "why": "The wiki says void monsters skip the Eclipse speed and cooldown bonuses. It also says a Void family event puts them on the normal monster side by mistake, so those may still get the bonuses."
+      }
+    ],
+    "wiki": "Void Jailer",
+    "voidTeam": true,
+    "eclipse": []
+  },
+  {
+    "slug": "void-reaver",
+    "name": "Void Reaver",
+    "title": null,
+    "kind": "tough",
+    "family": "Void",
+    "expansion": "base",
+    "bodies": [
+      "NullifierBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "void-reaver",
+    "about": "Its attacks are weak. Its death is not: it implodes and instantly kills everything close.",
+    "stats": {
+      "health": 1900,
+      "healthPerLevel": 570,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 6,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Void Artillery",
+        "text": "Drops a row of bombs near you. Three hits lock you in place.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per bomb"
+          }
+        ]
+      },
+      {
+        "name": "Implosion",
+        "text": "3 seconds after it dies, everything inside the sphere dies. Armor and blocks don't help.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Run as soon as it dies. You have 3 seconds.",
+      "Never finish it while you are locked in place or cornered.",
+      "Use it: lure bosses and other Reavers into the sphere. It kills them too.",
+      "Keep drones away. They also get destroyed."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Void",
+      "when": "after stage 5"
+    },
+    "effects": [
+      "nullified"
+    ],
+    "drop": null,
+    "doubts": [
+      {
+        "question": "Does Eclipse make it faster?",
+        "why": "The wiki says void monsters skip the Eclipse speed and cooldown bonuses. It also says a Void family event puts them on the normal monster side by mistake, so those may still get the bonuses."
+      }
+    ],
+    "wiki": "Void Reaver",
+    "voidTeam": true,
+    "eclipse": []
+  },
+  {
+    "slug": "alloy-vulture",
+    "name": "Alloy Vulture",
+    "title": null,
+    "kind": "common",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "VultureBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "alloy-vulture",
+    "about": "Starts on the ground, then flies up and fires blades of wind from a distance.",
+    "stats": {
+      "health": 140,
+      "healthPerLevel": 42,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 3,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Wind Blade",
+        "text": "A sharp, flat blade that flies straight.",
+        "hits": [
+          {
+            "percent": 230,
+            "note": null
+          }
+        ],
+        "cooldown": 1
+      },
+      {
+        "name": "Fly and land",
+        "text": "Takes off when you are far away and lands when you are close.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Stun it in the air and it falls to the ground.",
+      "Get within 22 m and it will try to land, which makes it an easy target.",
+      "Strafe. The blade can't turn."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Alloy Vulture",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "alpha-construct",
+    "name": "Alpha Construct",
+    "title": null,
+    "kind": "common",
+    "family": "Construct",
+    "expansion": "sotv",
+    "bodies": [
+      "MinorConstructBody",
+      "MinorConstructAttachableBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "alpha-construct",
+    "about": "A small turret that pops out of floors, walls and ceilings and never moves.",
+    "stats": {
+      "health": 100,
+      "healthPerLevel": 30,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 0,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 50,
+    "attacks": [
+      {
+        "name": "Construct Beam",
+        "text": "Charges for 1 second, then fires a fast shot that bounces off walls. No cooldown.",
+        "hits": [
+          {
+            "percent": 150,
+            "note": null
+          }
+        ]
+      },
+      {
+        "name": "Defensive State",
+        "text": "Closes into a ball with a lot of extra armor while nothing is near. Missiles and other homing items ignore it.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Walk out of its sight or more than 75 m away. It can't follow.",
+      "Leave far ones alive if you're struggling. They take up room, so fewer other monsters appear.",
+      "Look up and behind you. They often come out in groups, on walls and ceilings."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Construct",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "armor-boost"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Alpha Construct",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "beetle",
+    "name": "Beetle",
+    "title": null,
+    "kind": "common",
+    "family": "Beetle",
+    "expansion": "base",
+    "bodies": [
+      "BeetleBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "beetle",
+    "about": "The weakest thing on the planet. It digs out of the ground in groups and walks straight at you.",
+    "stats": {
+      "health": 80,
+      "healthPerLevel": 24,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 6,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 20,
+    "attacks": [
+      {
+        "name": "Headbutt",
+        "text": "Hits what is right in front of it, within 2 m.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "beat": [
+      "Jump over it. The headbutt can't reach you in the air.",
+      "Kill it last. Anything that shoots is more dangerous.",
+      "Use groups of them to set off on-kill items such as [[Will-o'-the-wisp]] and [[Gasoline]]."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Beetle",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Beetle",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "blind-pest",
+    "name": "Blind Pest",
+    "title": null,
+    "kind": "common",
+    "family": null,
+    "expansion": "sotv",
+    "bodies": [
+      "FlyingVerminBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "blind-pest",
+    "about": "A flying ball of fur that spits fast acid from up to 70 m away.",
+    "stats": {
+      "health": 80,
+      "healthPerLevel": 24,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 6,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Spit",
+        "text": "A very fast glob of acid, fired every few seconds.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": null
+          }
+        ],
+        "cooldown": 1
+      }
+    ],
+    "beat": [
+      "Keep moving sideways. The spit is fast but goes straight.",
+      "Kill it before walking monsters. Its damage grows quickly and it stays out of reach.",
+      "It has little health, so items that find targets by themselves, such as [[AtG Missile Mk. 1]], deal with it well."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Blind Pest",
+    "voidTeam": false,
+    "eclipse": [
+      {
+        "level": 7,
+        "text": "Hardly changes, because its spit takes 2 seconds to finish anyway."
+      }
+    ]
+  },
+  {
+    "slug": "blind-vermin",
+    "name": "Blind Vermin",
+    "title": null,
+    "kind": "common",
+    "family": null,
+    "expansion": "sotv",
+    "bodies": [
+      "VerminBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "blind-vermin",
+    "about": "Runs at you faster than most survivors can sprint, and bites.",
+    "stats": {
+      "health": 90,
+      "healthPerLevel": 27,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 13,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 20,
+    "attacks": [
+      {
+        "name": "Blind Chomp",
+        "text": "A quick bite with a small lunge. No cooldown.",
+        "hits": [
+          {
+            "percent": 150,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "beat": [
+      "Don't try to outrun it. Turn around and kill it.",
+      "It turns badly, so a sharp sidestep makes it run past you.",
+      "Blazing ones leave fire behind them. Don't let them circle you."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Blind Vermin",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "child",
+    "name": "Child",
+    "title": null,
+    "kind": "common",
+    "family": null,
+    "expansion": "sots",
+    "bodies": [
+      "ChildBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "child",
+    "about": "Keeps its distance, throws a slow homing ball of light and teleports away when you hit it.",
+    "stats": {
+      "health": 150,
+      "healthPerLevel": 45,
+      "damage": 14,
+      "damagePerLevel": 2.8,
+      "speed": 8.5,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Tracking Spark",
+        "text": "Follows you slowly for about 4 seconds, then explodes in a 5 m radius. You can't shoot it down.",
+        "hits": [
+          {
+            "percent": 600,
+            "note": null
+          }
+        ],
+        "cooldown": 4
+      },
+      {
+        "name": "Teleport",
+        "text": "Jumps 25 to 37 m away when hit, at most once every 20 seconds. It can't be hurt for 1.5 seconds.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Sprint. The spark is slow and gives up after about 4 seconds.",
+      "Look for its new spot right after it teleports. It lands at the perfect range to fire.",
+      "Big hits are best, because the first small hit makes it teleport."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Child",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "hermit-crab",
+    "name": "Hermit Crab",
+    "title": null,
+    "kind": "common",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "HermitCrabBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "hermit-crab",
+    "about": "Digs in far away and drops mortars on you for as long as you leave it alone.",
+    "stats": {
+      "health": 100,
+      "healthPerLevel": 30,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 10,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 50,
+    "attacks": [
+      {
+        "name": "Mortar Volley",
+        "text": "Lands 4 seconds after it is fired, in a 7 m radius. It can't land closer than 25 m to the crab.",
+        "hits": [
+          {
+            "percent": 400,
+            "note": null
+          }
+        ],
+        "cooldown": 3
+      }
+    ],
+    "beat": [
+      "Keep walking. The mortar aims at where you were, so it nearly always misses a moving target.",
+      "Don't walk back over the same spot while shells are in the air.",
+      "Go and kill it when you hear mortars. One is harmless, a group is not.",
+      "Within 25 m it can't hit you at all."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Hermit Crab",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "imp",
+    "name": "Imp",
+    "title": null,
+    "kind": "common",
+    "family": "Imp",
+    "expansion": "base",
+    "bodies": [
+      "ImpBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "imp",
+    "about": "Teleports up to you in short jumps and slashes twice.",
+    "stats": {
+      "health": 140,
+      "healthPerLevel": 42,
+      "damage": 10,
+      "damagePerLevel": 2,
+      "speed": 10,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 35,
+    "attacks": [
+      {
+        "name": "Abyssal Slash",
+        "text": "Two slashes that both cause [[Bleed]].",
+        "hits": [
+          {
+            "percent": 150,
+            "note": "per slash, 2 slashes"
+          }
+        ],
+        "cooldown": 1
+      },
+      {
+        "name": "Abyssal Blink",
+        "text": "Teleports about 9 m, often in a zigzag. Up to three times in a row.",
+        "hits": [],
+        "cooldown": 5
+      }
+    ],
+    "beat": [
+      "Back away when it appears. Both slashes only reach what is in front of it.",
+      "Save an area attack for when it lands next to you.",
+      "Bleed hurts more than the slashes, so don't let several hit you at once."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Imp",
+      "when": "after stage 4"
+    },
+    "effects": [
+      "bleed"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Imp",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "jellyfish",
+    "name": "Jellyfish",
+    "title": null,
+    "kind": "common",
+    "family": "Jellyfish",
+    "expansion": "base",
+    "bodies": [
+      "JellyfishBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "jellyfish",
+    "about": "Floats towards you and blows itself up. The blast is one of the strongest hits of any common monster.",
+    "stats": {
+      "health": 60,
+      "healthPerLevel": 18,
+      "damage": 5,
+      "damagePerLevel": 1,
+      "speed": 10,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 20,
+    "attacks": [
+      {
+        "name": "Self-Detonation",
+        "text": "Glows for 1 second, then explodes in a 10 m radius. Strongest in the middle.",
+        "hits": [
+          {
+            "percent": 1200,
+            "note": null
+          }
+        ]
+      }
+    ],
+    "beat": [
+      "Shoot it before it reaches you. It has very little health.",
+      "When it glows, run out of the 10 m circle. It keeps drifting the way it was going.",
+      "A hit for more than 20% of its health stops the explosion.",
+      "It gives no gold if it explodes, so killing it early pays too."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Jellyfish",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Jellyfish",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "larva",
+    "name": "Larva",
+    "title": null,
+    "kind": "common",
+    "family": null,
+    "expansion": "sotv",
+    "bodies": [
+      "AcidLarvaBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "larva",
+    "about": "Tiny, but it jumps on you in groups and splashes acid. Each jump costs it half its health.",
+    "stats": {
+      "health": 45,
+      "healthPerLevel": 14,
+      "damage": 11,
+      "damagePerLevel": 2.2,
+      "speed": 1.5,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 50,
+    "attacks": [
+      {
+        "name": "Larval Leap",
+        "text": "A high, steered jump that ends in a 7 m splash.",
+        "hits": [
+          {
+            "percent": 320,
+            "note": null
+          }
+        ],
+        "cooldown": 5
+      }
+    ],
+    "beat": [
+      "Any hit in the air stops the jump, because it has so little health.",
+      "Move away from where it is going to land. The splash is just as strong at the edge.",
+      "It dies after two jumps, so dodging works too."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Larva",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Larva",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "lemurian",
+    "name": "Lemurian",
+    "title": null,
+    "kind": "common",
+    "family": "Lemurian",
+    "expansion": "base",
+    "bodies": [
+      "LemurianBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "lemurian",
+    "about": "A lizard that spits fireballs from far away and bites up close.",
+    "stats": {
+      "health": 80,
+      "healthPerLevel": 24,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 7,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 15,
+    "attacks": [
+      {
+        "name": "Fireball",
+        "text": "Charges for a moment, then shoots one fireball in a straight line.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": null
+          }
+        ]
+      },
+      {
+        "name": "Bite",
+        "text": "Used when you stand next to it.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": null
+          }
+        ],
+        "cooldown": 1
+      }
+    ],
+    "beat": [
+      "Sprint sideways. The fireball flies straight and is slow enough to miss you.",
+      "Keep your distance. The bite hurts twice as much as the fireball."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Lemurian",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Lemurian",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "lesser-wisp",
+    "name": "Lesser Wisp",
+    "title": null,
+    "kind": "common",
+    "family": "Wisp",
+    "expansion": "base",
+    "bodies": [
+      "WispBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "lesser-wisp",
+    "about": "A floating mask with very little health. Its shots land the moment they are fired, from any distance.",
+    "stats": {
+      "health": 35,
+      "healthPerLevel": 10,
+      "damage": 3.5,
+      "damagePerLevel": 0.7,
+      "speed": 6,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 10,
+    "attacks": [
+      {
+        "name": "Lesser Fireballs",
+        "text": "Aims for 1.6 seconds, then fires three shots at once.",
+        "hits": [
+          {
+            "percent": 150,
+            "note": "per shot, 3 shots"
+          }
+        ],
+        "cooldown": 4
+      }
+    ],
+    "beat": [
+      "Shoot it first. Almost any hit kills or interrupts it.",
+      "You can't outrun the shots, so break line of sight while it aims.",
+      "The shots get weaker with distance."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Wisp",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Lesser Wisp",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "lunar-chimera-exploder",
+    "name": "Lunar Chimera (Exploder)",
+    "title": null,
+    "kind": "common",
+    "family": "Lunar",
+    "expansion": "base",
+    "bodies": [
+      "LunarExploderBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "lunar-chimera-exploder",
+    "about": "A ball that rolls at you, fires three quick shots and leaves blue fire where it dies.",
+    "stats": {
+      "health": 180,
+      "healthPerLevel": 54,
+      "damage": 11,
+      "damagePerLevel": 2.2,
+      "speed": 8,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 50,
+    "attacks": [
+      {
+        "name": "Multishot",
+        "text": "Up to three fast shots that explode on impact.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "per shot, 3 shots"
+          }
+        ],
+        "cooldown": 1
+      },
+      {
+        "name": "Lunar Blaze",
+        "text": "When it dies, a burning blue circle stays for 7 seconds.",
+        "hits": [
+          {
+            "percent": 120,
+            "note": "5 times a second"
+          }
+        ]
+      }
+    ],
+    "beat": [
+      "Kill it from range, then stay out of the blue circle. The fire hurts much more than its shots.",
+      "In close fights, step back right after the kill.",
+      "Don't fight it in the spot you need to stand in, such as a pillar's circle."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Lunar",
+      "when": "between stages 7 and 12"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Lunar Chimera (Exploder)",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "lynx-assassin",
+    "name": "Lynx Assassin",
+    "title": null,
+    "kind": "common",
+    "family": "Lynx",
+    "expansion": "hc",
+    "bodies": [
+      "LynxAmbusherBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "lynx-assassin",
+    "about": "Turns invisible, sneaks up and stabs with a poisoned spear.",
+    "stats": {
+      "health": 150,
+      "healthPerLevel": 45,
+      "damage": 14,
+      "damagePerLevel": 2.8,
+      "speed": 10,
+      "armor": 10
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 10,
+    "attacks": [
+      {
+        "name": "Spear Strike",
+        "text": "Hops and dashes at you from up to 12 m away, or stabs on the spot. The hit adds [[Lynx Poison]].",
+        "hits": [
+          {
+            "percent": 160,
+            "note": "thrust"
+          },
+          {
+            "percent": 90,
+            "note": "poison, over 1.8 seconds"
+          }
+        ],
+        "cooldown": 6
+      },
+      {
+        "name": "Hunter Cloak",
+        "text": "Turns invisible until it attacks.",
+        "hits": [],
+        "cooldown": 3
+      }
+    ],
+    "beat": [
+      "Listen for footsteps. The cloak ends the moment it starts to attack, so you always get a short warning.",
+      "Kill it at low health first. The poison stacks and can finish you off.",
+      "Any hit above 10% of its health stops the stab."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Lynx",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "cloak",
+      "lynx-poison"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Lynx Assassin",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "lynx-deadeye",
+    "name": "Lynx Deadeye",
+    "title": null,
+    "kind": "common",
+    "family": "Lynx",
+    "expansion": "hc",
+    "bodies": [
+      "LynxArcherBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "lynx-deadeye",
+    "about": "An archer that hops up and shoots three arrows in a fan.",
+    "stats": {
+      "health": 120,
+      "healthPerLevel": 36,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 12,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 10,
+    "attacks": [
+      {
+        "name": "Poison Arrow",
+        "text": "Three arrows in an arc, fired from within 32 m. Despite the name they aren't poisoned.",
+        "hits": [
+          {
+            "percent": 80,
+            "note": "per arrow, 3 arrows"
+          }
+        ],
+        "cooldown": 3
+      }
+    ],
+    "beat": [
+      "Move sideways when it hops. The hop is the warning.",
+      "Run at it. It only flees from you three times, then stands its ground.",
+      "Any hit above 10% of its health stops the shot."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Lynx",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Lynx Deadeye",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "mini-mushrum",
+    "name": "Mini Mushrum",
+    "title": null,
+    "kind": "common",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "MiniMushroomBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "mini-mushrum",
+    "about": "Slow and harmless-looking. It lobs spore bombs that leave burning ground, and heals everything around it.",
+    "stats": {
+      "health": 290,
+      "healthPerLevel": 87,
+      "damage": 16,
+      "damagePerLevel": 3.2,
+      "speed": 2,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 50,
+    "attacks": [
+      {
+        "name": "Spore Bomb",
+        "text": "Explodes in a 5 m radius and leaves a burning, slowing patch for 7 seconds.",
+        "hits": [
+          {
+            "percent": 300,
+            "note": "explosion"
+          },
+          {
+            "percent": 40,
+            "note": "burning ground, 5 times a second"
+          }
+        ],
+        "cooldown": 10
+      },
+      {
+        "name": "Ingrain",
+        "text": "Plants itself and heals all monsters within 7 m by 2.5% health every half second.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Get off the burning ground right away. Standing in it hurts far more than the bomb.",
+      "Finish it once you start. It heals itself and its friends if you leave it.",
+      "A [[Glacial]] one slows you twice, so keep away from its patches."
+    ],
+    "where": null,
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Mini Mushrum",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "solus-distributor",
+    "name": "Solus Distributor",
+    "title": null,
+    "kind": "common",
+    "family": "Solus",
+    "expansion": "ac",
+    "bodies": [
+      "MinePodBody",
+      "SolusMineBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-distributor",
+    "about": "Doesn't attack by itself. It opens up and lets out mines that chase you.",
+    "stats": {
+      "health": 260,
+      "healthPerLevel": 78,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 0,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Dispense Mines",
+        "text": "Releases 2 Solus Mines, up to 6 at once. A mine explodes 0.7 seconds after it gets within 4 m of you.",
+        "hits": [
+          {
+            "percent": 250,
+            "note": "per mine"
+          }
+        ],
+        "cooldown": 11
+      },
+      {
+        "name": "Teleport",
+        "text": "Jumps 10 to 40 m away.",
+        "hits": [],
+        "cooldown": 12
+      }
+    ],
+    "beat": [
+      "Kill the Distributor, or the mines never stop.",
+      "Shoot the mines. They have only 20 health at level 1.",
+      "Stay out of a mine's 9 m blast while it pulses.",
+      "Mines set off [[Accelerant]], so clean off Scorcher grease first."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Solus",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Solus Distributor",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "solus-extractor",
+    "name": "Solus Extractor",
+    "title": null,
+    "kind": "common",
+    "family": "Solus",
+    "expansion": "ac",
+    "bodies": [
+      "ExtractorUnitBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-extractor",
+    "about": "Steals a whole stack of one of your items and uses it against you.",
+    "stats": {
+      "health": 250,
+      "healthPerLevel": 75,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 11.2,
+      "armor": 10
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 30,
+    "attacks": [
+      {
+        "name": "Extract",
+        "text": "Charges for 2.5 seconds, then lunges a short way. A hit steals one random item stack.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": null
+          }
+        ],
+        "cooldown": 6
+      },
+      {
+        "name": "Duplicate",
+        "text": "Copies the stolen item every 20 seconds, up to 5 times, and shares it with monsters within 20 m.",
+        "hits": []
+      }
+    ],
+    "beat": [
+      "Kill it before you leave the stage. You only get the item back when it dies.",
+      "Its prongs move half a second before the lunge. Step aside then.",
+      "If it has robbed you, waiting can pay: the copies it made drop as temporary items when it dies.",
+      "Kill it far from other monsters, because they share the stolen item."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Solus",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Solus Extractor",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "solus-prospector",
+    "name": "Solus Prospector",
+    "title": null,
+    "kind": "common",
+    "family": "Solus",
+    "expansion": "ac",
+    "bodies": [
+      "WorkerUnitBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-prospector",
+    "about": "A drill with an eye. It shows its path with a laser, then charges along it.",
+    "stats": {
+      "health": 160,
+      "healthPerLevel": 48,
+      "damage": 10,
+      "damagePerLevel": 2,
+      "speed": 11.5,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Drill Dash",
+        "text": "Winds up for 2 seconds, then dashes for 1 second and hits several times on the way.",
+        "hits": [
+          {
+            "percent": 200,
+            "note": "per hit, about 3 hits"
+          }
+        ],
+        "cooldown": 4
+      }
+    ],
+    "beat": [
+      "Step off the laser line before it charges.",
+      "Stay within 8 m. It is too close to charge there and just backs off.",
+      "It backs away without looking, so you can push it over a cliff."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Solus",
+      "when": "after stage 1"
+    },
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Solus Prospector",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "solus-scorcher",
+    "name": "Solus Scorcher",
+    "title": null,
+    "kind": "common",
+    "family": "Solus",
+    "expansion": "ac",
+    "bodies": [
+      "TankerBody",
+      "TankerAccelerantPuddleBodyProjectile"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-scorcher",
+    "about": "Throws grease on the floor, then sets it and you on fire.",
+    "stats": {
+      "health": 175,
+      "healthPerLevel": 53,
+      "damage": 12,
+      "damagePerLevel": 2.4,
+      "speed": 15,
+      "armor": 10
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 10,
+    "attacks": [
+      {
+        "name": "Ignite",
+        "text": "A flamethrower that reaches 20 m for 1.5 seconds. Every hit [[Burn|burns]].",
+        "hits": [
+          {
+            "percent": 20,
+            "note": "3 times a second"
+          }
+        ],
+        "cooldown": 6
+      },
+      {
+        "name": "Grease Puddle",
+        "text": "Slows you and covers you in [[Accelerant]] for 10 seconds. Any fire makes the puddle explode in a 12 m radius.",
+        "hits": [],
+        "cooldown": 5
+      }
+    ],
+    "beat": [
+      "Stay more than 20 m away and the flames can't reach you.",
+      "Jump over the grease. Fire on greased targets explodes.",
+      "Turn it around: light the puddle while monsters stand in it. The explosion hurts everyone.",
+      "A hit for more than 10% of its health interrupts it."
+    ],
+    "where": null,
+    "familyEvent": {
+      "name": "Solus",
+      "when": "after stage 1"
+    },
+    "effects": [
+      "accelerant",
+      "burn"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Solus Scorcher",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "malachite-urchin",
+    "name": "Malachite Urchin",
+    "title": null,
+    "kind": "summoned",
+    "family": null,
+    "expansion": "base",
+    "bodies": [
+      "UrchinTurretBody"
+    ],
+    "aliases": [],
+    "art": false,
+    "icon": "malachite-urchin",
+    "about": "A spiky turret that grows where a [[Malachite]] elite died.",
+    "stats": {
+      "health": 250,
+      "healthPerLevel": 75,
+      "damage": 18,
+      "damagePerLevel": 3.6,
+      "speed": 0,
+      "armor": 100
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Malachite Minigun",
+        "text": "A stream of homing needles, four a second.",
+        "hits": [
+          {
+            "percent": 25,
+            "note": "per needle, 4 a second"
+          }
+        ]
+      }
+    ],
+    "beat": [
+      "Walk away. It can't move and dies on its own within 20 seconds.",
+      "Don't waste time shooting it. It has 100 armor, which halves your damage."
+    ],
+    "where": "Wherever you kill a [[Malachite]] elite.",
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Malachite Urchin",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "mimic",
+    "name": "Mimic",
+    "title": null,
+    "kind": "summoned",
+    "family": null,
+    "expansion": "hc",
+    "bodies": [
+      "MimicBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "mimic",
+    "about": "Looks like a small chest. Open it and it swallows you and steals your items.",
+    "stats": {
+      "health": 1000,
+      "healthPerLevel": 300,
+      "damage": 20,
+      "damagePerLevel": 4,
+      "speed": 15,
+      "armor": 10
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": 20,
+    "attacks": [
+      {
+        "name": "Devour",
+        "text": "Swallows you. Every second you lose 5% of your maximum health and one item, until you break free.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": "bite"
+          }
+        ],
+        "cooldown": 5
+      },
+      {
+        "name": "Lick",
+        "text": "A tongue lash that slows you by 50% for 2 seconds.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": null
+          }
+        ],
+        "cooldown": 3
+      }
+    ],
+    "beat": [
+      "Look at the chest before you open it. A Mimic has no light on top, and its green front light sometimes moves like an eye.",
+      "When swallowed, mash jump, movement and skill keys. Every press hurts it.",
+      "It lets go after losing 30% of its health, then hides somewhere else as a chest. Find it again to get your items back.",
+      "All stolen items come back when it dies."
+    ],
+    "where": "Hidden among the chests. [[Hex of Mimicry]] brings them into your run.",
+    "familyEvent": null,
+    "effects": [
+      "slows"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Mimic",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "solus-probe",
+    "name": "Solus Probe",
+    "title": null,
+    "kind": "summoned",
+    "family": "Solus",
+    "expansion": "base",
+    "bodies": [
+      "RoboBallMiniBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "solus-probe",
+    "about": "A flying eye with a weak beam. The Solus Control Unit and the Alloy Worship Unit call them in threes.",
+    "stats": {
+      "health": 220,
+      "healthPerLevel": 66,
+      "damage": 15,
+      "damagePerLevel": 3,
+      "speed": 10,
+      "armor": 10
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Beam",
+        "text": "A steady blue beam that reaches 60 m.",
+        "hits": [
+          {
+            "percent": 20,
+            "note": "5 times a second"
+          }
+        ],
+        "cooldown": 2
+      }
+    ],
+    "beat": [
+      "Clear them quickly in a boss fight. Three beams add up, and they stop your shield from coming back.",
+      "Break line of sight or go beyond 60 m."
+    ],
+    "where": "Mostly next to the [[Solus Control Unit]] and the [[Alloy Worship Unit]], which call them in threes. They can also show up in the [[Void Fields]].",
+    "familyEvent": null,
+    "effects": [],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Solus Probe",
+    "voidTeam": false,
+    "eclipse": []
+  },
+  {
+    "slug": "void-infestor",
+    "name": "Void Infestor",
+    "title": null,
+    "kind": "summoned",
+    "family": null,
+    "expansion": "sotv",
+    "bodies": [
+      "VoidInfestorBody"
+    ],
+    "aliases": [],
+    "art": true,
+    "icon": "void-infestor",
+    "about": "A quick little bug that jumps into another monster and makes it [[Voidtouched]]. It comes out of Void Cradles and dead Voidtouched monsters.",
+    "stats": {
+      "health": 45,
+      "healthPerLevel": 14,
+      "damage": 11,
+      "damagePerLevel": 2.2,
+      "speed": 14,
+      "armor": 0
+    },
+    "uniqueScaling": false,
+    "forms": [],
+    "stagger": null,
+    "attacks": [
+      {
+        "name": "Infest",
+        "text": "Leaps at a target. Monsters and your living allies get taken over. You only get hurt and stunned.",
+        "hits": [
+          {
+            "percent": 100,
+            "note": null
+          }
+        ],
+        "cooldown": 5
+      }
+    ],
+    "beat": [
+      "Kill it before it reaches a monster. It dies by itself after 30 seconds.",
+      "Move away from other monsters before you open a Void Cradle.",
+      "Watch your allies. It can take over anything that isn't a machine, and then they attack you."
+    ],
+    "where": "Up to four come out of a Void Cradle when you open it. One more comes out of every [[Voidtouched]] monster you kill.",
+    "familyEvent": null,
+    "effects": [
+      "voidtouched",
+      "collapse"
+    ],
+    "drop": null,
+    "doubts": [],
+    "wiki": "Void Infestor",
+    "voidTeam": true,
+    "eclipse": []
+  }
+]
