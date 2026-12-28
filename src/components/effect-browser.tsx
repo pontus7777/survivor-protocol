@@ -119,13 +119,15 @@ export function EffectBrowser({ sections, items }: { sections: EffectSection[]; 
           <div className="sticky top-6 hidden max-h-[calc(100vh-3rem)] overflow-y-auto lg:block">
             <GroupIndex sections={shown} />
           </div>
-          <div className="min-w-0 space-y-14">
+          <div className="min-w-0 space-y-20">
             {shown.map((s) => (
               <section key={s.id} aria-labelledby={s.id}>
-                <h2 id={s.id} className="scroll-mt-4 text-4xl">
-                  {s.name}
-                </h2>
-                <p className="mt-2 max-w-prose text-mute">{s.why}</p>
+                <div className="bg-raised px-5 py-6 sm:px-6">
+                  <h2 id={s.id} className="scroll-mt-10 text-5xl text-ember">
+                    {s.name}
+                  </h2>
+                  <p className="mt-2 max-w-prose">{s.why}</p>
+                </div>
                 {s.groups.map((g) => (
                   <Group key={g.id} group={g} itemsOf={itemsOf} />
                 ))}
@@ -170,26 +172,28 @@ function GroupIndex({ sections }: { sections: EffectSection[] }) {
 function Group({ group, itemsOf }: { group: EffectGroup; itemsOf: (e: StatusEffect) => EffectItem[] }) {
   const { id, name, why, survivor, effects } = group;
   return (
-    <div id={id} className="scroll-mt-4 pt-8">
-      <div className="flex items-center gap-4 border-b border-line pb-3">
+    <div id={id} className="mt-12 scroll-mt-4">
+      {/* Stays on screen while its effects scroll by, so you always know whose they are. */}
+      <div className="sticky top-0 z-10 flex min-h-16 items-center gap-3 bg-coal py-2">
         {survivor && (
           // eslint-disable-next-line @next/next/no-img-element
-          <img src={`/survivors/${survivor}.webp`} alt="" loading="lazy" className="size-14 object-contain" />
+          <img src={`/survivors/${survivor}.webp`} alt="" loading="lazy" className="size-12 object-contain" />
         )}
-        <div>
-          <h3 className="text-3xl">
-            {survivor ? (
-              <Link href={`/survivors/${survivor}`} prefetch={false} className="hover:text-ember">
-                {name}
-              </Link>
-            ) : (
-              name
-            )}
-          </h3>
-          {why && <p className="mt-1 max-w-prose text-mute">{why}</p>}
-        </div>
+        <h3 className="text-3xl">
+          {survivor ? (
+            <Link href={`/survivors/${survivor}`} prefetch={false} className="hover:text-ember">
+              {name}
+            </Link>
+          ) : (
+            name
+          )}
+        </h3>
+        <p className="ml-auto shrink-0 font-label text-base text-mute">
+          {effects.length} {effects.length === 1 ? "effect" : "effects"}
+        </p>
       </div>
-      <ul className="grid gap-x-10 xl:grid-cols-2">
+      {why && <p className="mb-4 max-w-prose text-mute">{why}</p>}
+      <ul className="grid gap-3 xl:grid-cols-2">
         {effects.map((e) => (
           <Effect key={e.id} effect={e} items={itemsOf(e)} />
         ))}
@@ -204,7 +208,7 @@ function Effect({ effect, items }: { effect: StatusEffect; items: EffectItem[] }
   return (
     <li
       id={id}
-      className="grid scroll-mt-4 grid-cols-[56px_minmax(0,1fr)] gap-x-4 border-b border-line py-5 target:bg-panel"
+      className="grid scroll-mt-20 grid-cols-[56px_minmax(0,1fr)] content-start gap-x-4 bg-panel p-4 target:bg-raised sm:p-5"
       style={{ "--tier": color } as React.CSSProperties}
     >
       <EffectIcon image={icons[0].image} className="w-14" />
