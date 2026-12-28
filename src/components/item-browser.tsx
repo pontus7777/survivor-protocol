@@ -1,9 +1,10 @@
 "use client";
 
 import { X } from "lucide-react";
+import dynamic from "next/dynamic";
 import Link from "next/link";
 import { useSearchParams } from "next/navigation";
-import { useState } from "react";
+import { useMemo, useState } from "react";
 import {
   categories,
   categoryIds,
@@ -13,25 +14,47 @@ import {
   rarityIds,
 } from "@/lib/game";
 import { fold } from "@/lib/fold";
-import type { Category, ExpansionId, Item, RarityId } from "@/lib/types";
+import type { Category, ExpansionId, Item, RarityId, Survivor } from "@/lib/types";
 import { ItemArt } from "./item-art";
 import { ItemDescription } from "./item-description";
+import { SurvivorArt } from "./survivor-art";
+
+// The picks and their reasons are only needed once someone chooses a survivor.
+const PriorityList = dynamic(() => import("./priority-list").then((m) => m.PriorityList));
+const PriorityReason = dynamic(() => import("./priority-list").then((m) => m.PriorityReason));
+
+type PickableSurvivor = Pick<Survivor, "slug" | "name" | "image" | "expansion">;
 
 /** Next keeps visited pages alive, so a new link has to start with fresh filters. */
-export function ItemBrowser({ items }: { items: Item[] }) {
+export function ItemBrowser({ items, survivors }: { items: Item[]; survivors: PickableSurvivor[] }) {
   const params = useSearchParams();
-  return <Browser key={params.toString()} items={items} q={params.get("q")} rarity={params.get("rarity")} />;
+  const [q, rarity] = [params.get("q"), params.get("rarity")];
+  return (
+    <Browser
+      key={`${q} ${rarity}`}
+      items={items}
+      survivors={survivors}
+      q={q}
+      rarity={rarity}
+      survivor={params.get("survivor")}
+    />
+  );
 }
 
 /** Also used without filters as the loading state, which is the version search engines read. */
 export function Browser({
   items,
+  survivors,
   q,
   rarity: initialRarity,
+  survivor: survivorSlug,
 }: {
   items: Item[];
+  survivors: PickableSurvivor[];
   q?: string | null;
   rarity?: string | null;
+  /** Whose priorities to show. Without one, items are grouped by rarity. */
+  survivor?: string | null;
 }) {
   const [query, setQuery] = useState(q ?? "");
   const [rarity, setRarity] = useState<RarityId | null>(
@@ -41,13 +64,22 @@ export function Browser({
   const [owned, setOwned] = useState<ExpansionId[]>(expansionIds);
   const [selectedSlug, setSelectedSlug] = useState<string | null>(null);
 
+  const survivor = survivors.find((s) => s.slug === survivorSlug);
+  /** The choice lives in the address, so a list can be linked to and the back button works. */
+  const pickSurvivor = (slug: string | null) => {
+    const params = new URLSearchParams(window.location.search);
+    if (slug) params.set("survivor", slug);
+    else params.delete("survivor");
+    window.history.pushState(null, "", params.size ? `?${params}` : window.location.pathname);
+  };
+
+  const available = useMemo(() => items.filter((i) => owned.includes(i.expansion)), [items, owned]);
   const needle = fold(query.trim());
-  const shown = items.filter(
+  const shown = available.filter(
     (i) =>
       (fold(i.name).includes(needle) || fold(i.description ?? "").includes(needle)) &&
       (!rarity || i.rarity === rarity) &&
-      (!category || i.categories.includes(category)) &&
-      owned.includes(i.expansion),
+      (!category || i.categories.includes(category)),
   );
   const selected = items.find((i) => i.slug === selectedSlug);
   const reset = () => {
@@ -57,9 +89,82 @@ export function Browser({
     setOwned(expansionIds);
   };
 
+  const filters = (
+    <>
+      <Filter label="Rarity">
+        {rarityIds.map((id) => (
+          <button
+            key={id}
+            className="chip"
+            style={{ "--chip": rarities[id].color } as React.CSSProperties}
+            aria-pressed={rarity === id}
+            onClick={() => setRarity(rarity === id ? null : id)}
+          >
+            {rarities[id].name}
+          </button>
+        ))}
+      </Filter>
+      <Filter label="Type">
+        {categoryIds.map((id) => (
+          <button
+            key={id}
+            className="chip"
+            aria-pressed={category === id}
+            onClick={() => setCategory(category === id ? null : id)}
+          >
+            {categories[id]}
+          </button>
+        ))}
+      </Filter>
+      <Filter label="Content you own">
+        {expansionIds.map((id) => (
+          <button
+            key={id}
+            className="chip"
+            aria-pressed={owned.includes(id)}
+            onClick={() =>
+              setOwned(owned.includes(id) ? owned.filter((o) => o !== id) : [...owned, id])
+            }
+          >
+            {expansions[id].name}
+          </button>
+        ))}
+      </Filter>
+    </>
+  );
+
   return (
-    <div className="grid gap-8 lg:grid-cols-[minmax(0,1fr)_320px]">
+    <div className="grid grid-cols-[minmax(0,1fr)] gap-8 lg:grid-cols-[minmax(0,1fr)_320px]">
       <div>
+        <div role="group" aria-label="Best items for a survivor" className="mb-6">
+          <div className="mb-2 flex min-h-10 flex-wrap items-center gap-x-4">
+            <h2 className="text-2xl">Best items for a survivor</h2>
+            {survivor && (
+              <button className="chip" onClick={() => pickSurvivor(null)}>
+                Back to all items
+              </button>
+            )}
+          </div>
+          <div className="-mx-4 flex gap-2 overflow-x-auto px-4 py-1 sm:mx-0 sm:flex-wrap sm:px-0">
+            {survivors.map((s) => (
+              <button
+                key={s.slug}
+                aria-pressed={s.slug === survivor?.slug}
+                onClick={() => pickSurvivor(s.slug)}
+                className="group w-17 shrink-0 text-center"
+                style={{ "--tier": expansions[s.expansion].color } as React.CSSProperties}
+              >
+                <span className="tile group-aria-pressed:shadow-[0_0_0_2px_var(--tier)]">
+                  <SurvivorArt survivor={s} className="size-full" />
+                </span>
+                <span className="mt-1 block font-label leading-tight text-mute group-hover:text-ink group-aria-pressed:text-ink">
+                  {s.name}
+                </span>
+              </button>
+            ))}
+          </div>
+        </div>
+
         <div className="space-y-4">
           <input
             type="search"
@@ -69,45 +174,15 @@ export function Browser({
             onChange={(e) => setQuery(e.target.value)}
             className="h-13 w-full border border-line bg-panel px-4 text-lg placeholder:text-mute"
           />
-          <Filter label="Rarity">
-            {rarityIds.map((id) => (
-              <button
-                key={id}
-                className="chip"
-                style={{ "--chip": rarities[id].color } as React.CSSProperties}
-                aria-pressed={rarity === id}
-                onClick={() => setRarity(rarity === id ? null : id)}
-              >
-                {rarities[id].name}
-              </button>
-            ))}
-          </Filter>
-          <Filter label="Type">
-            {categoryIds.map((id) => (
-              <button
-                key={id}
-                className="chip"
-                aria-pressed={category === id}
-                onClick={() => setCategory(category === id ? null : id)}
-              >
-                {categories[id]}
-              </button>
-            ))}
-          </Filter>
-          <Filter label="Content you own">
-            {expansionIds.map((id) => (
-              <button
-                key={id}
-                className="chip"
-                aria-pressed={owned.includes(id)}
-                onClick={() =>
-                  setOwned(owned.includes(id) ? owned.filter((o) => o !== id) : [...owned, id])
-                }
-              >
-                {expansions[id].name}
-              </button>
-            ))}
-          </Filter>
+          {survivor ? (
+            // Folded, so the list is right below the survivors on a phone.
+            <details>
+              <summary className="chip w-fit cursor-pointer pt-1.5">Filters</summary>
+              <div className="mt-4 space-y-4">{filters}</div>
+            </details>
+          ) : (
+            filters
+          )}
         </div>
 
         <p role="status" className="mt-6 text-mute">
@@ -123,7 +198,18 @@ export function Browser({
           </div>
         )}
 
-        {rarityIds.map((id) => {
+        {survivor && shown.length > 0 && (
+          <PriorityList
+            key={survivor.slug}
+            survivor={survivor}
+            items={available}
+            shown={shown}
+            selected={selectedSlug}
+            onSelect={setSelectedSlug}
+          />
+        )}
+
+        {!survivor && rarityIds.map((id) => {
           const group = shown.filter((i) => i.rarity === id);
           if (!group.length) return null;
           return (
@@ -166,13 +252,19 @@ export function Browser({
         aria-live="polite"
         className={`${selected ? "" : "hidden lg:block"} fixed inset-x-0 bottom-0 z-30 lg:static`}
       >
-        <div className="frame p-6 shadow-[0_-12px_40px_#000a] lg:sticky lg:top-6 lg:shadow-none">
+        <div className="frame max-h-[80dvh] overflow-y-auto p-6 shadow-[0_-12px_40px_#000a] lg:sticky lg:top-6 lg:max-h-[calc(100dvh-3rem)] lg:shadow-none">
           {selected ? (
-            <ItemDetails key={selected.slug} item={selected} onClose={() => setSelectedSlug(null)} />
+            <ItemDetails key={selected.slug} item={selected} onClose={() => setSelectedSlug(null)}>
+              {survivor && <PriorityReason survivor={survivor} item={selected} items={available} />}
+            </ItemDetails>
           ) : (
             <>
               <h2 className="text-3xl">Pick an item</h2>
-              <p className="mt-2 text-mute">Its effect, tier and expansion show up here.</p>
+              <p className="mt-2 text-mute">
+                {survivor
+                  ? `Its effect shows up here, and why it's where it is for ${survivor.name}.`
+                  : "Its effect, tier and expansion show up here."}
+              </p>
             </>
           )}
         </div>
@@ -190,7 +282,16 @@ function Filter({ label, children }: { label: string; children: React.ReactNode 
   );
 }
 
-function ItemDetails({ item, onClose }: { item: Item; onClose: () => void }) {
+/** Children take the place of the facts. */
+function ItemDetails({
+  item,
+  onClose,
+  children,
+}: {
+  item: Item;
+  onClose: () => void;
+  children?: React.ReactNode;
+}) {
   const { name, color } = rarities[item.rarity];
   const facts = [
     ["Tier", name],
@@ -215,14 +316,16 @@ function ItemDetails({ item, onClose }: { item: Item; onClose: () => void }) {
           {item.name}
         </h2>
       </div>
-      <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 lg:grid-cols-1">
-        {facts.map(([term, value]) => (
-          <div key={term}>
-            <dt className="font-label text-base text-mute">{term}</dt>
-            <dd className="font-medium">{value}</dd>
-          </div>
-        ))}
-      </dl>
+      {children || (
+        <dl className="mt-4 grid grid-cols-2 gap-x-4 gap-y-3 lg:grid-cols-1">
+          {facts.map(([term, value]) => (
+            <div key={term}>
+              <dt className="font-label text-base text-mute">{term}</dt>
+              <dd className="font-medium">{value}</dd>
+            </div>
+          ))}
+        </dl>
+      )}
       {item.description && (
         <div className="mt-4 border-t border-line pt-4">
           <ItemDescription item={item} className="line-clamp-4 lg:line-clamp-none" />
