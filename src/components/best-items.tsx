@@ -70,9 +70,14 @@ export function BestItems({ survivor, items }: { survivor: Survivor; items: Item
         </Link>
       </p>
 
-      <Link href={`/items?survivor=${survivor.slug}`} prefetch={false} className="btn mt-6">
-        See all items by priority
-      </Link>
+      <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-2">
+        <Link href={`/items?survivor=${survivor.slug}`} prefetch={false} className="btn">
+          See all items by priority
+        </Link>
+        <Link href={`/planner?survivor=${survivor.slug}`} prefetch={false} className="underline underline-offset-4 hover:text-ember">
+          Plan a build for {survivor.name}
+        </Link>
+      </div>
 
       <h3 className="mt-14 text-3xl">Also good</h3>
       <p className="mt-2 max-w-prose text-mute">
