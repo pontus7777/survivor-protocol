@@ -1,0 +1,2694 @@
+[
+ {
+  "id": "shared",
+  "name": "Shared effects",
+  "why": "These come from many places, so you will meet them in every run.",
+  "groups": [
+   {
+    "id": "damage-over-time",
+    "name": "Damage over time",
+    "why": "These hurt a little at a time. They ignore how hard later hits land, and they never set off your on-hit items.",
+    "effects": [
+     {
+      "id": "burn",
+      "name": "Burn",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/onfire.webp"
+       }
+      ],
+      "what": "Fire that deals half of the hit again as extra damage.",
+      "how": "A bigger hit burns for longer, not harder. Each burn runs on its own clock, so several can tick at once. Your health regeneration stops completely while you burn, so put distance between you and the fire before you try to recover.",
+      "expansion": "base",
+      "stacks": true,
+      "from": [
+       "Blazing elites",
+       "Artificer",
+       "CHEF",
+       "Elder Lemurian",
+       "Magma Worm",
+       "Grandparent"
+      ],
+      "items": [
+       "gasoline",
+       "molten-perforator",
+       "molotov-6-pack"
+      ]
+     },
+     {
+      "id": "stronger-burn",
+      "name": "Stronger Burn",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/strongerburn.webp"
+       }
+      ],
+      "what": "Burn with its damage multiplied.",
+      "how": "Ignition Tank turns every burn you cause into this one, adding 300% more burn damage per copy. CHEF gets it too, by using Sear on an oiled enemy. It counts as a different debuff from Burn, so two players can have both on one enemy.",
+      "expansion": "sotv",
+      "stacks": true,
+      "from": [
+       "CHEF: Sear on oiled enemies"
+      ],
+      "items": [
+       "ignition-tank"
+      ]
+     },
+     {
+      "id": "bleed",
+      "name": "Bleed",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/bleeding.webp"
+       }
+      ],
+      "what": "240% base damage over 3 seconds.",
+      "how": "A new stack resets the timer on every older one. Keep hitting and the pile only grows. Stop for 3 seconds and all of it falls off. Weak hits, such as fast bullets with a low proc coefficient, cause a shorter bleed.",
+      "expansion": "base",
+      "stacks": true,
+      "lasts": "3 s",
+      "from": [
+       "Imp",
+       "Imp Overlord",
+       "CHEF: Boosted Roll"
+      ],
+      "items": [
+       "tri-tip-dagger",
+       "noxious-thorn",
+       "shatterspleen",
+       "sawmerang"
+      ]
+     },
+     {
+      "id": "collapse",
+      "name": "Collapse",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/fracture.webp"
+       }
+      ],
+      "what": "Nothing for 3 seconds, then one burst of 400% damage per stack.",
+      "how": "The timer starts with the first stack and does not reset. Every stack you add before it runs out joins the same burst. If you have it, a heal or a barrier before the burst can save you, because the damage arrives all at once.",
+      "expansion": "sotv",
+      "stacks": true,
+      "lasts": "3 s",
+      "from": [
+       "Voidtouched elites"
+      ],
+      "items": [
+       "needletick"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "slow-and-stop",
+    "name": "Slows and roots",
+    "why": "The number in the name is not what you lose. Speed is divided, so an 80% slow takes away about 44% of it.",
+    "effects": [
+     {
+      "id": "slows",
+      "name": "Slows",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/slow30.webp",
+        "label": "30%"
+       },
+       {
+        "image": "/effects/slow50.webp",
+        "label": "50%"
+       },
+       {
+        "image": "/effects/slow60.webp",
+        "label": "60%"
+       },
+       {
+        "image": "/effects/slow80.webp",
+        "label": "80%"
+       }
+      ],
+      "what": "Less movement speed. The real loss is about 23%, 33%, 38% and 44%.",
+      "how": "Two of the same slow do nothing extra, but different ones add up: 60% and 80% together leave you with about 42% of your speed. Speed items still help while you are slowed. Attacks and skills are not affected.",
+      "expansion": "base",
+      "from": [
+       "Glacial and Celestine elites (80%)",
+       "Huntress: Arrow Rain (50%)",
+       "Railgunner: Polar Field Device (80%)",
+       "Clay Templar, on itself (50%)"
+      ],
+      "items": [
+       "chronobauble",
+       "runalds-band",
+       "frost-relic"
+      ]
+     },
+     {
+      "id": "tar",
+      "name": "Tar",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/claygoo.webp"
+       }
+      ],
+      "what": "Slowed by a third.",
+      "how": "It works like a 50% slow but counts as its own effect, so it adds to the others.",
+      "expansion": "base",
+      "from": [
+       "Clay Dunestrider",
+       "Clay Templar",
+       "Clay Apothecary",
+       "Tar pools in Abandoned Aqueduct"
+      ],
+      "items": [
+       "mired-urn"
+      ]
+     },
+     {
+      "id": "nullified",
+      "name": "Nullified",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/nullifystack.webp",
+        "label": "Building up"
+       },
+       {
+        "image": "/effects/nullified.webp",
+        "label": "Rooted"
+       }
+      ],
+      "what": "You cannot walk.",
+      "how": "Void Reaver bombs add one mark each, and the third roots you. You can still jump, attack and use skills, so a dash or a blink gets you out. Flying enemies can still go up and down.",
+      "expansion": "base",
+      "from": [
+       "Void Reaver",
+       "Void Jailer",
+       "Drifter: throwing a Void Cradle"
+      ],
+      "items": [
+       "tentabauble"
+      ]
+     },
+     {
+      "id": "lunar-root",
+      "name": "Lunar Root",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/lunarysecondaryroot.webp"
+       }
+      ],
+      "what": "Rooted in place for 3 seconds.",
+      "how": "It comes from the blast at the end of Slicing Maelstrom, not from the spinning blades. Each extra copy of Hooks of Heresy adds 3 seconds.",
+      "expansion": "base",
+      "lasts": "3 s",
+      "from": [
+       "Heretic: Slicing Maelstrom",
+       "Drifter: throwing a Lunar Pod"
+      ],
+      "items": [
+       "hooks-of-heresy"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "weaker",
+    "name": "Weaker and easier to hurt",
+    "why": "Losing armor means taking more damage. It keeps working below zero: at −60 armor, everything hits about 38% harder.",
+    "effects": [
+     {
+      "id": "cripple",
+      "name": "Cripple",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/cripple.webp"
+       }
+      ],
+      "what": "20 less armor and a third less movement speed.",
+      "how": "Its slow adds to other slows. The armor loss hurts most when you had little to begin with.",
+      "expansion": "base",
+      "from": [
+       "Perfected elites",
+       "Mithrix",
+       "Drifter: throwing a Shrine of Order"
+      ],
+      "items": [
+       "effigy-of-grief"
+      ]
+     },
+     {
+      "id": "weak",
+      "name": "Weak",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/weak.webp"
+       }
+      ],
+      "what": "30 less armor, 40% less damage and 40% less movement speed.",
+      "how": "One of the few effects that makes an enemy hit softer, so it protects you as well. The slow here is a true 40% and applies on top of the others.",
+      "expansion": "base",
+      "from": [
+       "REX: DIRECTIVE: Inject and Disperse",
+       "Artificer: Tectonic Blast",
+       "CHEF: Glaze"
+      ]
+     },
+     {
+      "id": "lunar-ruin",
+      "name": "Lunar Ruin",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/lunarruin.webp"
+       }
+      ],
+      "what": "10% more damage taken per stack, and weaker healing.",
+      "how": "A new stack resets the timer on the old ones, so it snowballs if you keep getting hit. It fades after 5 seconds on enemies that False Son hits, but the False Son boss can leave it on you for minutes. Ben's Raincoat can block it.",
+      "expansion": "sots",
+      "stacks": true,
+      "from": [
+       "False Son: Lunar Spikes and Stakes",
+       "Twisted elites",
+       "Lightning in Prime Meridian",
+       "Mithrix at Karma 2 or higher"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "health-loss",
+    "name": "Healing and maximum health",
+    "effects": [
+     {
+      "id": "healing-disabled",
+      "name": "Healing Disabled",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/healingdisabled.webp"
+       }
+      ],
+      "what": "Nothing can heal you: no items, no skills, no regeneration.",
+      "how": "Leech and healing builds stop dead for up to 8 seconds, so kill Malachite elites first or keep away from them. On bosses it matters mostly for the few that heal themselves, such as Clay Dunestrider.",
+      "expansion": "base",
+      "lasts": "8 s",
+      "from": [
+       "Malachite elites",
+       "Echo of Providence"
+      ],
+      "items": [
+       "nkuhanas-retort"
+      ]
+     },
+     {
+      "id": "permanent-curse",
+      "name": "Permanent Curse",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/permanentcurse.webp"
+       }
+      ],
+      "what": "Every hit takes away some of your maximum health.",
+      "how": "On Eclipse 8, losing 2.5% of your health in one hit costs one stack. The loss shrinks as it piles up: 100 stacks halve your health, not remove it. It clears on the next stage or when you revive. Blast Shower does not remove it. At around 10 stacks you also lose the protection against dying in one hit.",
+      "expansion": "base",
+      "stacks": true,
+      "lasts": "Until the next stage",
+      "from": [
+       "Eclipse 8",
+       "Echo of Providence"
+      ]
+     },
+     {
+      "id": "soul-cost",
+      "name": "Soul Cost",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/soulcost.webp"
+       }
+      ],
+      "what": "Less maximum health, as the price of an extra life.",
+      "how": "Shrine of Shaping gives 3 stacks for about 23% less health. That turns off your protection against dying in one hit, so you are easier to burst down until you revive or reach the next stage.",
+      "expansion": "sots",
+      "stacks": true,
+      "from": [
+       "Shrine of Shaping",
+       "Echo of Providence"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "shared-buffs",
+    "name": "Shared buffs",
+    "effects": [
+     {
+      "id": "armor-boost",
+      "name": "Armor Boost",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/armorboost.webp"
+       }
+      ],
+      "what": "200 extra armor, which cuts damage to a third.",
+      "how": "Bosses get it during certain moves, such as Clay Dunestrider while it drains life. Save your big hits until it ends.",
+      "expansion": "base",
+      "from": [
+       "MUL-T: Transport Mode",
+       "CHEF: Roll",
+       "Clay Dunestrider",
+       "Mithrix",
+       "Scavenger"
+      ]
+     },
+     {
+      "id": "cloak",
+      "name": "Cloak",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/cloak.webp",
+        "label": "Invisible"
+       },
+       {
+        "image": "/effects/cloakspeed.webp",
+        "label": "Speed"
+       }
+      ],
+      "what": "Enemies cannot target you, and you move 40% faster.",
+      "how": "They keep attacking the spot where they last saw you, so move at once. Stray shots and explosions still hurt. Smoke Bomb and Stealthkit share the effect and do not extend each other.",
+      "expansion": "base",
+      "from": [
+       "Bandit: Smoke Bomb",
+       "Lynx Assassin"
+      ],
+      "items": [
+       "old-war-stealthkit",
+       "shadow-cloak"
+      ]
+     },
+     {
+      "id": "immune",
+      "name": "Immune",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/immune.webp",
+        "label": "Immune"
+       },
+       {
+        "image": "/effects/hiddeninvincibility.webp",
+        "label": "During a move"
+       }
+      ],
+      "what": "Nothing can hurt you, except void fog.",
+      "how": "You get a few seconds when you arrive on a stage or come back to life. Some skills give it while they run. Attacks on an immune target do not trigger on-hit items either.",
+      "expansion": "base",
+      "from": [
+       "The start of each stage",
+       "Coming back to life",
+       "Mercenary: Eviscerate",
+       "Mithrix, while in the air"
+      ],
+      "items": [
+       "dios-best-friend",
+       "pluripotent-larva",
+       "seed-of-life"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "survivors",
+  "name": "Survivor effects",
+  "why": "Each of these belongs to one survivor's own skills.",
+  "groups": [
+   {
+    "id": "acrid",
+    "name": "Acrid",
+    "survivor": "acrid",
+    "effects": [
+     {
+      "id": "poison",
+      "name": "Poison",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/poisoned.webp"
+       }
+      ],
+      "what": "About 10% of the target's maximum health over 10 seconds.",
+      "how": "It scales with the enemy's health, so it is best on bosses and big monsters. It does not stack and it cannot kill: something else has to land the last hit.",
+      "expansion": "base",
+      "lasts": "10 s",
+      "from": [
+       "Acrid: Poison"
+      ]
+     },
+     {
+      "id": "blight",
+      "name": "Blight",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/blight.webp"
+       }
+      ],
+      "what": "60% damage per second for 5 seconds, per stack.",
+      "how": "Replaces Poison if you pick that passive. It stacks and it can kill, but each stack runs out on its own. A new one does not refresh the rest, unlike Bleed.",
+      "expansion": "base",
+      "stacks": true,
+      "lasts": "5 s",
+      "from": [
+       "Acrid: Blight"
+      ],
+      "items": [
+       "corpse-lily"
+      ]
+     },
+     {
+      "id": "regenerative",
+      "name": "Regenerative",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/crocoregen.webp"
+       }
+      ],
+      "what": "Heals 5% of maximum health over half a second.",
+      "how": "It counts as regeneration, so on-heal items such as Aegis ignore it. It still works while you are on fire.",
+      "expansion": "base",
+      "stacks": true,
+      "from": [
+       "Acrid: Vicious Wounds and Ravenous Bite"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "acolyte",
+    "name": "Acolyte",
+    "why": "The Acolyte cannot heal in the normal way, so these show where the healing went.",
+    "survivor": "acolyte",
+    "effects": [
+     {
+      "id": "nkuhanas-favor",
+      "name": "N'kuhana's Favor",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/acoattackspeed.webp"
+       }
+      ],
+      "what": "1% attack speed per stack.",
+      "how": "Every heal gives you stacks and no health. Healing items become attack speed items.",
+      "expansion": "hc",
+      "stacks": true,
+      "from": [
+       "Acolyte: N'kuhana's Favor"
+      ]
+     },
+     {
+      "id": "nkuhanas-grace",
+      "name": "N'kuhana's Grace",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/acostealbackhealthbuff.webp"
+       }
+      ],
+      "what": "1% attack speed per stack.",
+      "how": "The number is how much recoverable health you are holding, as a share of your maximum. Hitting enemies turns that reserve into real health, and it drains if you wait.",
+      "expansion": "hc",
+      "stacks": true,
+      "from": [
+       "Acolyte: N'kuhana's Grace"
+      ]
+     },
+     {
+      "id": "haunt",
+      "name": "Haunt",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/haunted.webp"
+       }
+      ],
+      "what": "50% damage per second for 8 seconds.",
+      "how": "It cannot kill. When a haunted enemy dies, each stack flies out as a wight that hits and haunts another enemy, so it spreads through crowds.",
+      "expansion": "hc",
+      "stacks": true,
+      "lasts": "8 s",
+      "from": [
+       "Acolyte: Soul Jar"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bandit",
+    "name": "Bandit",
+    "survivor": "bandit",
+    "effects": [
+     {
+      "id": "hemorrhage",
+      "name": "Hemorrhage",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/superbleeding.webp"
+       }
+      ],
+      "what": "2000% damage over 15 seconds.",
+      "how": "A much stronger Bleed that needs a critical strike. Bandit always crits from behind, so stab them in the back. A new stack resets the timer on the old ones.",
+      "expansion": "base",
+      "stacks": true,
+      "lasts": "15 s",
+      "from": [
+       "Bandit: Serrated Dagger and Serrated Shiv",
+       "Drifter: Cleanup, when it throws a shiv"
+      ]
+     },
+     {
+      "id": "desperado-tokens",
+      "name": "Desperado tokens",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/banditskull.webp"
+       }
+      ],
+      "what": "Each token adds 10% to Desperado's damage.",
+      "how": "You earn one for every kill with Desperado. They only help Desperado, not your other attacks.",
+      "expansion": "base",
+      "stacks": true,
+      "from": [
+       "Bandit: Desperado"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "chef",
+    "name": "CHEF",
+    "why": "Oil first, then heat or cold. Most of CHEF's damage comes from putting these in the right order.",
+    "survivor": "chef",
+    "effects": [
+     {
+      "id": "oiled",
+      "name": "Oiled",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/oiled.webp"
+       }
+      ],
+      "what": "Slowed and weakened, and ready for a combo.",
+      "how": "Fire on an oiled enemy burns for four times the damage. Ice Box on an oiled enemy freezes it at once. Either way the oil is used up.",
+      "expansion": "sots",
+      "from": [
+       "CHEF: Glaze and Oil Spill"
+      ]
+     },
+     {
+      "id": "frost",
+      "name": "Frost",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/frost.webp"
+       }
+      ],
+      "what": "Slows, and at 6 stacks freezes the target solid.",
+      "how": "A frozen enemy below 30% health dies instantly. Most bosses can collect Frost but cannot be frozen. Mithrix, False Son and Void Devastators can.",
+      "expansion": "sots",
+      "stacks": true,
+      "from": [
+       "CHEF: Ice Box and Yes, CHEF!",
+       "Operator: Freeze Drone"
+      ]
+     },
+     {
+      "id": "boosted",
+      "name": "Boosted",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/boosted.webp"
+       }
+      ],
+      "what": "Your next skill is the boosted version.",
+      "how": "It waits until you use a skill, so choose which one deserves it.",
+      "expansion": "sots",
+      "from": [
+       "CHEF: Yes, CHEF!"
+      ]
+     },
+     {
+      "id": "ingredients",
+      "name": "Ingredients",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/cookingchopped.webp",
+        "label": "Dice"
+       },
+       {
+        "image": "/effects/cookingroasted.webp",
+        "label": "Sear"
+       },
+       {
+        "image": "/effects/cookingchilled.webp",
+        "label": "Ice Box"
+       },
+       {
+        "image": "/effects/cookingrolled.webp",
+        "label": "Roll"
+       },
+       {
+        "image": "/effects/cookingoiled.webp",
+        "label": "Oil"
+       }
+      ],
+      "what": "Marks which skills have hit an enemy.",
+      "how": "Kill it after two or more different skills and it drops food that heals. Each extra ingredient makes the food heal more and easier to pick up.",
+      "expansion": "sots",
+      "lasts": "100 s",
+      "from": [
+       "CHEF: CHEF's Kiss"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "drifter",
+    "name": "Drifter",
+    "survivor": "drifter",
+    "effects": [
+     {
+      "id": "trash-to-treasure",
+      "name": "Trash to Treasure",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/trashtotreasurewhite.webp",
+        "label": "White"
+       },
+       {
+        "image": "/effects/trashtotreasuregreen.webp",
+        "label": "Green"
+       },
+       {
+        "image": "/effects/trashtotreasurered.webp",
+        "label": "Red"
+       },
+       {
+        "image": "/effects/trashtotreasureyellow.webp",
+        "label": "Yellow"
+       }
+      ],
+      "what": "A permanent bonus for each scrap you carry.",
+      "how": "White gives 6% movement speed, green 3 health per second, red 30% attack speed and yellow 15% shorter cooldowns. Spend the scrap at a printer and the bonus goes with it.",
+      "expansion": "ac",
+      "stacks": true,
+      "from": [
+       "Drifter: Trash to Treasure"
+      ],
+      "items": [
+       "item-scrap-white",
+       "item-scrap-green",
+       "item-scrap-red",
+       "item-scrap-yellow"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "enforcer",
+    "name": "Enforcer",
+    "survivor": "enforcer",
+    "effects": [
+     {
+      "id": "taunt",
+      "name": "Taunt",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/teargasberserk.webp"
+       }
+      ],
+      "what": "10 less armor, and it walks straight at Enforcer.",
+      "how": "Use it to pull enemies off your team and into your shield.",
+      "expansion": "hc",
+      "from": [
+       "Enforcer: Ripcord"
+      ]
+     },
+     {
+      "id": "rally-point",
+      "name": "Rally Point",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/crowdcontrolbuff.webp"
+       }
+      ],
+      "what": "Shows that you are inside the beacon's zone.",
+      "how": "The icon does nothing by itself. The benefit is the zone: kills inside it give barrier to every ally in it.",
+      "expansion": "hc",
+      "from": [
+       "Enforcer: Rally Point"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "false-son",
+    "name": "False Son",
+    "survivor": "false-son",
+    "effects": [
+     {
+      "id": "energized-core",
+      "name": "Energized Core",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/energizedcore.webp"
+       }
+      ],
+      "what": "Triples the bonuses from Lunar Tampering for 4 seconds.",
+      "how": "Unused spikes give attack speed and armor. Used ones give speed and regeneration. So what you triple depends on how many spikes you still hold.",
+      "expansion": "sots",
+      "lasts": "4 s",
+      "from": [
+       "False Son: Meridian's Will"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mercenary",
+    "name": "Mercenary",
+    "survivor": "mercenary",
+    "effects": [
+     {
+      "id": "expose",
+      "name": "Expose",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/mercexpose.webp"
+       }
+      ],
+      "what": "Your next hit deals 350% extra damage and cuts all your cooldowns by 1 second.",
+      "how": "Only Mercenary can use it, and the hit removes it. The extra damage counts toward the 400% that Runald's and Kjaro's Bands need, so it can set them off.",
+      "expansion": "base",
+      "from": [
+       "Mercenary: Laser Sword, Focused Assault and Slicing Winds"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "mul-t",
+    "name": "MUL-T",
+    "survivor": "mul-t",
+    "effects": [
+     {
+      "id": "small-armor-boost",
+      "name": "Small Armor Boost",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/armorboost.webp"
+       }
+      ],
+      "what": "100 extra armor, which halves damage.",
+      "how": "You get it for as long as you stay in Power Mode, and you move slower in return. It uses the same icon as the bigger Armor Boost.",
+      "expansion": "base",
+      "from": [
+       "MUL-T: Power Mode"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "operator",
+    "name": "Operator",
+    "survivor": "operator",
+    "effects": [
+     {
+      "id": "nano-bug",
+      "name": "Nano Bug",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/nanobug.webp"
+       }
+      ],
+      "what": "Skills deal twice the damage to the target.",
+      "how": "The extra damage arrives as separate small hits. It lasts until the enemy lands, and hitting it keeps it in the air for longer.",
+      "expansion": "ac",
+      "from": [
+       "Operator: Ejection Core"
+      ]
+     },
+     {
+      "id": "stim-shot",
+      "name": "Stim Shot",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/stimshot.webp"
+       }
+      ],
+      "what": "25% attack and movement speed per stack.",
+      "how": "Order a Healing Drone or DOC to use its special skill to get it.",
+      "expansion": "ac",
+      "stacks": true,
+      "from": [
+       "Operator: ADMIN-OVERRIDE"
+      ]
+     },
+     {
+      "id": "emergency-drone-nova",
+      "name": "Emergency Drone Nova",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/healnovaregen.webp"
+       }
+      ],
+      "what": "Heals a third of your health, then 10% more over 4 seconds.",
+      "how": "You need an Emergency Drone. The first part is instant, so save it for a low moment.",
+      "expansion": "ac",
+      "lasts": "4 s",
+      "from": [
+       "Operator: ADMIN-OVERRIDE"
+      ]
+     },
+     {
+      "id": "jailed",
+      "name": "Jailed",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/jailed.webp"
+       }
+      ],
+      "what": "The target cannot walk.",
+      "how": "A root like Nullified. It can still attack, so stay out of its reach.",
+      "expansion": "ac",
+      "from": [
+       "Operator: Jailer Drone"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "rex",
+    "name": "REX",
+    "survivor": "rex",
+    "effects": [
+     {
+      "id": "entangle",
+      "name": "Entangle",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/entangle.webp"
+       }
+      ],
+      "what": "Rooted and pulled toward the flower.",
+      "how": "Enemies caught by it gather in one spot, which sets them up for area attacks.",
+      "expansion": "base",
+      "from": [
+       "REX: Tangling Growth"
+      ]
+     },
+     {
+      "id": "fruiting",
+      "name": "Fruiting",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/fruiting.webp"
+       }
+      ],
+      "what": "Drops 2 to 8 healing fruits when it dies.",
+      "how": "It does nothing until the enemy dies, and you have 10 seconds to make that happen. Each fruit heals 25% of your health.",
+      "expansion": "base",
+      "lasts": "10 s",
+      "from": [
+       "REX: DIRECTIVE: Harvest"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "seeker",
+    "name": "Seeker",
+    "survivor": "seeker",
+    "effects": [
+     {
+      "id": "tranquility",
+      "name": "Tranquility",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/tranquility.webp"
+       }
+      ],
+      "what": "Makes every Seeker skill stronger, up to 7 stacks.",
+      "how": "Meditate and Palm Blast build it. Reaching 7 revives dead players and gives everyone Saving Grace.",
+      "expansion": "sots",
+      "stacks": true,
+      "from": [
+       "Seeker: Meditate and Palm Blast"
+      ]
+     },
+     {
+      "id": "saving-grace",
+      "name": "Saving Grace",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/savinggrace.webp"
+       }
+      ],
+      "what": "7% more of every stat.",
+      "how": "Living players all get the stats, but only Seeker comes back to life from it. When Seeker dies, it is used up and Seeker revives with 3 seconds of immunity.",
+      "expansion": "sots",
+      "from": [
+       "Seeker: 7 stacks of Tranquility"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "void-fiend",
+    "name": "Void Fiend",
+    "survivor": "void-fiend",
+    "effects": [
+     {
+      "id": "corrupted",
+      "name": "Corrupted",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/voidsurvivorcorruption.webp"
+       }
+      ],
+      "what": "100 extra armor and the corrupted versions of your skills.",
+      "how": "It starts when Corruption fills up and ends when it runs out. Healing lowers Corruption, and taking damage raises it.",
+      "expansion": "sotv",
+      "from": [
+       "Void Fiend: Void Corruption"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "items",
+  "name": "Item effects",
+  "why": "One item, one icon. Most bright icons mean “ready”, and icons with a falling number are counting down a cooldown.",
+  "groups": [
+   {
+    "id": "item-speed",
+    "name": "Speed",
+    "effects": [
+     {
+      "id": "frenzy",
+      "name": "Frenzy",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/warcrybuff.webp",
+        "label": "Yours"
+       },
+       {
+        "image": "/effects/teamwarcry.webp",
+        "label": "Whole team"
+       }
+      ],
+      "what": "50% movement speed and 100% attack speed.",
+      "how": "Pauldron needs 4 kills with no more than a second between each. Opus gives it to the whole team when used. Having both does not double it.",
+      "expansion": "base",
+      "lasts": "6 to 7 s",
+      "items": [
+       "berzerkers-pauldron",
+       "gorags-opus"
+      ]
+     },
+     {
+      "id": "warbanner",
+      "name": "Warbanner",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/warbanner.webp"
+       }
+      ],
+      "what": "30% attack and movement speed near the banner.",
+      "how": "It only works inside the circle, and standing near two banners gives nothing extra.",
+      "expansion": "base",
+      "items": [
+       "warbanner"
+      ]
+     },
+     {
+      "id": "energized",
+      "name": "Energized",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/energized.webp"
+       }
+      ],
+      "what": "70% attack speed after you use your equipment.",
+      "how": "Equipment with a short cooldown can keep it going almost all the time.",
+      "expansion": "base",
+      "lasts": "8 s",
+      "items": [
+       "war-horn"
+      ]
+     },
+     {
+      "id": "whip-boost",
+      "name": "Whip Boost",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/whipboost.webp"
+       }
+      ],
+      "what": "30% movement speed outside combat.",
+      "how": "Combat means using an attack skill in the last 5 seconds. Taking damage does not switch it off, and most dodge skills do not either.",
+      "expansion": "base",
+      "items": [
+       "red-whip"
+      ]
+     },
+     {
+      "id": "hunters-harpoon",
+      "name": "Hunter's Harpoon",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/killmovespeed.webp"
+       }
+      ],
+      "what": "A burst of up to 125% movement speed after a kill.",
+      "how": "You get 5 stacks at once and lose them one by one within a second. More copies slow the loss, not raise the top speed.",
+      "expansion": "sotv",
+      "stacks": true,
+      "lasts": "1 s",
+      "items": [
+       "hunters-harpoon"
+      ]
+     },
+     {
+      "id": "predatory-instincts",
+      "name": "Predatory Instincts",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/attackspeedoncrit.webp"
+       }
+      ],
+      "what": "12% attack speed per stack, from critical strikes.",
+      "how": "Up to 3 stacks with one copy. It lasts 3 seconds, so you need to keep landing crits.",
+      "expansion": "base",
+      "stacks": true,
+      "lasts": "3 s",
+      "items": [
+       "predatory-instincts"
+      ]
+     },
+     {
+      "id": "bolstering-lantern",
+      "name": "Bolstering Lantern",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/lowerhealthhigherdamage.webp"
+       }
+      ],
+      "what": "10% attack speed for each enemy or ally close by.",
+      "how": "Up to 3 with one copy, within 20 m. Allies count, so drones and turrets keep it running.",
+      "expansion": "sots",
+      "stacks": true,
+      "items": [
+       "bolstering-lantern"
+      ]
+     },
+     {
+      "id": "elusive-antlers",
+      "name": "Elusive Antlers",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/elusiveantlersspeedbuff.webp"
+       }
+      ],
+      "what": "12% movement speed for each orb you pick up.",
+      "how": "Up to 3 stacks. A new orb resets the timer on all of them, but if you miss it for 12 seconds they all go at once.",
+      "expansion": "sots",
+      "stacks": true,
+      "lasts": "12 s",
+      "items": [
+       "elusive-antlers"
+      ]
+     },
+     {
+      "id": "faraday-spur",
+      "name": "Faraday Spur",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/jumpdamagestrikecharge.webp"
+       }
+      ],
+      "what": "The longer you move, the faster you run and the higher you jump.",
+      "how": "At 25% charge or more, your next jump releases it as an explosion and you start over. To keep the speed, do not jump.",
+      "expansion": "ac",
+      "stacks": true,
+      "items": [
+       "faraday-spur"
+      ]
+     },
+     {
+      "id": "faulty-conductor",
+      "name": "Faulty Conductor",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/shockdamageenergized.webp"
+       }
+      ],
+      "what": "30% attack and movement speed, and electric attacks always crit.",
+      "how": "It pulses every 15 seconds for 7 seconds and covers allies within 45 m. Electric items include Ukulele and Unstable Tesla Coil.",
+      "expansion": "ac",
+      "lasts": "7 s",
+      "items": [
+       "faulty-conductor"
+      ]
+     },
+     {
+      "id": "sentry-key",
+      "name": "Sentry Key",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/powerpyramidbuff.webp"
+       }
+      ],
+      "what": "15% movement speed while you hold a key.",
+      "how": "More keys give nothing extra, so spend the others on Sentry Terminals.",
+      "expansion": "ac",
+      "items": [
+       "sentry-key"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "item-damage",
+    "name": "Damage",
+    "effects": [
+     {
+      "id": "death-mark",
+      "name": "Death Mark",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/deathmark.webp"
+       }
+      ],
+      "what": "The target takes 50% more damage from everything.",
+      "how": "Needs 4 different debuffs on the enemy at the moment you hit it. Ten stacks of Bleed count as one. Stuns and freezes do not count. The timer cannot be refreshed: it runs out, then you can apply it again.",
+      "expansion": "base",
+      "lasts": "7 s",
+      "items": [
+       "death-mark"
+      ]
+     },
+     {
+      "id": "pulverized",
+      "name": "Pulverized",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/pulverizebuildup.webp",
+        "label": "Building up"
+       },
+       {
+        "image": "/effects/pulverized.webp",
+        "label": "Active"
+       }
+      ],
+      "what": "60 less armor, so most enemies take about 38% more damage.",
+      "how": "It takes 5 hits in quick succession. Marks last 2 seconds, or less from attacks with a low proc coefficient, so slow weapons struggle to finish it.",
+      "expansion": "base",
+      "lasts": "8 s",
+      "items": [
+       "shattering-justice"
+      ]
+     },
+     {
+      "id": "permanent-armor-reduction",
+      "name": "Permanent Armor Reduction",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/permanentdebuff.webp"
+       }
+      ],
+      "what": "2 less armor for every hit.",
+      "how": "It never runs out during the stage, so fast attacks melt bosses the longer the fight goes on. Blast Shower cannot remove it.",
+      "expansion": "sotv",
+      "stacks": true,
+      "lasts": "Whole stage",
+      "items": [
+       "symbiotic-scorpion"
+      ]
+     },
+     {
+      "id": "full-crit",
+      "name": "Full Crit",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/fullcrit.webp"
+       }
+      ],
+      "what": "Every hit is a critical strike.",
+      "how": "While it runs, your other crit chance is wasted. Items that react to crits get the most from it.",
+      "expansion": "base",
+      "lasts": "8 s",
+      "items": [
+       "ocular-hud"
+      ]
+     },
+     {
+      "id": "power-buff",
+      "name": "Power Buff",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/powerbuff.webp"
+       }
+      ],
+      "what": "50% more damage inside the ward.",
+      "how": "Enemies standing in it get the bonus too, so fight from inside and keep them outside.",
+      "expansion": "base",
+      "items": [
+       "mercurial-rachis"
+      ]
+     },
+     {
+      "id": "tonic",
+      "name": "Tonic",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/tonicbuff.webp"
+       }
+      ],
+      "what": "A huge boost to every stat.",
+      "how": "It multiplies what you already have, so it grows with your items. When it ends there is a 20% chance of a permanent 5% loss to all stats. That loss is an item, not a debuff, so nothing cleanses it.",
+      "expansion": "base",
+      "lasts": "20 s",
+      "items": [
+       "spinel-tonic"
+      ]
+     },
+     {
+      "id": "chronic-expansion",
+      "name": "Chronic Expansion",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/increasedamage.webp"
+       }
+      ],
+      "what": "3.5% damage for each kill, up to 10 stacks.",
+      "how": "Dealing damage resets the 7 second timer, so you do not need another kill to keep it. Just keep hitting something.",
+      "expansion": "sots",
+      "stacks": true,
+      "lasts": "7 s",
+      "items": [
+       "chronic-expansion"
+      ]
+     },
+     {
+      "id": "luminous-shot",
+      "name": "Luminous Shot",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/increaseprimarydamage.webp"
+       }
+      ],
+      "what": "Charges a lightning strike for your primary skill.",
+      "how": "Each secondary skill you use adds a charge. You need at least 3 before a primary hit fires them all, so wait for the third.",
+      "expansion": "sots",
+      "stacks": true,
+      "items": [
+       "luminous-shot"
+      ]
+     },
+     {
+      "id": "shuriken",
+      "name": "Shuriken",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/primaryskillshuriken.webp"
+       }
+      ],
+      "what": "The number of shurikens you have ready.",
+      "how": "Every use of your primary skill throws one, even if you did not want to. They come back over 10 seconds.",
+      "expansion": "sotv",
+      "stacks": true,
+      "items": [
+       "shuriken"
+      ]
+     },
+     {
+      "id": "resonance-disc",
+      "name": "Resonance Disc",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/laserturbinekillcharge.webp"
+       }
+      ],
+      "what": "Counts kills toward the disc's launch.",
+      "how": "You need 4 kills, and each one only counts for 7 seconds.",
+      "expansion": "base",
+      "stacks": true,
+      "lasts": "7 s",
+      "items": [
+       "resonance-disc"
+      ]
+     },
+     {
+      "id": "tesla-field",
+      "name": "Tesla Field",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/teslafield.webp"
+       }
+      ],
+      "what": "Lightning hits nearby enemies twice a second.",
+      "how": "It is on for 10 seconds, then off for 10. The icon tells you which.",
+      "expansion": "base",
+      "items": [
+       "unstable-tesla-coil"
+      ]
+     },
+     {
+      "id": "war-bonds",
+      "name": "War Bonds",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/extrabossmissile.webp"
+       }
+      ],
+      "what": "The number of missiles waiting for the next boss.",
+      "how": "You get more by earning gold, so collect before you start the teleporter. Each missile takes 2.5% of the boss's maximum health.",
+      "expansion": "sots",
+      "stacks": true,
+      "items": [
+       "war-bonds"
+      ]
+     },
+     {
+      "id": "hikers-boots",
+      "name": "Hiker's Boots",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/critchanceanddamage.webp"
+       }
+      ],
+      "what": "1% crit chance and crit damage per stack.",
+      "how": "You gain stacks by hitting enemies below you. Any hit refreshes the 10 seconds, even from level ground.",
+      "expansion": "ac",
+      "stacks": true,
+      "lasts": "10 s",
+      "items": [
+       "hikers-boots"
+      ]
+     },
+     {
+      "id": "shared-suffering",
+      "name": "Shared Suffering",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/sharedsuffering.webp",
+        "label": "On the enemy"
+       },
+       {
+        "image": "/effects/sharedsufferingstock.webp",
+        "label": "Ready"
+       },
+       {
+        "image": "/effects/sharedsufferingstockempty.webp",
+        "label": "All in use"
+       }
+      ],
+      "what": "Links enemies, so hurting one hurts them all.",
+      "how": "45% of the damage they take goes into a shared pool that hits every linked enemy each 3 seconds. The link has no time limit. You get it back when the enemy dies.",
+      "expansion": "ac",
+      "stacks": true,
+      "items": [
+       "networked-suffering"
+      ]
+     },
+     {
+      "id": "ruin",
+      "name": "Ruin",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/lunardetonator.webp"
+       }
+      ],
+      "what": "Does nothing until you set it off.",
+      "how": "Your hits add stacks, and using the special skill detonates them for 300% damage plus 120% per stack. Hits add none while that skill is on cooldown.",
+      "expansion": "base",
+      "stacks": true,
+      "lasts": "10 s",
+      "from": [
+       "Heretic: Ruin"
+      ],
+      "items": [
+       "essence-of-heresy"
+      ]
+     },
+     {
+      "id": "helfire",
+      "name": "Helfire",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/helfire-tincture.webp"
+       }
+      ],
+      "what": "Burns you, your allies and your enemies.",
+      "how": "Based on your own maximum health: you take 1% per tick, allies half that and enemies 24 times as much. It has no icon in the game but still counts toward Death Mark.",
+      "expansion": "base",
+      "lasts": "3 s",
+      "items": [
+       "helfire-tincture"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "item-defence",
+    "name": "Healing and protection",
+    "effects": [
+     {
+      "id": "medkit",
+      "name": "Medkit",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/medkitheal.webp"
+       }
+      ],
+      "what": "Heals you when the icon disappears, not when it appears.",
+      "how": "Every hit you take restarts the 2 seconds. Under steady fire it never heals, so get out of the way for a moment.",
+      "expansion": "base",
+      "lasts": "2 s",
+      "items": [
+       "medkit"
+      ]
+     },
+     {
+      "id": "opal-armor",
+      "name": "Opal Armor",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/outofcombatarmor.webp"
+       }
+      ],
+      "what": "100 extra armor until something hurts you, which halves that hit.",
+      "how": "It comes back after 7 seconds without damage. Blocked hits do not remove it. Paying health at a shrine does.",
+      "expansion": "sotv",
+      "items": [
+       "oddly-shaped-opal"
+      ]
+     },
+     {
+      "id": "elephant-armor",
+      "name": "Elephant Armor",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/elephantarmorboost.webp"
+       }
+      ],
+      "what": "500 extra armor, so you take a sixth of the damage.",
+      "how": "Void fog and health costs ignore armor and still hurt in full.",
+      "expansion": "base",
+      "lasts": "5 s",
+      "items": [
+       "jade-elephant"
+      ]
+     },
+     {
+      "id": "life-steal",
+      "name": "Life Steal",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/lifesteal.webp"
+       }
+      ],
+      "what": "Heals 20% of the damage you deal.",
+      "how": "Big hits heal the most. It does nothing while your healing is disabled.",
+      "expansion": "base",
+      "lasts": "8 s",
+      "items": [
+       "super-massive-leech"
+      ]
+     },
+     {
+      "id": "weeping-fungus",
+      "name": "Weeping Fungus",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/mushroomvoidactive.webp"
+       }
+      ],
+      "what": "Heals 2% of your health per second while you sprint.",
+      "how": "It stops when you stop sprinting. Skills that end your sprint end the healing too.",
+      "expansion": "sotv",
+      "items": [
+       "weeping-fungus"
+      ]
+     },
+     {
+      "id": "dimensional-aura",
+      "name": "Dimensional Aura",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/teleportonlowhealth.webp"
+       }
+      ],
+      "what": "Ready to save you when you drop below 25% health.",
+      "how": "You get a barrier and an aura that teleports enemies away and makes them bleed for 8 seconds. It then stays used up until the next stage. Avoid Blast Shower during the aura, because a bug ends it early.",
+      "expansion": "sots",
+      "items": [
+       "unstable-transmitter"
+      ]
+     },
+     {
+      "id": "prison-matrix",
+      "name": "Prison Matrix",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/powercubebuff.webp"
+       }
+      ],
+      "what": "50% more base armor.",
+      "how": "Only the armor your survivor starts with counts. Survivors with none, such as Commando, get nothing.",
+      "expansion": "ac",
+      "items": [
+       "prison-matrix"
+      ]
+     },
+     {
+      "id": "parry",
+      "name": "Parry",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/parrying.webp",
+        "label": "Parrying"
+       },
+       {
+        "image": "/effects/sureproc.webp",
+        "label": "Blessing"
+       }
+      ],
+      "what": "Half a second in which you block any hit.",
+      "how": "Time it right and your next skill hit triggers every chance-based item you have, and the equipment recharges 75% faster. Miss and you wait out the full cooldown.",
+      "expansion": "ac",
+      "items": [
+       "deus-ex-machina"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "item-ready",
+    "name": "Ready and recharging",
+    "why": "A cooldown icon counts down in seconds. Blast Shower resets most of these, except Warped Echo.",
+    "effects": [
+     {
+      "id": "elemental-bands",
+      "name": "Elemental Bands",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/elementalringsready.webp",
+        "label": "Ready"
+       },
+       {
+        "image": "/effects/elementalringscooldown.webp",
+        "label": "Recharging"
+       }
+      ],
+      "what": "Your next hit of 400% damage or more sets off the Bands.",
+      "how": "Runald's and Kjaro's always fire together and share the 10 second cooldown. Crits do not help a weak hit reach 400%.",
+      "expansion": "base",
+      "items": [
+       "runalds-band",
+       "kjaros-band"
+      ]
+     },
+     {
+      "id": "singularity-band",
+      "name": "Singularity Band",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/elementalringvoidready.webp",
+        "label": "Ready"
+       },
+       {
+        "image": "/effects/elementalringvoidcooldown.webp",
+        "label": "Recharging"
+       }
+      ],
+      "what": "Your next big hit opens a black hole.",
+      "how": "Same rule as the other Bands: the hit must deal at least 400% damage.",
+      "expansion": "sotv",
+      "items": [
+       "singularity-band"
+      ]
+     },
+     {
+      "id": "safer-spaces",
+      "name": "Safer Spaces",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/bearvoidready.webp",
+        "label": "Ready"
+       },
+       {
+        "image": "/effects/bearvoidcooldown.webp",
+        "label": "Recharging"
+       }
+      ],
+      "what": "Blocks the next hit completely, whatever its size.",
+      "how": "A tiny hit uses it up just like a huge one. It cannot stop void fog or the implosion when a Void Reaver dies.",
+      "expansion": "sotv",
+      "items": [
+       "safer-spaces"
+      ]
+     },
+     {
+      "id": "bens-raincoat",
+      "name": "Ben's Raincoat",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/immunetodebuff.webp",
+        "label": "Ready"
+       },
+       {
+        "image": "/effects/immunetodebuffconsumed.webp",
+        "label": "Recharging"
+       }
+      ],
+      "what": "Blocks the next debuff and gives you barrier instead.",
+      "how": "It stops new debuffs only, and does not remove ones you already have. All charges must be used before it recharges for 5 seconds.",
+      "expansion": "sotv",
+      "items": [
+       "bens-raincoat"
+      ]
+     },
+     {
+      "id": "warped-echo",
+      "name": "Warped Echo",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/delayeddamage.webp",
+        "label": "Ready"
+       },
+       {
+        "image": "/effects/delayeddamagedebuff.webp",
+        "label": "Hits to come"
+       }
+      ],
+      "what": "Splits the next hit into three smaller ones.",
+      "how": "You take 10% less in total, spread over about two seconds. The number shows how many parts are still coming, and only the last one can kill you, so heal between them.",
+      "expansion": "sots",
+      "items": [
+       "warped-echo"
+      ]
+     },
+     {
+      "id": "breaching-fin",
+      "name": "Breaching Fin",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/breachingfinready.webp",
+        "label": "Ready"
+       },
+       {
+        "image": "/effects/breachingfincooldown.webp",
+        "label": "Recharging"
+       },
+       {
+        "image": "/effects/breachingfindamageup.webp",
+        "label": "On the enemy"
+       }
+      ],
+      "what": "Your next hit launches a grounded enemy into the air.",
+      "how": "While it is up there it takes 10% more damage per stack, and each hit uses one stack to bounce it again. It works on bosses.",
+      "expansion": "sots",
+      "items": [
+       "breaching-fin"
+      ]
+     },
+     {
+      "id": "brainstalks",
+      "name": "Brainstalks",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/nocooldowns.webp"
+       }
+      ],
+      "what": "Skills recharge in half a second.",
+      "how": "You get 4 seconds of it for killing an elite. More elites in a row keep it going.",
+      "expansion": "base",
+      "lasts": "4 s",
+      "items": [
+       "brainstalks"
+      ]
+     },
+     {
+      "id": "dream-crucible",
+      "name": "Dream Crucible",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/lowhealthorbspawnerready.webp",
+        "label": "Ready"
+       },
+       {
+        "image": "/effects/lowhealthorbspawnercooldown.webp",
+        "label": "Recharging"
+       }
+      ],
+      "what": "May take the cooldown of another item onto itself.",
+      "how": "10% chance each time another item goes on cooldown. That item is ready again at once, and Crucible waits instead.",
+      "expansion": "hc",
+      "items": [
+       "dream-crucible"
+      ]
+     },
+     {
+      "id": "totem-of-avarice",
+      "name": "Totem of Avarice",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/midastouchready.webp",
+        "label": "Ready"
+       },
+       {
+        "image": "/effects/midastouchcooldown.webp",
+        "label": "Recharging"
+       },
+       {
+        "image": "/effects/midastouchfrozen.webp",
+        "label": "On the enemy"
+       }
+      ],
+      "what": "Your next hit of 400% or more turns enemies to gold.",
+      "how": "Golden enemies cannot move or act for up to 5 seconds. They pay extra if they die in that time. Unlike a freeze, low health does not kill them outright.",
+      "expansion": "hc",
+      "items": [
+       "totem-of-avarice"
+      ]
+     },
+     {
+      "id": "soul-brand",
+      "name": "Soul-Brand",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/malignantattraction.webp",
+        "label": "Building up"
+       },
+       {
+        "image": "/effects/malignantattractionactive.webp",
+        "label": "Branded"
+       },
+       {
+        "image": "/effects/pheromoneexhaustion.webp",
+        "label": "Immune"
+       }
+      ],
+      "what": "Turns the other monsters against the target.",
+      "how": "It takes 10 skill hits. Everything within 40 m then attacks the branded enemy for 5 seconds. Afterwards it cannot be branded again for 15.",
+      "expansion": "hc",
+      "stacks": true,
+      "lasts": "5 s",
+      "items": [
+       "infernal-mark"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "item-stats",
+    "name": "Counters and bonuses",
+    "effects": [
+     {
+      "id": "growth-nectar",
+      "name": "Growth Nectar",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/boostallstats.webp"
+       }
+      ],
+      "what": "4% to all stats for each different buff you have.",
+      "how": "Up to 4 buffs with one copy. Different buffs count, not stacks, and most “ready” icons count too.",
+      "expansion": "sots",
+      "stacks": true,
+      "items": [
+       "growth-nectar"
+      ]
+     },
+     {
+      "id": "collectors-compulsion",
+      "name": "Collector's Compulsion",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/speedonpickup.webp"
+       }
+      ],
+      "what": "3% to all stats for each thing you pick up.",
+      "how": "Up to 3 stacks for 20 seconds, and each pickup resets the timer. Items, coins, orbs and barrels all count.",
+      "expansion": "ac",
+      "stacks": true,
+      "lasts": "20 s",
+      "items": [
+       "collectors-compulsion"
+      ]
+     },
+     {
+      "id": "neutronium-weight",
+      "name": "Neutronium Weight",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/transferdebuffonhit.webp"
+       }
+      ],
+      "what": "30% less damage, attack speed and movement speed, and 35 less armor.",
+      "how": "You only suffer it in combat, until you hit an enemy and the weight moves to them. When they die it jumps to the closest member of the other team, which may be you.",
+      "expansion": "ac",
+      "items": [
+       "neutronium-weight"
+      ]
+     },
+     {
+      "id": "ultimate-meal",
+      "name": "Ultimate Meal",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/ultimatemealboost.webp"
+       }
+      ],
+      "what": "+2 luck at full health.",
+      "how": "Only health counts, so losing shield is fine. After a hit you have 3 seconds to heal back up before it goes.",
+      "expansion": "ac",
+      "items": [
+       "ultimate-meal"
+      ]
+     },
+     {
+      "id": "prayer-beads",
+      "name": "Prayer Beads",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/extrastatsonlevelup.webp"
+       }
+      ],
+      "what": "Counts the stats you have stored.",
+      "how": "You get nothing while you hold the beads. Scrap them or trade them away to collect the health, regeneration and damage.",
+      "expansion": "sots",
+      "stacks": true,
+      "items": [
+       "prayer-beads"
+      ]
+     },
+     {
+      "id": "free-unlock",
+      "name": "Free Unlock",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/freeunlock.webp"
+       }
+      ],
+      "what": "Your next gold purchase is free.",
+      "how": "One stack is spent on whatever you open next, cheap or expensive. Save it for a legendary chest.",
+      "expansion": "sots",
+      "stacks": true,
+      "items": [
+       "longstanding-solitude"
+      ]
+     },
+     {
+      "id": "earthbound-vessel",
+      "name": "Earthbound Vessel",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/rechargeableextrajumpcounter.webp"
+       }
+      ],
+      "what": "The number of extra jumps left.",
+      "how": "Each jump you have not used gives 5 armor. They recharge after a few seconds on the ground.",
+      "expansion": "hc",
+      "stacks": true,
+      "items": [
+       "earthbound-vessel"
+      ]
+     },
+     {
+      "id": "whispering-fragment",
+      "name": "Whispering Fragment",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/wisponkillcounter.webp"
+       }
+      ],
+      "what": "Counts kills toward the next spirit.",
+      "how": "At 5 kills a spirit joins you and the count starts over.",
+      "expansion": "hc",
+      "stacks": true,
+      "items": [
+       "whispering-fragment"
+      ]
+     },
+     {
+      "id": "ritual-helmet",
+      "name": "Ritual Helmet",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/sprintdamagecooldown.webp",
+        "label": "Charging"
+       },
+       {
+        "image": "/effects/sprintdamageready.webp",
+        "label": "Skull active"
+       },
+       {
+        "image": "/effects/sprintdamagespeed.webp",
+        "label": "Speed"
+       }
+      ],
+      "what": "Sprint to charge a skull that rams enemies.",
+      "how": "Every 10 m adds a charge, and at 10 the skull appears. It hits harder the faster you move. The speed fades quickly when you stop sprinting.",
+      "expansion": "hc",
+      "stacks": true,
+      "items": [
+       "ritual-helmet"
+      ]
+     },
+     {
+      "id": "clarity",
+      "name": "Clarity",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/clarity.webp"
+       }
+      ],
+      "what": "Skill and equipment cooldowns are 75% shorter.",
+      "how": "An equipment recharge that starts during it stays short, so use yours before it ends.",
+      "expansion": "hc",
+      "lasts": "10 s",
+      "items": [
+       "clarity"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "item-hexes",
+    "name": "Hexes",
+    "why": "Hexes hurt the holder. Hex of Misfortune is not here because it hands out random debuffs from the rest of this page.",
+    "effects": [
+     {
+      "id": "hex-of-leaping",
+      "name": "Hex of Leaping",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/weakasshamstringjumpreduction.webp"
+       }
+      ],
+      "what": "Each jump makes the next one lower.",
+      "how": "Four quick jumps halve your jump power. Wait 6 seconds and it returns to normal.",
+      "expansion": "hc",
+      "stacks": true,
+      "lasts": "6 s",
+      "items": [
+       "hex-of-leaping"
+      ]
+     },
+     {
+      "id": "hex-of-patience",
+      "name": "Hex of Patience",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/outoftpradius.webp"
+       }
+      ],
+      "what": "You lose health while you are outside the teleporter's circle.",
+      "how": "It starts at 1% per second and climbs every 10 seconds. It affects your allies too.",
+      "expansion": "hc",
+      "items": [
+       "hex-of-patience"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "elites",
+  "name": "Elite effects",
+  "why": "The icon shows which elite power someone has. You can get them too, from elite equipment or by killing an elite with Wake of Vultures.",
+  "groups": [
+   {
+    "id": "elite-types",
+    "name": "Elite types",
+    "effects": [
+     {
+      "id": "blazing",
+      "name": "Blazing",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixred.webp"
+       }
+      ],
+      "what": "Sets targets on fire and leaves a burning trail.",
+      "how": "Do not chase it in a straight line, because the trail hurts too. The burn stops your regeneration.",
+      "expansion": "base",
+      "items": [
+       "ifrits-distinction",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "overloading",
+      "name": "Overloading",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixblue.webp"
+       }
+      ],
+      "what": "Sticks a bomb on whatever it hits.",
+      "how": "The bomb goes off 1.5 seconds later for half the hit's damage. Half of its health is shield, which returns if you leave it alone for 7 seconds.",
+      "expansion": "base",
+      "items": [
+       "silence-between-two-strikes",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "glacial",
+      "name": "Glacial",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixwhite.webp"
+       }
+      ],
+      "what": "Slows what it hits, and leaves an ice bomb when it dies.",
+      "how": "The bomb explodes 2 seconds later and freezes you within 12 m. Back off after the kill.",
+      "expansion": "base",
+      "items": [
+       "her-biting-embrace",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "mending",
+      "name": "Mending",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixearth.webp"
+       }
+      ],
+      "what": "Heals the closest hurt ally.",
+      "how": "Kill it first, or its friends never go down. It leaves a core that heals everyone nearby, you included. Mending elites cannot heal each other.",
+      "expansion": "sotv",
+      "items": [
+       "his-reassurance",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "gilded",
+      "name": "Gilded",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixaurelionite.webp"
+       }
+      ],
+      "what": "Knocks gold out of you and raises spikes from the ground.",
+      "how": "Pick up the nugget within 10 seconds to get your gold back. The middle of the spikes hurts ten times more than the edge.",
+      "expansion": "sots",
+      "items": [
+       "aurelionites-blessing",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "malachite",
+      "name": "Malachite",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixpoison.webp"
+       }
+      ],
+      "what": "Turns off your healing for 8 seconds when it hits you.",
+      "how": "It also throws spiked balls and leaves a spike-shooting urchin behind when it dies. Keep your distance and finish it quickly.",
+      "expansion": "base",
+      "items": [
+       "nkuhanas-retort",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "celestine",
+      "name": "Celestine",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixhaunted.webp",
+        "label": "The elite"
+       },
+       {
+        "image": "/effects/affixhauntedrecipient.webp",
+        "label": "Hidden allies"
+       }
+      ],
+      "what": "Makes nearby allies invisible and slows what it hits.",
+      "how": "It cannot hide itself, so go for the visible one. Hidden enemies can still be hit, and homing attacks still find them.",
+      "expansion": "base",
+      "items": [
+       "spectral-circlet",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "twisted",
+      "name": "Twisted",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixbead.webp"
+       }
+      ],
+      "what": "Links to 5 allies and gives each 300 armor.",
+      "how": "Hitting linked allies charges a spike ball that flies at you after 10 hits. Attack the Twisted elite instead, because it is not protected itself.",
+      "expansion": "sots",
+      "items": [
+       "his-spiteful-boon",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "collective",
+      "name": "Collective",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixcollective.webp",
+        "label": "The elite"
+       },
+       {
+        "image": "/effects/collectivesharebuff.webp",
+        "label": "Allies inside"
+       }
+      ],
+      "what": "A 30 m dome that stops attacks from outside.",
+      "how": "Walk in and hit it with a skill to drop the dome for 8 seconds. Allies inside have 25% shorter cooldowns. When it dies, the blast turns off your items for 2.5 seconds.",
+      "expansion": "ac",
+      "items": [
+       "of-one-mind",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "stygian",
+      "name": "Stygian",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixdeath.webp",
+        "label": "The elite"
+       },
+       {
+        "image": "/effects/elitedeathaffixonexpire.webp",
+        "label": "About to turn"
+       }
+      ],
+      "what": "Raises the dead near it as ghosts.",
+      "how": "Up to 3 at a time, for 15 seconds each. Kill the Stygian and all its ghosts vanish. A monster with the “about to turn” icon becomes one in 8 seconds unless you kill it first.",
+      "expansion": "hc",
+      "items": [
+       "nkuhanas-rebirth",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "perfected",
+      "name": "Perfected",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixlunar.webp"
+       }
+      ],
+      "what": "All health becomes shield, and hits cripple you.",
+      "how": "The shield fills back up after 7 seconds without damage, so do not stop halfway. You mostly meet these in Commencement. If you hold the power yourself, healing based on your maximum health does almost nothing.",
+      "expansion": "base",
+      "items": [
+       "shared-design",
+       "wake-of-vultures"
+      ]
+     },
+     {
+      "id": "voidtouched",
+      "name": "Voidtouched",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/affixvoid.webp"
+       }
+      ],
+      "what": "Applies Collapse and blocks a hit every 15 seconds.",
+      "how": "Break the block with a weak hit before you use a strong one. When it dies a Void Infestor crawls out and can take over another monster.",
+      "expansion": "sotv",
+      "items": [
+       "wake-of-vultures"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": "world",
+  "name": "Enemy, boss and stage effects",
+  "why": "Things only monsters, bosses or places do to you.",
+  "groups": [
+   {
+    "id": "enemies",
+    "name": "Enemies",
+    "effects": [
+     {
+      "id": "beetle-juice",
+      "name": "Beetle Juice",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/beetlejuice.webp"
+       }
+      ],
+      "what": "5% less damage, attack speed and movement speed per stack.",
+      "how": "Each new stack refreshes the rest, and it all clears after 2 seconds away. The small flying beetles she sends out carry it, so get away from them.",
+      "expansion": "base",
+      "stacks": true,
+      "lasts": "2 s",
+      "from": [
+       "Beetle Queen"
+      ]
+     },
+     {
+      "id": "accelerant",
+      "name": "Accelerant",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/accelerant.webp"
+       }
+      ],
+      "what": "Covered in fuel. Any fire makes you explode.",
+      "how": "The blast hits everyone within 12 m and sets off others who have it. Stay away from burning things until it fades.",
+      "expansion": "ac",
+      "from": [
+       "Solus Scorcher"
+      ]
+     },
+     {
+      "id": "inventory-disabled",
+      "name": "Inventory Disabled",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/inventorydisable.webp"
+       }
+      ],
+      "what": "All your items and equipment stop working.",
+      "how": "Your survivor's own skills still work. Play safe until it ends.",
+      "expansion": "ac",
+      "from": [
+       "Solus Invalidator",
+       "Alloy Hunter",
+       "Collective elites, when they die",
+       "Neural Sanctum"
+      ]
+     },
+     {
+      "id": "lynx-poison",
+      "name": "Lynx Poison",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/lynxpoison.webp"
+       }
+      ],
+      "what": "A short poison from Lynx Assassins.",
+      "how": "Each hit adds another one, and unlike Acrid's Poison it can kill you.",
+      "expansion": "hc",
+      "lasts": "3 s",
+      "from": [
+       "Lynx Assassin"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "bosses",
+    "name": "Bosses",
+    "effects": [
+     {
+      "id": "overheat",
+      "name": "Overheat",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/overheat.webp"
+       }
+      ],
+      "what": "A warning that you are standing in the heat.",
+      "how": "From the third stack you start to burn, and each stack more makes it worse. Get behind something solid, and it fades in 2 seconds.",
+      "expansion": "base",
+      "stacks": true,
+      "lasts": "2 s",
+      "from": [
+       "Grandparent",
+       "Solus Wing"
+      ]
+     },
+     {
+      "id": "coolant",
+      "name": "Coolant",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/brittle.webp"
+       }
+      ],
+      "what": "Puts out every burn and all Overheat.",
+      "how": "Look for the Coolant Distributors in the Solus Wing fight.",
+      "expansion": "ac",
+      "from": [
+       "Solus Wing: Coolant Distributors"
+      ]
+     },
+     {
+      "id": "weakpoint-destroyed",
+      "name": "Weakpoint Destroyed",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/soluswingweakpointdestroyed.webp"
+       }
+      ],
+      "what": "Solus Wing permanently loses armor.",
+      "how": "Each Memory Module you destroy costs it about a fifth of its health and makes everything after hit harder.",
+      "expansion": "ac",
+      "stacks": true,
+      "from": [
+       "Solus Wing"
+      ]
+     },
+     {
+      "id": "skills-disabled",
+      "name": "Skills Disabled",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/disableallskills.webp"
+       }
+      ],
+      "what": "You cannot use skills or equipment.",
+      "how": "It lasts for minutes, so do not wait it out. Break an Aurelionite Geode to clear it, and save one near you for phase 3. Ben's Raincoat can block it if it is ready.",
+      "expansion": "sots",
+      "from": [
+       "False Son, phase 3"
+      ]
+     },
+     {
+      "id": "full-shield",
+      "name": "Full Shield",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/engishield.webp"
+       }
+      ],
+      "what": "A shield as big as its whole health bar.",
+      "how": "It is extra health you have to get through first.",
+      "expansion": "base",
+      "from": [
+       "Alloy Worship Unit"
+      ]
+     },
+     {
+      "id": "throne-shield",
+      "name": "Throne Shield",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/brotherthroneshield.webp"
+       }
+      ],
+      "what": "Mithrix cannot be hurt.",
+      "how": "You see it in phase 2, while he sits on his throne. Kill his army to bring him back into the fight.",
+      "expansion": "base",
+      "from": [
+       "Mithrix, phase 2"
+      ]
+     },
+     {
+      "id": "unmovable",
+      "name": "Unmovable",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/immunetophysicsforces.webp"
+       }
+      ],
+      "what": "Knockback and pulls do nothing to Mithrix.",
+      "how": "He gets it while he dashes, at Karma 4 or higher.",
+      "expansion": "base",
+      "from": [
+       "Mithrix"
+      ]
+     },
+     {
+      "id": "siphon",
+      "name": "Siphon",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/reaperhealthreductiondebuff.webp"
+       }
+      ],
+      "what": "1% less maximum health for every second you are being drained.",
+      "how": "It keeps adding up until the Anima Harvester dies, and then you get everything back.",
+      "expansion": "hc",
+      "stacks": true,
+      "from": [
+       "Anima Harvester"
+      ]
+     }
+    ]
+   },
+   {
+    "id": "places",
+    "name": "Stages and events",
+    "effects": [
+     {
+      "id": "void-fog",
+      "name": "Void Fog",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/voidfog.webp",
+        "label": "Fog"
+       },
+       {
+        "image": "/effects/voidfogstrong.webp",
+        "label": "Strong fog"
+       }
+      ],
+      "what": "You lose health for as long as you stand in it.",
+      "how": "It gets worse the longer you stay, except in the Void Fields. Armor, blocks and immunity do not help. The icon stays for a few seconds after you leave, but the damage stops at once.",
+      "expansion": "sotv",
+      "from": [
+       "Void Fields",
+       "Void Locus",
+       "Void Seeds",
+       "Simulacrum",
+       "Voidling"
+      ]
+     },
+     {
+      "id": "extra-life",
+      "name": "Extra Life",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/extralifebuff.webp"
+       }
+      ],
+      "what": "You come back to life once.",
+      "how": "It only lasts until the end of the stage. It comes with Soul Cost, which takes part of your maximum health.",
+      "expansion": "sots",
+      "lasts": "This stage",
+      "from": [
+       "Shrine of Shaping"
+      ]
+     },
+     {
+      "id": "vengeful",
+      "name": "Vengeful",
+      "kind": "buff",
+      "icons": [
+       {
+        "image": "/effects/vengefulrage.webp"
+       }
+      ],
+      "what": "40% attack speed and 20% shorter cooldowns when an ally dies.",
+      "how": "Another death resets the time but does not add to it.",
+      "expansion": "hc",
+      "lasts": "15 s",
+      "items": [
+       "vengeful-spirit"
+      ]
+     },
+     {
+      "id": "bog-slow",
+      "name": "Bog Slow",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/bogslow.webp"
+       }
+      ],
+      "what": "Slowed by a third while you stand in the water.",
+      "how": "It ends when you get out.",
+      "expansion": "hc",
+      "from": [
+       "Winnowing of Mortality"
+      ]
+     },
+     {
+      "id": "wake-target",
+      "name": "Wake Target",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/waketarget.webp"
+       }
+      ],
+      "what": "Marks the Soul Conduit that monsters are heading for.",
+      "how": "Go there and defend it during this wave.",
+      "expansion": "hc",
+      "from": [
+       "The Wake"
+      ]
+     },
+     {
+      "id": "reincarnation-mark",
+      "name": "Reincarnation Mark",
+      "kind": "debuff",
+      "icons": [
+       {
+        "image": "/effects/sacrificeritualmarked.webp"
+       }
+      ],
+      "what": "Shows that you are standing in a ritual circle.",
+      "how": "The icon does nothing by itself.",
+      "expansion": "hc",
+      "from": [
+       "Reincarnation ritual"
+      ],
+      "items": [
+       "reincarnation"
+      ]
+     }
+    ]
+   }
+  ]
+ }
+]

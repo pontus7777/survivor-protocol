@@ -25,7 +25,7 @@ export function SiteHeader() {
                 key={href}
                 href={href}
                 aria-current={active ? "page" : undefined}
-                className="flex min-h-11 grow basis-1/3 items-center justify-center border-b-2 border-transparent px-3 font-label text-lg font-medium text-mute hover:text-ink aria-[current=page]:border-ember aria-[current=page]:text-ink sm:grow-0 sm:basis-auto lg:min-h-16"
+                className="flex min-h-11 grow basis-1/3 items-center justify-center border-b-2 border-transparent px-3 font-label text-lg lg:px-2 xl:px-3 font-medium text-mute hover:text-ink aria-[current=page]:border-ember aria-[current=page]:text-ink sm:grow-0 sm:basis-auto lg:min-h-16"
               >
                 {label}
               </Link>

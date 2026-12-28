@@ -1,0 +1,78 @@
+import type { Metadata } from "next";
+import { EffectBrowser } from "@/components/effect-browser";
+import { PageTitle } from "@/components/page-title";
+import { getItems } from "@/lib/data";
+import { effectSections } from "@/lib/effects";
+import { wikiUrl } from "@/lib/game";
+
+export const metadata: Metadata = {
+  title: "Risk of Rain 2 Status Effects: Buffs and Debuffs Explained",
+  description:
+    "What every buff and debuff icon in Risk of Rain 2 (RoR2) means, how it stacks, how long it lasts and how to get rid of it.",
+};
+
+const rules = [
+  [
+    "The number is the stack count",
+    "More stacks usually mean a stronger effect. On a cooldown icon the number is the seconds left.",
+  ],
+  [
+    "Some stacks refresh, some don't",
+    "A new stack of Bleed resets the timer on all of them. Burn and Blight stacks each run out on their own.",
+  ],
+  [
+    "Weak hits apply shorter effects",
+    "Every attack has a proc coefficient. At 0.5, most debuffs last half as long and items trigger half as often.",
+  ],
+  [
+    "Damage over time triggers nothing",
+    "Burn, Bleed and the rest never set off on-hit items. Only the hit that applied them can.",
+  ],
+  [
+    "Stun, shock and freeze are not debuffs",
+    "They don't count toward Death Mark. A frozen enemy below 30% health dies at once, and most bosses can't be frozen.",
+  ],
+  [
+    "Two items deal with debuffs",
+    "Blast Shower removes the ones with a timer, and Ben's Raincoat blocks new ones. Neither helps against permanent effects or void fog.",
+  ],
+];
+
+export default async function StatusEffectsPage() {
+  const used = new Set(effectSections.flatMap((s) => s.groups.flatMap((g) => g.effects.flatMap((e) => e.items ?? []))));
+  const items = (await getItems())
+    .filter((i) => used.has(i.slug))
+    .map(({ slug, name, image, rarity }) => ({ slug, name, image, rarity }));
+  return (
+    <div className="mx-auto max-w-7xl px-4 sm:px-6">
+      <PageTitle title="Status effects">
+        What the icons above your health bar mean, and how each buff and debuff really behaves.
+      </PageTitle>
+
+      <section aria-labelledby="rules" className="mb-12">
+        <h2 id="rules" className="mb-4 text-3xl">
+          Six rules that explain most of it
+        </h2>
+        <dl className="grid gap-x-10 gap-y-5 border-t border-line pt-5 sm:grid-cols-2 lg:grid-cols-3">
+          {rules.map(([rule, why]) => (
+            <div key={rule}>
+              <dt className="font-label text-xl font-medium">{rule}</dt>
+              <dd className="mt-1 text-mute">{why}</dd>
+            </div>
+          ))}
+        </dl>
+      </section>
+
+      <EffectBrowser sections={effectSections} items={items} />
+
+      <p className="mt-10 text-mute">
+        Numbers and icons from the{" "}
+        <a className="text-ink underline underline-offset-4" href={wikiUrl("Status Effects")}>
+          Risk of Rain 2 Wiki
+        </a>
+        . Many effects have no official name, so some names here are the wiki&apos;s or ours. Effects that are hidden or
+        unused in the game are left out.
+      </p>
+    </div>
+  );
+}
