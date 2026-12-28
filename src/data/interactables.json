@@ -2141,6 +2141,7 @@
     {
       "id": "gunner-drone",
       "name": "Gunner Drone",
+      "image": "/skills/gunner-drone-mk-2.webp",
       "group": "drones",
       "expansion": "base",
       "icon": "crosshair",
@@ -2171,6 +2172,7 @@
     {
       "id": "healing-drone",
       "name": "Healing Drone",
+      "image": "/skills/healing-drone-mk-2.webp",
       "group": "drones",
       "expansion": "base",
       "icon": "heart",
@@ -2242,6 +2244,7 @@
     {
       "id": "transport-drone",
       "name": "Transport Drone",
+      "image": "/skills/transport-drone-mk-2.webp",
       "group": "drones",
       "expansion": "ac",
       "icon": "package-open",
@@ -3155,6 +3158,7 @@
     },
     {
       "name": "Null Portal",
+      "image": "/interactables/null-portal.webp",
       "expansion": "base",
       "color": "#b06be0",
       "to": "[[Void Fields]]",

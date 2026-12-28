@@ -86,11 +86,16 @@ export default async function InteractablesPage() {
         <ul className="grid gap-3 md:grid-cols-2 xl:grid-cols-3">
           {portals.map((p) => (
             <li key={p.name} className="flex gap-4 bg-panel p-4 sm:p-5">
-              <span
-                aria-hidden
-                className="mt-1 h-14 w-9 shrink-0 rounded-[50%] border-3"
-                style={{ borderColor: p.color, background: `radial-gradient(${p.color}66, transparent 75%)` }}
-              />
+              {p.image ? (
+                // eslint-disable-next-line @next/next/no-img-element
+                <img src={p.image} alt="" loading="lazy" className="mt-1 h-14 w-9 shrink-0 rounded-[50%] object-cover" />
+              ) : (
+                <span
+                  aria-hidden
+                  className="mt-1 h-14 w-9 shrink-0 rounded-[50%] border-3"
+                  style={{ borderColor: p.color, background: `radial-gradient(${p.color}66, transparent 75%)` }}
+                />
+              )}
               <div>
                 <h3 className="flex flex-wrap items-center gap-x-3 text-2xl">
                   {p.name}

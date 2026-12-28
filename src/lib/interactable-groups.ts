@@ -49,6 +49,8 @@ export interface Portal {
   name: string;
   expansion: ExpansionId;
   color: string;
+  /** Shown in an oval frame instead of the drawn portal. */
+  image?: string;
   to: string;
   how: string;
 }
