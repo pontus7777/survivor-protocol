@@ -260,3 +260,5 @@ export interface MonsterPage {
   doubts: { question: string; why: string }[];
   wiki: string;
 }
+
+export type MonsterLinks = Record<string, Pick<MonsterPage, "slug" | "icon"> | undefined>;

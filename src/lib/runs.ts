@@ -1,6 +1,6 @@
 import enemyTips from "@/data/enemy-tips.json";
 import gameIds from "@/data/game-ids.json";
-import type { ExpansionId } from "./types";
+import type { ExpansionId, MonsterLinks } from "./types";
 
 export type Outcome = "win" | "loss" | "obliterated" | "other";
 export type GameMode = "classic" | "eclipse" | "simulacrum" | "prismatic-trials";
@@ -154,15 +154,28 @@ export interface Threat {
   /** Dealt the final blow. */
   killer: boolean;
   tip?: string;
+  /** Its own page, for monsters that have one. */
+  page?: MonsterLinks[string];
 }
 
 /** What hurt a player, most damage first. Several forms of one enemy count together. */
-export function threats(player: PlayerUpload, survivors: { slug: string; name: string }[]): Threat[] {
+export function threats(
+  player: PlayerUpload,
+  survivors: { slug: string; name: string }[],
+  pages: MonsterLinks,
+): Threat[] {
   const found = new Map<string, Threat>();
   const add = (source: string, damage: number, killer: boolean) => {
     const own = survivorIds[source] === player.survivor_slug;
     const name = own ? "Themselves" : killerName(source, survivors);
-    const threat = found.get(name) ?? { name, damage: 0, killer: false, tip: own ? selfTip : monsters[source] && tips[name] };
+    const monster = !own && source in monsters;
+    const threat = found.get(name) ?? {
+      name,
+      damage: 0,
+      killer: false,
+      tip: own ? selfTip : monster ? tips[name] : undefined,
+      page: monster ? (pages[source] ?? pages[name]) : undefined,
+    };
     threat.damage += damage;
     threat.killer ||= killer;
     found.set(name, threat);

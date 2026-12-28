@@ -4,6 +4,7 @@ import { Suspense } from "react";
 import { CopyLink } from "@/components/copy-link";
 import { RunDetails } from "@/components/run-details";
 import { getItems, getSurvivors } from "@/lib/data";
+import { monsterLinks } from "@/lib/monsters";
 import { getRun } from "@/lib/run-data";
 import { difficultyNames, formatTime, outcomes, teamName } from "@/lib/runs";
 
@@ -54,7 +55,7 @@ async function RunContent({ id }: { id: string }) {
         </h1>
         <CopyLink />
       </header>
-      <RunDetails run={run} items={items} survivors={survivors} />
+      <RunDetails run={run} items={items} survivors={survivors} monsters={monsterLinks} />
       <p className="mt-8 text-mute">
         Read from a run report a player uploaded. <Link href="/runs" className="text-ink underline underline-offset-4">Upload your own runs</Link>
       </p>
