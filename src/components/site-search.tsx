@@ -127,7 +127,7 @@ export function SiteSearch() {
             {failed
               ? "The search list didn't load. Check your connection and open the search again."
               : !text
-                ? "Find any item, survivor, monster, stage or status effect."
+                ? "Find any item, survivor, monster, stage, chest, shrine or status effect."
                 : !entries
                   ? "Loading…"
                   : found.length

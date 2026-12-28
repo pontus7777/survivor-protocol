@@ -1,0 +1,3247 @@
+{
+  "interactables": [
+    {
+      "id": "small-chest",
+      "name": "Chest",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "package",
+      "pay": "gold",
+      "what": "Drops one random item.",
+      "how": [
+        "The cheapest steady source of items. Most of what you own will come from these."
+      ],
+      "aliases": [
+        "Small Chest"
+      ],
+      "gold": [
+        {
+          "base": 25
+        }
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "common",
+              "percent": 79.2
+            },
+            {
+              "what": "uncommon",
+              "percent": 19.8
+            },
+            {
+              "what": "legendary",
+              "percent": 0.99
+            }
+          ]
+        }
+      ],
+      "items": [
+        "sale-star"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "solutional-haunt",
+        "gilded-coast",
+        "bulwarks-ambry",
+        "void-fields",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "large-chest",
+      "name": "Large Chest",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "package-plus",
+      "pay": "gold",
+      "what": "Drops one uncommon or legendary item, never a common one.",
+      "how": [
+        "Costs as much as two Chests, but has 20 times their chance of a legendary."
+      ],
+      "gold": [
+        {
+          "base": 50
+        }
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "uncommon",
+              "percent": 80
+            },
+            {
+              "what": "legendary",
+              "percent": 20
+            }
+          ]
+        }
+      ],
+      "items": [
+        "sale-star"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "prime-meridian",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "solutional-haunt",
+        "bulwarks-ambry",
+        "void-fields",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "category-chest",
+      "name": "Category Chests",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "swatch-book",
+      "pay": "gold",
+      "what": "A Chest that only holds damage, healing or utility items.",
+      "how": [
+        "Red with three bullets is damage, green with a cross is healing, purple with circles is utility.",
+        "Costs 20% more than a Chest. Worth it when you know what your build is missing."
+      ],
+      "aliases": [
+        "Damage Chest",
+        "Healing Chest",
+        "Utility Chest"
+      ],
+      "gold": [
+        {
+          "base": 30
+        }
+      ],
+      "items": [
+        "sale-star"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry"
+      ]
+    },
+    {
+      "id": "large-category-chest",
+      "name": "Large Category Chests",
+      "group": "chests",
+      "expansion": "sotv",
+      "icon": "swatch-book",
+      "pay": "gold",
+      "what": "A Large Chest that only holds damage, healing or utility items.",
+      "how": [
+        "Same colors and symbols as the smaller ones."
+      ],
+      "aliases": [
+        "Large Damage Chest",
+        "Large Healing Chest",
+        "Large Utility Chest"
+      ],
+      "gold": [
+        {
+          "base": 60
+        }
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "uncommon",
+              "percent": 80
+            },
+            {
+              "what": "legendary",
+              "percent": 20
+            }
+          ]
+        }
+      ],
+      "items": [
+        "sale-star"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery"
+      ]
+    },
+    {
+      "id": "legendary-chest",
+      "name": "Legendary Chest",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "crown",
+      "pay": "gold",
+      "what": "Always drops a legendary item.",
+      "how": [
+        "Very rare as a random find. [[Abyssal Depths]], [[Sundered Grove]], [[Repurposed Crater]] and [[Conduit Canyon]] always have one, and their pages show where."
+      ],
+      "gold": [
+        {
+          "base": 400
+        }
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "legendary",
+              "percent": 100
+            }
+          ]
+        }
+      ],
+      "items": [
+        "sale-star"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry",
+        "the-simulacrum"
+      ],
+      "from": "Stage 4"
+    },
+    {
+      "id": "adaptive-chest",
+      "name": "Adaptive Chest",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "refresh-cw",
+      "pay": "gold",
+      "what": "Cycles through items faster and faster. Interact again to take the one on show.",
+      "how": [
+        "If you don't choose, it drops the 30th item.",
+        "In single player, pausing the game also pauses the cycle, so you can stop on the item you want.",
+        "[[Sale Star]] copies the item you picked instead of adding a random one."
+      ],
+      "gold": [
+        {
+          "base": 50
+        }
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "common",
+              "percent": 63.06
+            },
+            {
+              "what": "uncommon",
+              "percent": 27.03
+            },
+            {
+              "what": "legendary",
+              "percent": 0.9
+            },
+            {
+              "what": "equipment",
+              "percent": 9.01
+            }
+          ],
+          "title": "What each item in the cycle can be"
+        }
+      ],
+      "items": [
+        "sale-star"
+      ],
+      "stages": [
+        "shattered-abodes",
+        "aphelian-sanctuary",
+        "rallypoint-delta",
+        "scorched-acres",
+        "damp-caverns",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "conduit-canyon",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "cloaked-chest",
+      "name": "Cloaked Chest",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "eye-off",
+      "pay": "free",
+      "what": "A free Chest that is almost invisible.",
+      "how": [
+        "Look for a slight ripple in the background, or for the prompt when you walk past.",
+        "A [[Radar Scanner]] shows it. So does the teleporter event, which wraps locked chests in orange spikes.",
+        "There is always one in the loot vault of [[Solutional Haunt]]."
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "common",
+              "percent": 79.2
+            },
+            {
+              "what": "uncommon",
+              "percent": 19.8
+            },
+            {
+              "what": "legendary",
+              "percent": 0.99
+            }
+          ]
+        }
+      ],
+      "items": [
+        "radar-scanner"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "solutional-haunt",
+        "bulwarks-ambry",
+        "void-fields",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "multishop",
+      "name": "Multishop Terminal",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "store",
+      "pay": "gold",
+      "what": "Three items side by side. Buy one and the other two lock.",
+      "how": [
+        "One item is always shown. Each of the others has a 20% chance to be a question mark.",
+        "With an [[Executive Card]] ready, the others stay open and you can buy all three."
+      ],
+      "aliases": [
+        "Triple Shop"
+      ],
+      "gold": [
+        {
+          "base": 25,
+          "label": "Common"
+        },
+        {
+          "base": 50,
+          "label": "Uncommon"
+        }
+      ],
+      "items": [
+        "executive-card"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry",
+        "void-fields"
+      ]
+    },
+    {
+      "id": "equipment-barrel",
+      "name": "Equipment Barrel",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "cylinder",
+      "pay": "gold",
+      "what": "Drops one random piece of equipment.",
+      "how": [],
+      "gold": [
+        {
+          "base": 25
+        }
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "equipment",
+              "percent": 100
+            }
+          ]
+        }
+      ],
+      "items": [
+        "sale-star"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry",
+        "void-fields",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "equipment-multishop",
+      "name": "Equipment Multishop Terminal",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "store",
+      "pay": "gold",
+      "what": "Three pieces of equipment side by side. Buy one and the other two lock.",
+      "how": [
+        "Costs twice as much as an Equipment Barrel, but you see what you get.",
+        "[[Conduit Canyon]] always has one, past the large force field."
+      ],
+      "aliases": [
+        "Equipment Triple Shop"
+      ],
+      "gold": [
+        {
+          "base": 50
+        }
+      ],
+      "items": [
+        "executive-card"
+      ],
+      "stages": [
+        "scorched-acres",
+        "sulfur-pools",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "temporary-item-distributor",
+      "name": "Temporary Item Distributor",
+      "group": "chests",
+      "expansion": "ac",
+      "icon": "timer",
+      "pay": "gold",
+      "what": "Sells five temporary copies of the item it shows.",
+      "how": [
+        "The copies last 6 minutes and 40 seconds in total.",
+        "The price is the same for every rarity, so a legendary here is a bargain.",
+        "With a [[Substandard Duplicator]] you get ten copies."
+      ],
+      "gold": [
+        {
+          "base": 25
+        }
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "common",
+              "percent": 79.2
+            },
+            {
+              "what": "uncommon",
+              "percent": 19.8
+            },
+            {
+              "what": "legendary",
+              "percent": 0.99
+            }
+          ]
+        }
+      ],
+      "items": [
+        "substandard-duplicator"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery"
+      ]
+    },
+    {
+      "id": "lunar-pod",
+      "name": "Lunar Pod",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "moon",
+      "pay": "lunar",
+      "what": "Drops a random lunar item or lunar equipment that you have unlocked.",
+      "how": [
+        "The ones in the [[Bazaar Between Time]] show what they hold and cost 2 Lunar Coins."
+      ],
+      "aliases": [
+        "Lunar Bud"
+      ],
+      "cost": "1 Lunar Coin",
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "commencement",
+        "bulwarks-ambry",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "rusty-lockbox",
+      "name": "Rusty Lockbox",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "key-round",
+      "pay": "items",
+      "what": "Uses up a Rusted Key and drops what a Large Chest would.",
+      "how": [
+        "Each stage has one for every player who arrives with a key. More keys don't add more boxes."
+      ],
+      "cost": "1 Rusted Key",
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "uncommon",
+              "percent": 80
+            },
+            {
+              "what": "legendary",
+              "percent": 20
+            }
+          ]
+        }
+      ],
+      "items": [
+        "rusted-key",
+        "sale-star"
+      ]
+    },
+    {
+      "id": "encrusted-cache",
+      "name": "Encrusted Cache",
+      "group": "chests",
+      "expansion": "sotv",
+      "icon": "key-round",
+      "pay": "items",
+      "what": "Uses up an Encrusted Key and lets you pick one of three void items.",
+      "how": [
+        "Each stage has one for every player who arrives with a key.",
+        "The game's own text says 60, 30 and 10%, but the wiki found other numbers in its data. These are the real chances."
+      ],
+      "cost": "1 Encrusted Key",
+      "chances": [
+        {
+          "title": "Each of the three choices",
+          "odds": [
+            {
+              "what": "common",
+              "label": "Void common",
+              "percent": 42.4
+            },
+            {
+              "what": "uncommon",
+              "label": "Void uncommon",
+              "percent": 50.8
+            },
+            {
+              "what": "legendary",
+              "label": "Void legendary",
+              "percent": 6.8
+            }
+          ]
+        }
+      ],
+      "items": [
+        "encrusted-key"
+      ]
+    },
+    {
+      "id": "crashed-multishop",
+      "name": "Crashed Multishop “Delivery”",
+      "group": "chests",
+      "expansion": "sotv",
+      "icon": "truck",
+      "pay": "free",
+      "what": "A free shop with two items. Take one.",
+      "how": [
+        "Each stage has one for every player who arrives with a Shipping Request Form.",
+        "More forms don't add shops, they improve the items. With five, a legendary goes from 1% to 12%.",
+        "One item is a question mark. An [[Executive Card]] lets you take both."
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "common",
+              "percent": 79
+            },
+            {
+              "what": "uncommon",
+              "percent": 20
+            },
+            {
+              "what": "legendary",
+              "percent": 1
+            }
+          ],
+          "title": "With 1 form"
+        },
+        {
+          "odds": [
+            {
+              "what": "common",
+              "percent": 39
+            },
+            {
+              "what": "uncommon",
+              "percent": 49
+            },
+            {
+              "what": "legendary",
+              "percent": 12
+            }
+          ],
+          "title": "With 5 forms"
+        }
+      ],
+      "items": [
+        "shipping-request-form",
+        "executive-card"
+      ]
+    },
+    {
+      "id": "scavenger-backpack",
+      "name": "Scavenger's Backpack",
+      "group": "chests",
+      "expansion": "base",
+      "icon": "backpack",
+      "pay": "free",
+      "what": "Drops ten items at once.",
+      "how": [
+        "Left behind by a [[Scavenger]], which can appear from Stage 6.",
+        "The items pop out around the bag, so don't kill it next to a cliff."
+      ],
+      "cost": "Kill a Scavenger"
+    },
+    {
+      "id": "shrine-of-chance",
+      "name": "Shrine of Chance",
+      "group": "shrines",
+      "expansion": "base",
+      "icon": "dices",
+      "pay": "gold",
+      "what": "Pay for a 55% chance of an item. It closes after two wins.",
+      "how": [
+        "Each try costs 40% more than the last.",
+        "You can keep trying until you've won twice.",
+        "Luck doesn't help. [[57 Leaf Clover]] and [[Purity]] change nothing here.",
+        "With a [[Chance Doll]], a win has a 40% chance to use a better pool, plus 10% for each extra doll."
+      ],
+      "gold": [
+        {
+          "base": 17,
+          "label": "First try"
+        }
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "nothing",
+              "percent": 45
+            },
+            {
+              "what": "common",
+              "percent": 36
+            },
+            {
+              "what": "uncommon",
+              "percent": 9
+            },
+            {
+              "what": "legendary",
+              "percent": 1
+            },
+            {
+              "what": "equipment",
+              "percent": 9
+            }
+          ],
+          "title": "Each try"
+        },
+        {
+          "odds": [
+            {
+              "what": "uncommon",
+              "percent": 79
+            },
+            {
+              "what": "legendary",
+              "percent": 20
+            },
+            {
+              "what": "boss",
+              "percent": 1
+            }
+          ],
+          "title": "When a Chance Doll triggers"
+        }
+      ],
+      "items": [
+        "chance-doll"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry"
+      ]
+    },
+    {
+      "id": "shrine-of-blood",
+      "name": "Shrine of Blood",
+      "group": "shrines",
+      "expansion": "base",
+      "icon": "droplet",
+      "pay": "health",
+      "what": "Trades your health for gold. You get half of the health you lose, as gold.",
+      "how": [
+        "Shields count too. With 100 health and 20 shield, the first use costs 60 and pays 30 gold.",
+        "The payout follows your health, not the prices, so it fades as chests get expensive. Use it early.",
+        "[[Tougher Times]] can block the damage, and you still get the gold.",
+        "Don't use it with a [[Fuel Array]] equipped. The first use already sets off the explosion."
+      ],
+      "cost": "50%, then 75%, then 93% health",
+      "table": {
+        "head": [
+          "Use",
+          "Health lost",
+          "Gold with 200 health"
+        ],
+        "rows": [
+          [
+            "First",
+            "50%",
+            "50"
+          ],
+          [
+            "Second",
+            "75%",
+            "75"
+          ],
+          [
+            "Third",
+            "93%",
+            "93"
+          ]
+        ]
+      },
+      "stages": [
+        "distant-roost",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "treeborn-colony",
+        "golden-dieback",
+        "sirens-call",
+        "conduit-canyon",
+        "bulwarks-ambry",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "shrine-of-combat",
+      "name": "Shrine of Combat",
+      "group": "shrines",
+      "expansion": "base",
+      "icon": "swords",
+      "pay": "free",
+      "what": "Calls a group of monsters from this stage.",
+      "how": [
+        "Free, and the monsters pay well, so it's good gold early in a run.",
+        "Their strength is set when you arrive on the stage, so waiting doesn't make it harder.",
+        "Gets dangerous after looping, when the group can be Malachite or Celestine elites."
+      ],
+      "stages": [
+        "titanic-plains",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "rallypoint-delta",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "abyssal-depths",
+        "sundered-grove",
+        "lurid-basilica",
+        "sky-meadow",
+        "helminth-hatchery"
+      ]
+    },
+    {
+      "id": "collective-shrine-of-combat",
+      "name": "Collective Shrine of Combat",
+      "group": "shrines",
+      "expansion": "ac",
+      "icon": "swords",
+      "pay": "free",
+      "what": "Calls a group of monsters with a Collective elite among them.",
+      "how": [
+        "A quick way to get [[Sentry Key|Sentry Keys]]."
+      ],
+      "items": [
+        "sentry-key"
+      ],
+      "stages": [
+        "conduit-canyon"
+      ]
+    },
+    {
+      "id": "shrine-of-the-mountain",
+      "name": "Shrine of the Mountain",
+      "group": "shrines",
+      "expansion": "base",
+      "icon": "mountain",
+      "pay": "free",
+      "what": "Makes the teleporter boss harder and doubles its drops.",
+      "how": [
+        "Each shrine adds one more item per player, and gives the boss 100% more budget. That means more bosses, elites or a bigger boss.",
+        "Every extra item has its own 15% chance to be the boss's item.",
+        "Use it before you start the teleporter. It locks after that."
+      ],
+      "table": {
+        "head": [
+          "Shrines",
+          "Items per player",
+          "Boss budget"
+        ],
+        "rows": [
+          [
+            "0",
+            "1",
+            "100%"
+          ],
+          [
+            "1",
+            "2",
+            "200%"
+          ],
+          [
+            "2",
+            "3",
+            "300%"
+          ],
+          [
+            "3",
+            "4",
+            "400%"
+          ]
+        ]
+      },
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "pretenders-precipice",
+        "reformed-altar",
+        "iron-alluvium",
+        "iron-auroras",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "sky-meadow",
+        "helminth-hatchery"
+      ]
+    },
+    {
+      "id": "shrine-of-the-woods",
+      "name": "Shrine of the Woods",
+      "group": "shrines",
+      "expansion": "base",
+      "icon": "trees",
+      "pay": "gold",
+      "what": "Heals everyone who stands near it, 6% of max health each second.",
+      "how": [
+        "Pay again to make the circle bigger, up to two times. Each upgrade costs 50% more."
+      ],
+      "gold": [
+        {
+          "base": 25,
+          "label": "First"
+        }
+      ],
+      "table": {
+        "head": [
+          "Level",
+          "Radius"
+        ],
+        "rows": [
+          [
+            "Bought",
+            "12 m"
+          ],
+          [
+            "Upgrade 1",
+            "20 m"
+          ],
+          [
+            "Upgrade 2",
+            "28 m"
+          ]
+        ]
+      },
+      "stages": [
+        "distant-roost",
+        "verdant-falls",
+        "viscous-falls",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "scorched-acres",
+        "sulfur-pools",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "sirens-call",
+        "repurposed-crater",
+        "conduit-canyon",
+        "bulwarks-ambry"
+      ]
+    },
+    {
+      "id": "altar-of-gold",
+      "name": "Altar of Gold",
+      "group": "shrines",
+      "expansion": "base",
+      "icon": "coins",
+      "pay": "gold",
+      "what": "Opens a Gold Portal to the Gilded Coast after the teleporter event.",
+      "how": [
+        "Beat Aurelionite in the [[Gilded Coast]] for its item.",
+        "Captain's hacking beacon opens it for free."
+      ],
+      "gold": [
+        {
+          "base": 200
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "sky-meadow"
+      ],
+      "from": "Stage 2"
+    },
+    {
+      "id": "newt-altar",
+      "name": "Newt Altar",
+      "group": "shrines",
+      "expansion": "base",
+      "icon": "moon-star",
+      "pay": "lunar",
+      "what": "Opens a Blue Portal to the Bazaar Between Time after the teleporter event.",
+      "how": [
+        "Every normal stage has 3 to 5 possible spots, often hidden. Each stage's page has pictures of them.",
+        "A Blue Portal can also open by itself. The chance is 5%, and gets smaller with each one you've had this run."
+      ],
+      "cost": "1 Lunar Coin",
+      "chances": [
+        {
+          "title": "Free Blue Portal on a stage",
+          "odds": [
+            {
+              "what": "yes",
+              "label": "None so far",
+              "percent": 5
+            },
+            {
+              "what": "yes",
+              "label": "After one",
+              "percent": 2.5
+            },
+            {
+              "what": "yes",
+              "label": "After two",
+              "percent": 1.7
+            }
+          ],
+          "separate": true
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery"
+      ]
+    },
+    {
+      "id": "cleansing-pool",
+      "name": "Cleansing Pool",
+      "group": "shrines",
+      "expansion": "base",
+      "icon": "waves",
+      "pay": "items",
+      "what": "Swaps a random lunar item or lunar equipment for a pearl.",
+      "how": [
+        "You can't choose which lunar item it takes. [[Beads of Fealty]] do nothing most of the time, so they're safe to feed it.",
+        "Rare. Testers saw one on about 10% of visits to [[Wetland Aspect]] and [[Scorched Acres]], and 15% on [[Siren's Call]]."
+      ],
+      "cost": "1 lunar item",
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "pearl",
+              "label": "Pearl",
+              "percent": 80
+            },
+            {
+              "what": "boss",
+              "label": "Irradiant Pearl",
+              "percent": 20
+            }
+          ]
+        }
+      ],
+      "items": [
+        "pearl",
+        "irradiant-pearl"
+      ],
+      "stages": [
+        "verdant-falls",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "scorched-acres",
+        "sulfur-pools",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "sirens-call",
+        "repurposed-crater"
+      ]
+    },
+    {
+      "id": "shrine-of-order",
+      "name": "Shrine of Order",
+      "group": "shrines",
+      "expansion": "base",
+      "icon": "shuffle",
+      "pay": "lunar",
+      "what": "Turns all your items of each rarity into copies of one of them.",
+      "how": [
+        "Every kind of item you own has the same chance to win, no matter how many copies you have. With 20 [[Medkit|Medkits]] and one [[Soldier's Syringe]], it's 50/50.",
+        "Scrap counts as an item, so you can end up with nothing but scrap.",
+        "[[Conduit Canyon]] and [[Commencement]] always have one."
+      ],
+      "cost": "1 Lunar Coin",
+      "stages": [
+        "rallypoint-delta",
+        "conduit-canyon",
+        "commencement"
+      ]
+    },
+    {
+      "id": "shrine-of-shaping",
+      "name": "Shrine of Shaping",
+      "group": "shrines",
+      "expansion": "sots",
+      "icon": "heart-pulse",
+      "pay": "health",
+      "what": "Revives dead players and gives everyone alive an extra life.",
+      "how": [
+        "Costs all players 30% of their max health.",
+        "Dying uses the extra life and gives the health back. If nobody dies, both are gone on the next stage.",
+        "A second shrine doesn't add a second life."
+      ],
+      "cost": "30% max health, all players",
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "sky-meadow",
+        "helminth-hatchery"
+      ]
+    },
+    {
+      "id": "halcyon-shrine",
+      "name": "Halcyon Shrine",
+      "group": "shrines",
+      "expansion": "sots",
+      "icon": "zap",
+      "pay": "gold",
+      "what": "Drains gold while you stand near it, then calls a Halcyonite. Kill it for items and a portal.",
+      "how": [
+        "Takes 1 gold every 0.2 seconds from each player within 30 meters, so one player needs a minute to fill it.",
+        "Interact again to stop at the first or second mark. It stops by itself when full.",
+        "Each player gets a fragment and picks from the items in it.",
+        "Opens a Green Portal on Stages 1 to 3 if you haven't used one yet. Otherwise it's a Gold Portal to the [[Gilded Coast]].",
+        "Most common on Stage 1."
+      ],
+      "gold": [
+        {
+          "base": 75,
+          "label": "First mark"
+        },
+        {
+          "base": 150,
+          "label": "Second"
+        },
+        {
+          "base": 300,
+          "label": "Full"
+        }
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "common",
+              "percent": 60
+            },
+            {
+              "what": "uncommon",
+              "percent": 35
+            },
+            {
+              "what": "legendary",
+              "percent": 5
+            }
+          ],
+          "title": "Each item in the fragment"
+        }
+      ],
+      "table": {
+        "head": [
+          "Stopped at",
+          "Items shown",
+          "You pick"
+        ],
+        "rows": [
+          [
+            "First mark",
+            "3",
+            "1"
+          ],
+          [
+            "Second mark",
+            "4",
+            "2"
+          ],
+          [
+            "Full",
+            "5",
+            "3"
+          ]
+        ]
+      },
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "sky-meadow",
+        "helminth-hatchery"
+      ]
+    },
+    {
+      "id": "concept-reliquary",
+      "name": "Concept Reliquary",
+      "group": "shrines",
+      "expansion": "hc",
+      "icon": "skull",
+      "pay": "free",
+      "what": "Drops a random Hex, a harmful item you can trade for better ones.",
+      "how": [
+        "All 14 Hexes are equally likely, about 7% each.",
+        "Holding one makes a Hallowed Shrine appear after the teleporter event.",
+        "Pick the Hex up before you start the teleporter. Hexes on the ground are destroyed when it starts charging.",
+        "Up to three on a stage."
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery"
+      ]
+    },
+    {
+      "id": "hallowed-shrine",
+      "name": "Hallowed Shrine",
+      "group": "shrines",
+      "expansion": "hc",
+      "icon": "hand",
+      "pay": "items",
+      "what": "Trades your Hexes for a choice of items after the teleporter event.",
+      "how": [
+        "Appears near the teleporter once anyone has had a Hex or an N'tormat page.",
+        "The Hand of Life takes up to 7 Hexes. You can't choose how many.",
+        "The Hand of Death does the opposite. It drops 3 Hexes per player to save for a later shrine, and closes this one.",
+        "You need at least 5 Hexes for an option that is almost surely a Hallowed item."
+      ],
+      "cost": "1 to 7 Hexes",
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "common",
+              "percent": 97
+            },
+            {
+              "what": "hallowed",
+              "percent": 3
+            }
+          ],
+          "title": "Low options"
+        },
+        {
+          "odds": [
+            {
+              "what": "uncommon",
+              "percent": 94
+            },
+            {
+              "what": "hallowed",
+              "percent": 6
+            }
+          ],
+          "title": "Medium options"
+        },
+        {
+          "odds": [
+            {
+              "what": "hallowed",
+              "percent": 99.2
+            },
+            {
+              "what": "page",
+              "percent": 0.8
+            }
+          ],
+          "title": "High options"
+        },
+        {
+          "odds": [
+            {
+              "what": "legendary",
+              "percent": 92
+            },
+            {
+              "what": "boss",
+              "percent": 8
+            }
+          ],
+          "title": "Max option"
+        }
+      ],
+      "table": {
+        "head": [
+          "Hexes",
+          "Options you can pick from",
+          "You pick"
+        ],
+        "rows": [
+          [
+            "1",
+            "3 low",
+            "1"
+          ],
+          [
+            "2",
+            "3 low, 1 medium",
+            "2"
+          ],
+          [
+            "3",
+            "3 low, 2 medium",
+            "2"
+          ],
+          [
+            "4",
+            "3 low, 3 medium",
+            "2"
+          ],
+          [
+            "5",
+            "3 low, 3 medium, 1 high",
+            "3"
+          ],
+          [
+            "6",
+            "3 low, 3 medium, 2 high",
+            "3"
+          ],
+          [
+            "7",
+            "3 low, 3 medium, 2 high, 1 max",
+            "3"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "shrine-of-compulsion",
+      "name": "Shrine of Compulsion",
+      "group": "shrines",
+      "expansion": "hc",
+      "icon": "target",
+      "pay": "free",
+      "what": "Gives the team an optional challenge. Finish it and every living player gets an N'tormat page.",
+      "how": [
+        "Challenges range from killing a huge elite to staying unhurt for 15 seconds or surviving as a Lemurian.",
+        "There's usually no time limit, but you fail it when you leave the stage."
+      ],
+      "chances": [
+        {
+          "title": "Which challenge you get",
+          "odds": [
+            {
+              "what": "a",
+              "label": "Huge elite",
+              "percent": 25.3
+            },
+            {
+              "what": "b",
+              "label": "Survive as a Lemurian",
+              "percent": 12.7
+            },
+            {
+              "what": "c",
+              "label": "Meteor shower",
+              "percent": 12.7
+            },
+            {
+              "what": "d",
+              "label": "Another one",
+              "percent": 49.3
+            }
+          ],
+          "separate": true
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery"
+      ],
+      "from": "Stage 2"
+    },
+    {
+      "id": "shrine-of-descent",
+      "name": "Shrine of Descent",
+      "group": "shrines",
+      "expansion": "hc",
+      "icon": "flame",
+      "pay": "free",
+      "what": "Turns the teleporter event into the Soul-binding trial, with an extra boss and a portal at the end.",
+      "how": [
+        "Only appears when the team owns at least as many N'tormat pages as there are players.",
+        "The teleporter charges to 667%, and a Stygian elite boss joins.",
+        "Every player gets a Hallowed item, with a 15% chance of the boss's own item instead.",
+        "You leave through the Ritual Portal to the [[Soulbound Threshold]]. Once per run."
+      ]
+    },
+    {
+      "id": "printer",
+      "name": "3D Printer",
+      "group": "printers",
+      "expansion": "base",
+      "icon": "printer",
+      "pay": "items",
+      "what": "Takes a random item of the same rarity and gives you the one it shows.",
+      "how": [
+        "Use it as often as you like.",
+        "It always takes scrap first, so scrap what you don't want before you print.",
+        "The uncommon version can appear from Stage 2."
+      ],
+      "cost": "1 common or uncommon item",
+      "items": [
+        "item-scrap-white",
+        "item-scrap-green",
+        "regenerating-scrap"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry",
+        "void-fields",
+        "computational-exchange"
+      ]
+    },
+    {
+      "id": "mili-tech-printer",
+      "name": "Mili-Tech Printer",
+      "group": "printers",
+      "expansion": "base",
+      "icon": "printer",
+      "pay": "items",
+      "what": "A 3D Printer for legendary items.",
+      "how": [
+        "The rarest printer.",
+        "Never offers [[Defensive Microbots]]."
+      ],
+      "cost": "1 legendary item",
+      "items": [
+        "item-scrap-red"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry",
+        "void-fields",
+        "the-simulacrum",
+        "computational-exchange"
+      ],
+      "from": "Stage 5"
+    },
+    {
+      "id": "overgrown-printer",
+      "name": "Overgrown 3D Printer",
+      "group": "printers",
+      "expansion": "base",
+      "icon": "printer",
+      "pay": "items",
+      "what": "A 3D Printer for boss items.",
+      "how": [
+        "Never offers pearls, but it does take them."
+      ],
+      "cost": "1 boss item",
+      "items": [
+        "item-scrap-yellow"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "the-simulacrum",
+        "computational-exchange"
+      ],
+      "from": "Stage 2"
+    },
+    {
+      "id": "scrapper",
+      "name": "Scrapper",
+      "group": "printers",
+      "expansion": "base",
+      "icon": "recycle",
+      "pay": "items",
+      "what": "Turns up to 10 copies of an item you choose into scrap of the same rarity.",
+      "how": [
+        "Scrap does nothing by itself. Printers and Cauldrons take it before your real items.",
+        "Lunar, void and meal items and equipment can't be scrapped.",
+        "It stays open during the teleporter event."
+      ],
+      "cost": "1 to 10 copies of an item",
+      "items": [
+        "item-scrap-white",
+        "item-scrap-green",
+        "item-scrap-red",
+        "item-scrap-yellow"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "void-fields",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "cauldron",
+      "name": "Cauldron",
+      "group": "printers",
+      "expansion": "base",
+      "icon": "soup",
+      "pay": "items",
+      "what": "Trades several items for one of a higher rarity.",
+      "how": [
+        "It shows what you'll get. It takes scrap first, like a printer.",
+        "The [[Bazaar Between Time]] always has one uncommon and one legendary Cauldron."
+      ],
+      "cost": "3 common or 5 uncommon items",
+      "table": {
+        "head": [
+          "You give",
+          "You get"
+        ],
+        "rows": [
+          [
+            "3 common",
+            "1 uncommon"
+          ],
+          [
+            "5 uncommon",
+            "1 legendary"
+          ],
+          [
+            "1 legendary",
+            "3 common"
+          ]
+        ]
+      },
+      "stages": [
+        "prime-meridian",
+        "commencement",
+        "bazaar-between-time"
+      ]
+    },
+    {
+      "id": "drone-scrapper",
+      "name": "Drone Scrapper",
+      "group": "printers",
+      "expansion": "ac",
+      "icon": "recycle",
+      "pay": "items",
+      "what": "Turns a drone or Gunner Turret into scrap of its rarity.",
+      "how": [
+        "A combined drone gives as much scrap as all the drones that went into it.",
+        "Drones from items, equipment or Operator can't be scrapped."
+      ],
+      "cost": "1 drone",
+      "stages": [
+        "pretenders-precipice",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "computational-exchange"
+      ]
+    },
+    {
+      "id": "drone-combiner",
+      "name": "Drone Combiner Station",
+      "group": "printers",
+      "expansion": "ac",
+      "icon": "combine",
+      "pay": "items",
+      "what": "Merges two matching drones into one stronger drone.",
+      "how": [
+        "Each tier doubles health and damage and cuts cooldowns by 20%.",
+        "Gunner Turrets, Equipment Drones and drones from items can't be combined.",
+        "At most one on a stage."
+      ],
+      "cost": "2 matching drones",
+      "table": {
+        "head": [
+          "Tier",
+          "Drones used",
+          "Health and damage",
+          "Cooldowns"
+        ],
+        "rows": [
+          [
+            "1",
+            "1",
+            "100%",
+            "100%"
+          ],
+          [
+            "2",
+            "2",
+            "200%",
+            "80%"
+          ],
+          [
+            "3",
+            "4",
+            "400%",
+            "64%"
+          ],
+          [
+            "4",
+            "8",
+            "800%",
+            "51%"
+          ]
+        ]
+      },
+      "stages": [
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "computational-exchange"
+      ]
+    },
+    {
+      "id": "wandering-chef",
+      "name": "Wandering CHEF",
+      "group": "printers",
+      "expansion": "ac",
+      "icon": "chef-hat",
+      "pay": "items",
+      "what": "Cooks two items into another one, from fixed recipes.",
+      "how": [
+        "The only source of meal items.",
+        "It can't use temporary items."
+      ],
+      "cost": "2 items that fit a recipe",
+      "items": [
+        "quick-fix"
+      ],
+      "stages": [
+        "computational-exchange"
+      ]
+    },
+    {
+      "id": "gunner-drone",
+      "name": "Gunner Drone",
+      "group": "drones",
+      "expansion": "base",
+      "icon": "crosshair",
+      "pay": "gold",
+      "what": "Follows you and fires bursts of four shots at 50% damage each.",
+      "how": [],
+      "gold": [
+        {
+          "base": 40
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "wetland-aspect",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "bulwarks-ambry"
+      ],
+      "rarity": "common"
+    },
+    {
+      "id": "healing-drone",
+      "name": "Healing Drone",
+      "group": "drones",
+      "expansion": "base",
+      "icon": "heart",
+      "pay": "gold",
+      "what": "Follows you and heals one hurt ally at a time.",
+      "how": [],
+      "gold": [
+        {
+          "base": 40
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "wetland-aspect",
+        "pretenders-precipice",
+        "reformed-altar",
+        "abyssal-depths",
+        "sundered-grove",
+        "repurposed-crater",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry"
+      ],
+      "rarity": "common"
+    },
+    {
+      "id": "gunner-turret",
+      "name": "Gunner Turret",
+      "group": "drones",
+      "expansion": "base",
+      "icon": "crosshair",
+      "pay": "gold",
+      "what": "Stays where it stands and shoots fast, 30% damage a bullet, up to 60 meters away.",
+      "how": [
+        "It comes with you to the next stage and lands near you.",
+        "Hits much harder than a Gunner Drone."
+      ],
+      "gold": [
+        {
+          "base": 35
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "wetland-aspect",
+        "reformed-altar",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "lurid-basilica",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry"
+      ],
+      "rarity": "common"
+    },
+    {
+      "id": "transport-drone",
+      "name": "Transport Drone",
+      "group": "drones",
+      "expansion": "ac",
+      "icon": "package-open",
+      "pay": "gold",
+      "what": "Stuns an enemy, lifts it up and drops it.",
+      "how": [
+        "The drop deals at least 400% damage."
+      ],
+      "gold": [
+        {
+          "base": 40
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "shattered-abodes",
+        "disturbed-impact",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "scorched-acres",
+        "treeborn-colony",
+        "golden-dieback",
+        "repurposed-crater",
+        "lurid-basilica",
+        "bulwarks-ambry",
+        "computational-exchange"
+      ],
+      "rarity": "common"
+    },
+    {
+      "id": "junk-drone",
+      "name": "Junk Drone",
+      "group": "drones",
+      "expansion": "ac",
+      "icon": "gift",
+      "pay": "gold",
+      "what": "Hands out temporary items every 2 minutes.",
+      "how": [
+        "One item at first. From enemy level 16 it's two, and it goes up to five at level 41."
+      ],
+      "gold": [
+        {
+          "base": 60
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "sky-meadow",
+        "helminth-hatchery",
+        "computational-exchange"
+      ],
+      "rarity": "common"
+    },
+    {
+      "id": "missile-drone",
+      "name": "Missile Drone",
+      "group": "drones",
+      "expansion": "base",
+      "icon": "rocket",
+      "pay": "gold",
+      "what": "Fires four missiles at a time, 100% damage each.",
+      "how": [],
+      "gold": [
+        {
+          "base": 60
+        }
+      ],
+      "stages": [
+        "abandoned-aqueduct",
+        "iron-alluvium",
+        "iron-auroras",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery"
+      ],
+      "rarity": "uncommon"
+    },
+    {
+      "id": "cleanup-drone",
+      "name": "Cleanup Drone",
+      "group": "drones",
+      "expansion": "ac",
+      "icon": "wind",
+      "pay": "gold",
+      "what": "Slows enemies within 24 meters. The ones that die there turn into gold or healing.",
+      "how": [
+        "Half of the drops heal 15% of max health. The other half are worth 12 gold, which grows with difficulty."
+      ],
+      "gold": [
+        {
+          "base": 60
+        }
+      ],
+      "stages": [
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "wetland-aspect",
+        "scorched-acres",
+        "iron-alluvium",
+        "iron-auroras",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "conduit-canyon",
+        "bulwarks-ambry",
+        "computational-exchange"
+      ],
+      "rarity": "uncommon"
+    },
+    {
+      "id": "incinerator-drone",
+      "name": "Incinerator Drone",
+      "group": "drones",
+      "expansion": "base",
+      "icon": "flame",
+      "pay": "gold",
+      "what": "Burns enemies up close with a flamethrower, 200% damage over 3 seconds.",
+      "how": [],
+      "gold": [
+        {
+          "base": 100
+        }
+      ],
+      "stages": [
+        "aphelian-sanctuary",
+        "scorched-acres",
+        "sulfur-pools",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sundered-grove",
+        "lurid-basilica",
+        "sky-meadow",
+        "helminth-hatchery"
+      ],
+      "rarity": "uncommon"
+    },
+    {
+      "id": "emergency-drone",
+      "name": "Emergency Drone",
+      "group": "drones",
+      "expansion": "base",
+      "icon": "heart-pulse",
+      "pay": "gold",
+      "what": "Heals up to eight allies at once, and faster than a Healing Drone.",
+      "how": [
+        "On most stages it can only appear from Stage 5."
+      ],
+      "gold": [
+        {
+          "base": 100
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "verdant-falls",
+        "viscous-falls",
+        "disturbed-impact",
+        "reformed-altar",
+        "damp-caverns",
+        "sirens-call",
+        "repurposed-crater",
+        "lurid-basilica",
+        "bulwarks-ambry"
+      ],
+      "rarity": "uncommon"
+    },
+    {
+      "id": "barrier-drone",
+      "name": "Barrier Drone",
+      "group": "drones",
+      "expansion": "ac",
+      "icon": "shield",
+      "pay": "gold",
+      "what": "Gives a hurt ally temporary barrier.",
+      "how": [
+        "It ignores allies at full health."
+      ],
+      "gold": [
+        {
+          "base": 100
+        }
+      ],
+      "stages": [
+        "siphoned-forest",
+        "shattered-abodes",
+        "disturbed-impact",
+        "pretenders-precipice",
+        "reformed-altar",
+        "iron-alluvium",
+        "iron-auroras",
+        "sirens-call"
+      ],
+      "rarity": "uncommon"
+    },
+    {
+      "id": "jailer-drone",
+      "name": "Jailer Drone",
+      "group": "drones",
+      "expansion": "ac",
+      "icon": "lock",
+      "pay": "gold",
+      "what": "Drops a cage that holds nearby enemies in place for 5 seconds.",
+      "how": [],
+      "gold": [
+        {
+          "base": 100
+        }
+      ],
+      "stages": [
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "iron-alluvium",
+        "iron-auroras",
+        "abyssal-depths",
+        "sundered-grove",
+        "lurid-basilica",
+        "conduit-canyon",
+        "computational-exchange"
+      ],
+      "rarity": "uncommon"
+    },
+    {
+      "id": "equipment-drone",
+      "name": "Equipment Drone",
+      "group": "drones",
+      "expansion": "base",
+      "icon": "wrench",
+      "pay": "items",
+      "what": "Uses the equipment you give it, about five times as often as you could.",
+      "how": [
+        "If it dies, the equipment is gone.",
+        "Give it something that works without aiming, like [[Disposable Missile Launcher]] or [[Royal Capacitor]].",
+        "Careful with [[Helfire Tincture]] and [[Glowing Meteorite]]. They hurt you too."
+      ],
+      "cost": "Your equipment",
+      "items": [
+        "disposable-missile-launcher",
+        "royal-capacitor"
+      ],
+      "stages": [
+        "aphelian-sanctuary",
+        "scorched-acres",
+        "sulfur-pools",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery"
+      ],
+      "rarity": "uncommon"
+    },
+    {
+      "id": "bombardment-drone",
+      "name": "Bombardment Drone",
+      "group": "drones",
+      "expansion": "ac",
+      "icon": "zap",
+      "pay": "gold",
+      "what": "Shocks an area 16 times for 250% damage each, and stuns what it hits.",
+      "how": [],
+      "gold": [
+        {
+          "base": 200
+        }
+      ],
+      "stages": [
+        "damp-caverns",
+        "sirens-call",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "helminth-hatchery",
+        "computational-exchange"
+      ],
+      "rarity": "legendary"
+    },
+    {
+      "id": "tc-280",
+      "name": "TC-280 Prototype",
+      "group": "drones",
+      "expansion": "base",
+      "icon": "rocket",
+      "pay": "gold",
+      "what": "The strongest drone. Fires 15 bullets at 220% damage and two rockets at 400%.",
+      "how": [
+        "On [[Solutional Haunt]] it's in the right cave, and buying it calls a swarm of Solus machines."
+      ],
+      "gold": [
+        {
+          "base": 350
+        }
+      ],
+      "stages": [
+        "rallypoint-delta",
+        "repurposed-crater",
+        "solutional-haunt"
+      ],
+      "rarity": "legendary"
+    },
+    {
+      "id": "freeze-drone",
+      "name": "Freeze Drone",
+      "group": "drones",
+      "expansion": "ac",
+      "icon": "snowflake",
+      "pay": "gold",
+      "what": "Fires a disc that bounces up to six times and freezes what it hits for 2 seconds.",
+      "how": [
+        "Frozen enemies below 30% health die at once."
+      ],
+      "gold": [
+        {
+          "base": 350
+        }
+      ],
+      "stages": [
+        "rallypoint-delta",
+        "abyssal-depths",
+        "sundered-grove",
+        "conduit-canyon",
+        "sky-meadow",
+        "computational-exchange"
+      ],
+      "rarity": "legendary"
+    },
+    {
+      "id": "triple-drone-shop",
+      "name": "Triple Drone Shop",
+      "group": "drones",
+      "expansion": "ac",
+      "icon": "store",
+      "pay": "gold",
+      "what": "Three drones side by side. Buy one and the other two lock.",
+      "how": [
+        "Only common drones before Stage 4. After that, 20 to 60% of the shops have uncommon ones.",
+        "Never sells Gunner Turrets, Equipment Drones or the TC-280.",
+        "With an [[Executive Card]] ready you can buy all three."
+      ],
+      "gold": [
+        {
+          "base": 40,
+          "label": "Common"
+        },
+        {
+          "base": 60,
+          "label": "Uncommon"
+        }
+      ],
+      "items": [
+        "executive-card"
+      ],
+      "stages": [
+        "wetland-aspect",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "iron-alluvium",
+        "iron-auroras",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "computational-exchange"
+      ]
+    },
+    {
+      "id": "void-cradle",
+      "name": "Void Cradle",
+      "group": "void",
+      "expansion": "sotv",
+      "icon": "egg",
+      "pay": "health",
+      "what": "Drops a void item for half your health.",
+      "how": [
+        "Up to four Void Infestors can come out, each with a 50% chance. Clear the area first, because they take over other monsters.",
+        "The game sets the odds at 60, 30 and 10%, but there are only two legendary void items to roll. These are the real chances."
+      ],
+      "cost": "50% health",
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "common",
+              "label": "Void common",
+              "percent": 60
+            },
+            {
+              "what": "uncommon",
+              "label": "Void uncommon",
+              "percent": 36
+            },
+            {
+              "what": "legendary",
+              "label": "Void legendary",
+              "percent": 4
+            }
+          ]
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "void-fields",
+        "void-locus",
+        "the-simulacrum"
+      ]
+    },
+    {
+      "id": "void-potential",
+      "name": "Void Potential",
+      "group": "void",
+      "expansion": "sotv",
+      "icon": "orbit",
+      "pay": "health",
+      "what": "Lets you pick one of three items for half your health.",
+      "how": [
+        "The items are normal ones, not void items, and always three different ones.",
+        "No Void Infestors come out.",
+        "Found inside Void Seeds and on [[Void Locus]]."
+      ],
+      "cost": "50% health",
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "common",
+              "percent": 79.2
+            },
+            {
+              "what": "uncommon",
+              "percent": 19.8
+            },
+            {
+              "what": "legendary",
+              "percent": 0.99
+            }
+          ],
+          "title": "Each of the three choices"
+        }
+      ],
+      "stages": [
+        "void-locus"
+      ]
+    },
+    {
+      "id": "void-seed",
+      "name": "Void Seed",
+      "group": "void",
+      "expansion": "sotv",
+      "icon": "circle-dashed",
+      "pay": "free",
+      "what": "A dome of fog with Void Cradles, Void Potentials and Stalks inside.",
+      "how": [
+        "Everything in it is locked until you kill all of its void enemies and Voidtouched elites.",
+        "The fog hurts you the whole time you're inside.",
+        "Up to three on a stage."
+      ],
+      "cost": "Clear its enemies",
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "sky-meadow",
+        "helminth-hatchery"
+      ],
+      "from": "Stage 2"
+    },
+    {
+      "id": "stalk",
+      "name": "Stalk",
+      "group": "void",
+      "expansion": "sotv",
+      "icon": "sprout",
+      "pay": "free",
+      "what": "Gives gold, like a Barrel but three times as much.",
+      "how": [],
+      "stages": [
+        "void-locus"
+      ],
+      "gives": 25
+    },
+    {
+      "id": "barrel",
+      "name": "Barrel",
+      "group": "other",
+      "expansion": "base",
+      "icon": "cylinder",
+      "pay": "free",
+      "what": "Gives a little gold and experience.",
+      "how": [
+        "In multiplayer everyone gets the gold.",
+        "The gold grows slower than prices do. Early on, three or four Barrels pay for a Chest. Late in a run you need five or more.",
+        "Opening one sets off [[Bundle of Fireworks]] and [[Squid Polyp]]."
+      ],
+      "items": [
+        "bundle-of-fireworks",
+        "squid-polyp"
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery",
+        "bulwarks-ambry",
+        "void-fields"
+      ],
+      "gives": 8
+    },
+    {
+      "id": "teleporter",
+      "name": "Teleporter",
+      "group": "other",
+      "expansion": "base",
+      "icon": "radio-tower",
+      "pay": "free",
+      "what": "Starts the boss fight. When it's charged and the boss is dead, it takes you to the next stage.",
+      "how": [
+        "Drops one item per player. With a horde or a Scavenger as the boss, it's always uncommon.",
+        "It charges faster the more of the team stands inside. With two of four players, it's half speed.",
+        "Most other things outside the circle lock while it charges. Barrels and Scrappers don't."
+      ],
+      "chances": [
+        {
+          "odds": [
+            {
+              "what": "uncommon",
+              "percent": 85
+            },
+            {
+              "what": "boss",
+              "percent": 15
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "radio-scanner",
+      "name": "Radio Scanner",
+      "group": "other",
+      "expansion": "base",
+      "icon": "satellite-dish",
+      "pay": "gold",
+      "what": "Shows everything on the stage and adds the stage to your Logbook.",
+      "how": [
+        "It never comes back on a stage you've already scanned."
+      ],
+      "aliases": [
+        "Radar Tower",
+        "Environment Scanner"
+      ],
+      "gold": [
+        {
+          "base": 150
+        }
+      ],
+      "stages": [
+        "distant-roost",
+        "titanic-plains",
+        "siphoned-forest",
+        "verdant-falls",
+        "viscous-falls",
+        "shattered-abodes",
+        "disturbed-impact",
+        "abandoned-aqueduct",
+        "wetland-aspect",
+        "aphelian-sanctuary",
+        "pretenders-precipice",
+        "reformed-altar",
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "treeborn-colony",
+        "golden-dieback",
+        "abyssal-depths",
+        "sirens-call",
+        "sundered-grove",
+        "repurposed-crater",
+        "lurid-basilica",
+        "conduit-canyon",
+        "sky-meadow",
+        "helminth-hatchery"
+      ]
+    },
+    {
+      "id": "access-node",
+      "name": "Access Node",
+      "group": "other",
+      "expansion": "ac",
+      "icon": "cpu",
+      "pay": "free",
+      "what": "Adds a Solus Amalgamator to the boss fight and opens an Encrypted Portal after it.",
+      "how": [
+        "The extra boss means an extra item, which can be a [[Functional Coupler]].",
+        "From Stage 3 the portal goes to [[Conduit Canyon]]. From [[Repurposed Crater]] it goes to [[Solutional Haunt]]."
+      ],
+      "items": [
+        "functional-coupler"
+      ],
+      "stages": [
+        "rallypoint-delta",
+        "scorched-acres",
+        "sulfur-pools",
+        "iron-alluvium",
+        "iron-auroras",
+        "damp-caverns",
+        "tenebrous-quagmire",
+        "repurposed-crater"
+      ]
+    },
+    {
+      "id": "escape-pod",
+      "name": "Escape Pod",
+      "group": "other",
+      "expansion": "base",
+      "icon": "plane-landing",
+      "pay": "free",
+      "what": "The pod you arrive in. The panel on the back holds a Fuel Array.",
+      "how": [
+        "The [[Fuel Array]] unlocks REX if you carry it to [[Abyssal Depths]].",
+        "MUL-T, Acrid and False Son start without a pod."
+      ],
+      "items": [
+        "fuel-array"
+      ]
+    },
+    {
+      "id": "vending-machine",
+      "name": "Vending Machine",
+      "group": "other",
+      "expansion": "sotv",
+      "icon": "cup-soda",
+      "pay": "gold",
+      "what": "Sells sodas that heal 25% of max health.",
+      "how": [
+        "Comes from the [[Remote Caffeinator]]. You can use each machine 12 times."
+      ],
+      "gold": [
+        {
+          "base": 5
+        }
+      ],
+      "items": [
+        "remote-caffeinator"
+      ]
+    },
+    {
+      "id": "quantum-tunnel",
+      "name": "Quantum Tunnel",
+      "group": "other",
+      "expansion": "base",
+      "icon": "move-right",
+      "pay": "free",
+      "what": "A fast way between two points, up to 1,000 meters long.",
+      "how": [
+        "Comes from the [[Eccentric Vase]] and lasts 30 seconds. Anyone can use it, in both directions."
+      ],
+      "items": [
+        "eccentric-vase"
+      ]
+    },
+    {
+      "id": "lunar-shop-refresher",
+      "name": "Lunar Shop Refresher",
+      "group": "bazaar",
+      "expansion": "base",
+      "icon": "refresh-cw",
+      "pay": "lunar",
+      "what": "Rerolls the lunar items you haven't bought in the Bazaar.",
+      "how": [
+        "The price doubles every time: 1, 2, 4, 8, 16."
+      ],
+      "cost": "1 Lunar Coin, then double",
+      "stages": [
+        "bazaar-between-time"
+      ]
+    },
+    {
+      "id": "lunar-seer",
+      "name": "Lunar Seer",
+      "group": "bazaar",
+      "expansion": "base",
+      "icon": "telescope",
+      "pay": "lunar",
+      "what": "Lets you choose the next stage.",
+      "how": [
+        "There are two at most, each with its own stage.",
+        "Only works if you leave through the Blue Portal."
+      ],
+      "cost": "3 Lunar Coins",
+      "chances": [
+        {
+          "title": "Chance that a pedestal shows a hidden realm instead",
+          "odds": [
+            {
+              "what": "yes",
+              "label": "Gilded Coast",
+              "percent": 5
+            },
+            {
+              "what": "yes",
+              "label": "Gilded Coast with Seekers of the Storm, until you beat False Son",
+              "percent": 15
+            },
+            {
+              "what": "yes",
+              "label": "Void Locus with Survivors of the Void, from Stage 5",
+              "percent": 10
+            }
+          ],
+          "separate": true
+        }
+      ],
+      "stages": [
+        "bazaar-between-time"
+      ]
+    },
+    {
+      "id": "halcyon-beacon",
+      "name": "Halcyon Beacon",
+      "group": "bazaar",
+      "expansion": "base",
+      "icon": "lightbulb",
+      "pay": "gold",
+      "what": "Turn on all seven so that Aurelionite can be hurt.",
+      "how": [],
+      "gold": [
+        {
+          "base": 25
+        }
+      ],
+      "stages": [
+        "gilded-coast"
+      ]
+    },
+    {
+      "id": "fan",
+      "name": "Fan",
+      "group": "bazaar",
+      "expansion": "base",
+      "icon": "fan",
+      "pay": "gold",
+      "what": "Launches you up to high places.",
+      "how": [],
+      "gold": [
+        {
+          "base": 10
+        }
+      ],
+      "stages": [
+        "rallypoint-delta"
+      ]
+    },
+    {
+      "id": "timed-security-chest",
+      "name": "Timed Security Chest",
+      "group": "bazaar",
+      "expansion": "base",
+      "icon": "alarm-clock",
+      "pay": "free",
+      "what": "Holds a Preon Accumulator if you reach it in the first 10 minutes of the run.",
+      "how": [],
+      "cost": "Be there before 10:00",
+      "items": [
+        "preon-accumulator"
+      ],
+      "stages": [
+        "rallypoint-delta"
+      ]
+    },
+    {
+      "id": "glass-frog",
+      "name": "Glass Frog",
+      "group": "bazaar",
+      "expansion": "sotv",
+      "icon": "squirrel",
+      "pay": "lunar",
+      "what": "Pet it 10 times after beating Mithrix to open a portal to The Planetarium.",
+      "how": [],
+      "cost": "1 Lunar Coin each time",
+      "stages": [
+        "commencement"
+      ]
+    }
+  ],
+  "portals": [
+    {
+      "name": "Blue Portal",
+      "expansion": "base",
+      "color": "#5aa2ff",
+      "to": "[[Bazaar Between Time]]",
+      "how": "Give a Newt Altar 1 Lunar Coin, or get lucky."
+    },
+    {
+      "name": "Gold Portal",
+      "expansion": "base",
+      "color": "#f2d53c",
+      "to": "[[Gilded Coast]]",
+      "how": "Pay an Altar of Gold, or finish a Halcyon Shrine that doesn't give a Green Portal."
+    },
+    {
+      "name": "Celestial Portal",
+      "expansion": "base",
+      "color": "#a9d8f5",
+      "to": "[[A Moment, Fractured]]",
+      "how": "Finish the teleporter event on Stage 3 after looping."
+    },
+    {
+      "name": "Null Portal",
+      "expansion": "base",
+      "color": "#b06be0",
+      "to": "[[Void Fields]]",
+      "how": "In the cave below the shop in the [[Bazaar Between Time]]. Once per run."
+    },
+    {
+      "name": "Void Portal",
+      "expansion": "sotv",
+      "color": "#e480c8",
+      "to": "[[Void Locus]]",
+      "how": "Beat the [[Void Fields]]. It can also open by itself after Stage 7."
+    },
+    {
+      "name": "Deep Void Portal",
+      "expansion": "sotv",
+      "color": "#ff5ca8",
+      "to": "[[The Planetarium]]",
+      "how": "Charge the four signals on [[Void Locus]], or pet the Glass Frog on [[Commencement]]."
+    },
+    {
+      "name": "Green Portal",
+      "expansion": "sots",
+      "color": "#45c795",
+      "to": "[[Reformed Altar]], [[Treeborn Colony]] or [[Prime Meridian]]",
+      "how": "Charge a Halcyon Shrine on Stages 1 to 3 and kill the Halcyonite."
+    },
+    {
+      "name": "Destination Portal",
+      "expansion": "sots",
+      "color": "#cfd6e6",
+      "to": "A random Stage 4",
+      "how": "Beat False Son on [[Prime Meridian]] and use the Shrine of Rebirth once."
+    },
+    {
+      "name": "Encrypted Portal",
+      "expansion": "ac",
+      "color": "#2fc1e4",
+      "to": "[[Conduit Canyon]] or [[Solutional Haunt]]",
+      "how": "Use an Access Node, then finish the teleporter event."
+    },
+    {
+      "name": "Virtual Portal",
+      "expansion": "ac",
+      "color": "#2fc1e4",
+      "to": "[[Computational Exchange]]",
+      "how": "Beat the Solus Wing on [[Solutional Haunt]]."
+    },
+    {
+      "name": "Decrypted Portal",
+      "expansion": "ac",
+      "color": "#2fc1e4",
+      "to": "[[Neural Sanctum]]",
+      "how": "Offer an [[Exposed Cerebellum]] to SPEX on [[Computational Exchange]]."
+    },
+    {
+      "name": "Ritual Portal",
+      "expansion": "hc",
+      "color": "#c275ff",
+      "to": "[[Soulbound Threshold]]",
+      "how": "Use a Shrine of Descent and survive the trial."
+    }
+  ],
+  "doubts": [
+    {
+      "id": "triple-drone-shop",
+      "question": "Does the uncommon version cost 60 or 100?",
+      "why": "The wiki's page says 60 and calls 100 an unused legendary price. Its own price table says 100."
+    },
+    {
+      "id": "junk-drone",
+      "question": "Does it cost 60 or 40?",
+      "why": "One table on the wiki says 60, and the drone's own entry says 40."
+    },
+    {
+      "id": "gunner-drone",
+      "question": "Is it cheaper to repair a drone that died?",
+      "why": "The wiki says a repair costs two thirds of the price, but only mentions it for combined drones. It may count for all of them."
+    },
+    {
+      "id": "concept-reliquary",
+      "question": "Does Sale Star give a second Hex?",
+      "why": "The Reliquary's page says it does. Sale Star's page says it doesn't."
+    },
+    {
+      "id": "halcyon-shrine",
+      "question": "Do you need to fill it for the portal?",
+      "why": "One part of the wiki says the portal opens however far you charged it. Another says it takes a full charge. We went with the first."
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import { environments } from "@/lib/environments";
 import { monsters } from "@/lib/monsters";
 
 /** Pages of single runs are left out on purpose. */
-const pages = ["", "/items", "/survivors", "/runs", "/runs/stats", "/runs/community", "/planner", "/synergies", "/environments", "/monsters", "/status-effects"];
+const pages = ["", "/items", "/survivors", "/runs", "/runs/stats", "/runs/community", "/planner", "/synergies", "/environments", "/monsters", "/interactables", "/status-effects"];
 
 export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
   const items = (await getItems()).map((i) => `/items/${i.slug}`);

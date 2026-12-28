@@ -3,6 +3,8 @@ import { getItems, getSurvivors } from "@/lib/data";
 import { effectKinds, effectSections } from "@/lib/effects";
 import { environments, stageName } from "@/lib/environments";
 import { expansions, rarities } from "@/lib/game";
+import { interactableGroups } from "@/lib/interactable-groups";
+import { interactables } from "@/lib/interactables";
 import { monsterIcon, monsterKinds, monsters } from "@/lib/monsters";
 import type { SearchEntry } from "@/lib/search";
 import { itemKind } from "@/lib/seo";
@@ -39,6 +41,13 @@ export async function GET() {
       href: `/environments/${e.slug}`,
       image: `/environments/small/${e.slug}.webp`,
       color: expansions[e.expansion].color,
+    })),
+    ...interactables.map((i) => ({
+      name: i.name,
+      kind: interactableGroups[i.group].one,
+      href: `/interactables#${i.id}`,
+      image: i.image,
+      aliases: i.aliases,
     })),
     ...effectSections.flatMap((s) =>
       s.groups.flatMap((g) =>
