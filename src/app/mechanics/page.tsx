@@ -4,7 +4,11 @@ import { StackLab } from "@/components/stack-lab";
 import { getItems } from "@/lib/data";
 import { hasCurve, stackTypes } from "@/lib/stacking";
 
-export const metadata: Metadata = { title: "Mechanics" };
+export const metadata: Metadata = {
+  title: "Risk of Rain 2 Item Stacking Calculator",
+  description:
+    "See what each extra copy of an item gives you in Risk of Rain 2 (RoR2), and how linear, hyperbolic and other stacking types work.",
+};
 
 export default async function MechanicsPage() {
   const items = (await getItems()).filter((i) => i.stats.some(hasCurve));

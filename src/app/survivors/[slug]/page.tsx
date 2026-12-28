@@ -19,8 +19,8 @@ export async function generateMetadata({ params }: PageProps<"/survivors/[slug]"
   const survivor = (await getSurvivors()).find((s) => s.slug === slug);
   if (!survivor) return {};
   return {
-    title: `${survivor.name}: Skills, Stats and Unlocks`,
-    description: `${details[slug].description} See every ${survivor.name} skill, stat, skin and unlock in Risk of Rain 2 (RoR2).`,
+    title: `${survivor.name} - Risk of Rain 2 Skills, Stats and Unlocks`,
+    description: `Every ${survivor.name} skill, alternate skill, skin and unlock in Risk of Rain 2 (RoR2), with stats from level 1 to 30.`,
   };
 }
 
