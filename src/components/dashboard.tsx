@@ -5,13 +5,6 @@ import { ExpansionLabel, ExpansionLegend } from "./expansion-legend";
 import { Hero } from "./hero";
 import { SurvivorArt } from "./survivor-art";
 
-const waiting = [
-  ["Recent runs", "Wins and losses as players send them in."],
-  ["Featured builds", "Full item lists from runs that made it out."],
-  ["Popular items", "What people actually pick up, by survivor and difficulty."],
-  ["Meta highlights", "Rankings from real runs, always with their sample size."],
-];
-
 export function Dashboard({ items, survivors }: { items: Item[]; survivors: Survivor[] }) {
   const most = Math.max(...rarityIds.map((id) => items.filter((i) => i.rarity === id).length));
   return (
@@ -83,18 +76,14 @@ export function Dashboard({ items, survivors }: { items: Item[]; survivors: Surv
         </section>
 
         <section>
-          <h2 className="text-4xl">No runs yet</h2>
+          <h2 className="text-4xl">Add your runs</h2>
           <p className="mt-2 mb-5 max-w-2xl text-lg text-mute">
-            Run submissions aren&apos;t open. Once they are, this is where the numbers appear.
+            The game saves a report of each run. Upload yours to get a page you can share, and to help build item stats
+            from real runs.
           </p>
-          <dl className="grid gap-x-12 border-t border-line md:grid-cols-2">
-            {waiting.map(([term, text]) => (
-              <div key={term} className="border-b border-line py-4">
-                <dt className="font-display text-2xl">{term}</dt>
-                <dd className="mt-1 text-mute">{text}</dd>
-              </div>
-            ))}
-          </dl>
+          <Link href="/runs" className="btn">
+            Upload runs
+          </Link>
         </section>
       </div>
     </>
