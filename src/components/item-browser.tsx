@@ -14,6 +14,7 @@ import {
 } from "@/lib/game";
 import type { Category, ExpansionId, Item, RarityId } from "@/lib/types";
 import { ItemArt } from "./item-art";
+import { ItemDescription } from "./item-description";
 
 export const fold = (s: string) =>
   s
@@ -24,13 +25,22 @@ export const fold = (s: string) =>
 /** Next keeps visited pages alive, so a new link has to start with fresh filters. */
 export function ItemBrowser({ items }: { items: Item[] }) {
   const params = useSearchParams();
-  return <Browser key={params.toString()} items={items} params={params} />;
+  return <Browser key={params.toString()} items={items} q={params.get("q")} rarity={params.get("rarity")} />;
 }
 
-function Browser({ items, params }: { items: Item[]; params: URLSearchParams }) {
-  const [query, setQuery] = useState(params.get("q") ?? "");
+/** Also used without filters as the loading state, which is the version search engines read. */
+export function Browser({
+  items,
+  q,
+  rarity: initialRarity,
+}: {
+  items: Item[];
+  q?: string | null;
+  rarity?: string | null;
+}) {
+  const [query, setQuery] = useState(q ?? "");
   const [rarity, setRarity] = useState<RarityId | null>(
-    rarityIds.find((id) => id === params.get("rarity")) ?? null,
+    rarityIds.find((id) => id === initialRarity) ?? null,
   );
   const [category, setCategory] = useState<Category | null>(null);
   const [owned, setOwned] = useState<ExpansionId[]>(expansionIds);
@@ -130,18 +140,25 @@ function Browser({ items, params }: { items: Item[]; params: URLSearchParams }) 
               <ul className="grid grid-cols-[repeat(auto-fill,minmax(88px,1fr))] gap-x-2 gap-y-4">
                 {group.map((item) => (
                     <li key={item.slug}>
-                      <button
+                      {/* A real link, so search engines and "open in new tab" reach the item's page. */}
+                      <Link
+                        href={`/items/${item.slug}`}
+                        prefetch={false}
                         className="group block w-full text-center"
-                        onClick={() => setSelectedSlug(item.slug)}
-                        aria-pressed={item.slug === selectedSlug}
+                        onClick={(e) => {
+                          if (e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+                          e.preventDefault();
+                          setSelectedSlug(item.slug);
+                        }}
+                        aria-current={item.slug === selectedSlug || undefined}
                       >
-                        <span className="tile group-aria-pressed:shadow-[0_0_0_2px_var(--tier)]">
+                        <span className="tile group-aria-[current]:shadow-[0_0_0_2px_var(--tier)]">
                           <ItemArt item={item} />
                         </span>
-                        <span className="mt-1.5 block font-label text-base leading-tight text-mute group-hover:text-ink group-aria-pressed:text-ink">
+                        <span className="mt-1.5 block font-label text-base leading-tight text-mute group-hover:text-ink group-aria-[current]:text-ink">
                           {item.name}
                         </span>
-                      </button>
+                      </Link>
                     </li>
                 ))}
               </ul>
@@ -212,7 +229,9 @@ function ItemDetails({ item, onClose }: { item: Item; onClose: () => void }) {
         ))}
       </dl>
       {item.description && (
-        <p className="mt-4 line-clamp-4 border-t border-line pt-4 lg:line-clamp-none">{item.description}</p>
+        <div className="mt-4 border-t border-line pt-4">
+          <ItemDescription item={item} className="line-clamp-4 lg:line-clamp-none" />
+        </div>
       )}
       <Link href={`/items/${item.slug}`} className="btn mt-5 w-full">
         {item.stats.length ? "Stacking and details" : "Full page"}
