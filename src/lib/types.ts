@@ -159,11 +159,30 @@ export interface Environment {
   ways: Way[];
   /** What comes next, when it isn't the usual next stage. */
   after: string | null;
-  finds: { name: string; text: string }[];
-  altars: { note: string | null; spots: string[] } | null;
+  finds: { name: string; text: string; pictures: Picture[] }[];
+  altars: { note: string | null; spots: Picture[] } | null;
   monsters: Monster[];
   /** Shown with the monster list, or in its place when it's empty. */
   monsterNote: string | null;
+}
+
+export interface Picture {
+  /** File in public/. */
+  src: string;
+  caption: string;
+}
+
+export type ArtifactShape = "square" | "circle" | "triangle" | "diamond";
+
+export interface Artifact {
+  slug: string;
+  name: string;
+  effect: string;
+  expansion: ExpansionId;
+  /** Nine shapes, in rows of three. */
+  code: ArtifactShape[];
+  /** Where the slab is. Some are in two halves. The environment is null when it isn't in one. */
+  places: { environment: string | null; where: string; picture: string | null }[];
 }
 
 export interface Way {

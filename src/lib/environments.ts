@@ -1,10 +1,13 @@
+import artifactData from "@/data/artifacts.json";
 import environmentData from "@/data/environments.json";
 import routeData from "@/data/environment-routes.json";
 import { stages } from "./environment-stages";
-import type { Environment, EnvironmentRoute, ExpansionId, StageId, Way } from "./types";
+import type { Artifact, Environment, EnvironmentRoute, ExpansionId, StageId, Way } from "./types";
 
 /** Not in the database yet, like the survivor details. */
 export const environments = environmentData as Environment[];
+/** Every artifact that has a code. Rebirth is unlocked in Prime Meridian instead. */
+export const artifacts = artifactData as Artifact[];
 export const routes = routeData as EnvironmentRoute[];
 
 /** "Stage 2", "Final stage" or "Hidden realm", for one environment. */
@@ -98,7 +101,8 @@ export const environmentTitle = (e: Environment) =>
 
 export function environmentDescription(e: Environment) {
   const kind = Number(e.stage) ? `a Stage ${e.stage} environment` : `a ${stageName(e.stage).toLowerCase()}`;
-  const extras = [e.altars?.spots.length && "Newt Altar spots", e.finds.length && "secrets", e.monsters.length && "monsters"]
+  const slab = artifacts.some((a) => a.places.some((p) => p.environment === e.slug));
+  const extras = [e.altars?.spots.length && "Newt Altar spots", slab && "artifact slabs", e.finds.length && "secrets", e.monsters.length && "monsters"]
     .filter(Boolean)
     .join(", ")
     .replace(/, ([^,]+)$/, " and $1");

@@ -1,9 +1,12 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import { notFound } from "next/navigation";
+import { ArtifactCodes, ArtifactSlabs } from "@/components/artifact-slabs";
 import { EnvironmentText } from "@/components/environment-text";
 import { ExpansionLabel } from "@/components/expansion-legend";
+import { Pictures } from "@/components/pictures";
 import {
+  artifacts,
   environmentDescription,
   environmentImage,
   environments,
@@ -33,9 +36,10 @@ export async function generateMetadata({ params }: PageProps<"/environments/[slu
 export default async function EnvironmentPage({ params }: PageProps<"/environments/[slug]">) {
   const environment = getEnvironment((await params).slug);
   if (!environment) notFound();
-  const { name, subtitle, stage, expansion, about, finds, altars, monsters, monsterNote } = environment;
+  const { slug, name, subtitle, stage, expansion, about, finds, altars, monsters, monsterNote } = environment;
   const route = routes.find((r) => r.id === environment.path);
   const exits = sideExits(environment);
+  const slabs = artifacts.filter((a) => a.places.some((p) => p.environment === slug));
 
   return (
     <article
@@ -119,17 +123,32 @@ export default async function EnvironmentPage({ params }: PageProps<"/environmen
       </Section>
 
       {finds.length > 0 && (
-        <Section title="Worth knowing">
-          <dl className="grid gap-x-10 gap-y-5 md:grid-cols-2">
+        <Section title="Unique finds">
+          <dl className="grid gap-x-10 gap-y-7 md:grid-cols-2">
             {finds.map((find) => (
-              <div key={find.name}>
+              <div key={find.name} className={find.pictures.length > 2 ? "md:col-span-2" : undefined}>
                 <dt className="font-display text-xl">{find.name}</dt>
                 <dd className="mt-0.5">
-                  <EnvironmentText text={find.text} />
+                  <p className="max-w-prose">
+                    <EnvironmentText text={find.text} />
+                  </p>
+                  <Pictures pictures={find.pictures} />
                 </dd>
               </div>
             ))}
           </dl>
+        </Section>
+      )}
+
+      {slabs.length > 0 && (
+        <Section title="Artifact slabs">
+          <ArtifactSlabs artifacts={slabs} environment={slug} />
+        </Section>
+      )}
+
+      {slug === "bulwarks-ambry" && (
+        <Section title="All artifact codes">
+          <ArtifactCodes artifacts={artifacts} />
         </Section>
       )}
 
@@ -138,14 +157,10 @@ export default async function EnvironmentPage({ params }: PageProps<"/environmen
           {altars.note && <p className="max-w-prose">{altars.note}</p>}
           {altars.spots.length > 0 && (
             <>
-              <h3 className="mt-4 mb-2 font-label text-lg text-mute">Where to look</h3>
-              <ul className="list-[square] gap-x-10 space-y-1.5 pl-5 marker:text-(--tier) md:columns-2">
-                {altars.spots.map((spot) => (
-                  <li key={spot} className="break-inside-avoid">
-                    {spot}
-                  </li>
-                ))}
-              </ul>
+              <p className="mt-1 text-mute">
+                Each picture shows a possible spot. Most show it from far away and then up close.
+              </p>
+              <Pictures pictures={altars.spots} tall />
             </>
           )}
         </Section>

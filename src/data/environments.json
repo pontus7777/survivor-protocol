@@ -14,18 +14,37 @@
     "finds": [
       {
         "name": "Stone door",
-        "text": "When it's open, chests, a Newt Altar and even the teleporter can be behind it."
+        "text": "When it's open, chests, a Newt Altar and even the teleporter can be behind it.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "The first layout can have no altar at all. The second always has one. The spots past the stone door are out of reach while it's shut.",
       "spots": [
-        "Below the way into the side area",
-        "At the back of the side area, behind a rock",
-        "Past the stone door, behind a fallen pillar",
-        "Second layout: on the stone arch at the top of the cave ramp",
-        "Second layout: past the stone door, at the left edge",
-        "Second layout: at the bottom, under the land bridges"
+        {
+          "caption": "Below the way into the side area",
+          "src": "/environments/altars/distant-roost-1.webp"
+        },
+        {
+          "caption": "At the back of the side area, behind a rock",
+          "src": "/environments/altars/distant-roost-2.webp"
+        },
+        {
+          "caption": "Past the stone door, behind a fallen pillar",
+          "src": "/environments/altars/distant-roost-3.webp"
+        },
+        {
+          "caption": "Second layout: on the stone arch at the top of the cave ramp",
+          "src": "/environments/altars/distant-roost-4.webp"
+        },
+        {
+          "caption": "Second layout: past the stone door, at the left edge",
+          "src": "/environments/altars/distant-roost-5.webp"
+        },
+        {
+          "caption": "Second layout: at the bottom, under the land bridges",
+          "src": "/environments/altars/distant-roost-6.webp"
+        }
       ]
     },
     "monsters": [
@@ -114,13 +133,34 @@
     "altars": {
       "note": "One altar on every visit.",
       "spots": [
-        "Behind the bottom of the rightmost arch",
-        "On top of the spire in the higher area",
-        "On top of one of the arches",
-        "Second layout: on a ledge below a stone bridge by the cliff",
-        "Second layout: on a small plateau in the corner of the map",
-        "Second layout: on the lowest ledge of the arch over the middle",
-        "Second layout: on top of one of the arches"
+        {
+          "caption": "Behind the bottom of the rightmost arch",
+          "src": "/environments/altars/titanic-plains-1.webp"
+        },
+        {
+          "caption": "On top of the spire in the higher area",
+          "src": "/environments/altars/titanic-plains-2.webp"
+        },
+        {
+          "caption": "On top of one of the arches",
+          "src": "/environments/altars/titanic-plains-3.webp"
+        },
+        {
+          "caption": "Second layout: on a ledge below a stone bridge by the cliff",
+          "src": "/environments/altars/titanic-plains-4.webp"
+        },
+        {
+          "caption": "Second layout: on a small plateau in the corner of the map",
+          "src": "/environments/altars/titanic-plains-5.webp"
+        },
+        {
+          "caption": "Second layout: on the lowest ledge of the arch over the middle",
+          "src": "/environments/altars/titanic-plains-6.webp"
+        },
+        {
+          "caption": "Second layout: on top of one of the arches",
+          "src": "/environments/altars/titanic-plains-7.webp"
+        }
       ]
     },
     "monsters": [
@@ -232,15 +272,25 @@
     "finds": [
       {
         "name": "Outer cave",
-        "text": "A shallow cave runs through the outer cliff. When it's open, chests and the teleporter can be inside."
+        "text": "A shallow cave runs through the outer cliff. When it's open, chests and the teleporter can be inside.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "One altar on every visit. The cave can be blocked off.",
       "spots": [
-        "At the end of a frozen river",
-        "Inside the cave",
-        "On a platform high up one of the trees"
+        {
+          "caption": "At the end of a frozen river",
+          "src": "/environments/altars/siphoned-forest-1.webp"
+        },
+        {
+          "caption": "Inside the cave",
+          "src": "/environments/altars/siphoned-forest-2.webp"
+        },
+        {
+          "caption": "On a platform high up one of the trees",
+          "src": "/environments/altars/siphoned-forest-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -350,15 +400,25 @@
     "finds": [
       {
         "name": "Ship wreck",
-        "text": "One spot on top of the big wreck always has a Scrapper or a Large Chest."
+        "text": "One spot on top of the big wreck always has a Scrapper or a Large Chest.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": null,
       "spots": [
-        "In the small cavern near one of the flowers",
-        "In a small hole behind the waterfall at the edge of the map",
-        "In a dent in the wall as you climb the main plant stalk"
+        {
+          "caption": "In the small cavern near one of the flowers",
+          "src": "/environments/altars/verdant-falls-1.webp"
+        },
+        {
+          "caption": "In a small hole behind the waterfall at the edge of the map",
+          "src": "/environments/altars/verdant-falls-2.webp"
+        },
+        {
+          "caption": "In a dent in the wall as you climb the main plant stalk",
+          "src": "/environments/altars/verdant-falls-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -486,14 +546,21 @@
     "finds": [
       {
         "name": "Secret cave",
-        "text": "Its entrance is only open in this night version."
+        "text": "Its entrance is only open in this night version.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": null,
       "spots": [
-        "In a small hole behind the waterfall at the edge of the map",
-        "In a dent in the wall as you climb the main plant stalk"
+        {
+          "caption": "In a small hole behind the waterfall at the edge of the map",
+          "src": "/environments/altars/viscous-falls-1.webp"
+        },
+        {
+          "caption": "In a dent in the wall as you climb the main plant stalk",
+          "src": "/environments/altars/viscous-falls-2.webp"
+        }
       ]
     },
     "monsters": [
@@ -640,9 +707,18 @@
     "altars": {
       "note": "The one in the biggest building is always there.",
       "spots": [
-        "Inside the biggest building, on a small ledge above the first floor",
-        "Behind a building at the edge of the map",
-        "Behind a rock at the edge of the map"
+        {
+          "caption": "Inside the biggest building, on a small ledge above the first floor",
+          "src": "/environments/altars/shattered-abodes-1.webp"
+        },
+        {
+          "caption": "Behind a building at the edge of the map",
+          "src": "/environments/altars/shattered-abodes-2.webp"
+        },
+        {
+          "caption": "Behind a rock at the edge of the map",
+          "src": "/environments/altars/shattered-abodes-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -740,16 +816,29 @@
     "finds": [
       {
         "name": "Open houses",
-        "text": "Each house that opened up has an extra Large Chest in it."
+        "text": "Each house that opened up has an extra Large Chest in it.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": null,
       "spots": [
-        "Inside the biggest building",
-        "Behind a building at the edge of the map",
-        "Outside the first floor of the biggest building",
-        "Behind a rock on the same side as the big torch"
+        {
+          "caption": "Inside the biggest building",
+          "src": "/environments/altars/disturbed-impact-1.webp"
+        },
+        {
+          "caption": "Behind a building at the edge of the map",
+          "src": "/environments/altars/disturbed-impact-2.webp"
+        },
+        {
+          "caption": "Outside the first floor of the biggest building",
+          "src": "/environments/altars/disturbed-impact-3.webp"
+        },
+        {
+          "caption": "Behind a rock on the same side as the big torch",
+          "src": "/environments/altars/disturbed-impact-4.webp"
+        }
       ]
     },
     "monsters": [
@@ -861,19 +950,63 @@
     "finds": [
       {
         "name": "Kjaro and Runald",
-        "text": "Find the two pressure plates and hold both down at once, with teammates, turrets or tar pots. That opens the Ancient Gate behind the big tar pit. The two Elder Lemurians inside drop [[Kjaro's Band]] and [[Runald's Band]]."
+        "text": "Find the two pressure plates and hold both down at once, with teammates, turrets or tar pots. That opens the Ancient Gate behind the big tar pit. The two Elder Lemurians inside drop [[Kjaro's Band]] and [[Runald's Band]].",
+        "pictures": []
       },
       {
         "name": "Finding the plates",
-        "text": "A [[Radar Scanner]] marks both plates with a question mark. Roll the tar pots after the teleporter is done, because monsters blow them up."
+        "text": "Two of these eight spots have a plate on each visit. A [[Radar Scanner]] marks them with a question mark. Roll the tar pots after the teleporter is done, because monsters blow them up.",
+        "pictures": [
+          {
+            "src": "/environments/finds/plate-1.webp",
+            "caption": "By a rock across the hole from the gate"
+          },
+          {
+            "src": "/environments/finds/plate-2.webp",
+            "caption": "Behind a rock by the gap that leads to the aqueduct"
+          },
+          {
+            "src": "/environments/finds/plate-3.webp",
+            "caption": "By thin trees across the gap, left of the aqueduct"
+          },
+          {
+            "src": "/environments/finds/plate-4.webp",
+            "caption": "By a rock at the hole in the wall to the open area"
+          },
+          {
+            "src": "/environments/finds/plate-5.webp",
+            "caption": "By a rock in the far left corner, before the bridge"
+          },
+          {
+            "src": "/environments/finds/plate-6.webp",
+            "caption": "By a rock between the tunnel and the hole in the open area"
+          },
+          {
+            "src": "/environments/finds/plate-7.webp",
+            "caption": "In a bush by the hole the aqueduct flows into"
+          },
+          {
+            "src": "/environments/finds/plate-8.webp",
+            "caption": "Between two rocks in the middle, under the aqueduct"
+          }
+        ]
       }
     ],
     "altars": {
       "note": "The one in the skull is always there. Up to two more can appear.",
       "spots": [
-        "On a small cliff in the open desert",
-        "On top of an aqueduct wall",
-        "On a high ledge, inside the fossil skull"
+        {
+          "caption": "On a small cliff in the open desert",
+          "src": "/environments/altars/abandoned-aqueduct-1.webp"
+        },
+        {
+          "caption": "On top of an aqueduct wall",
+          "src": "/environments/altars/abandoned-aqueduct-2.webp"
+        },
+        {
+          "caption": "On a high ledge, inside the fossil skull",
+          "src": "/environments/altars/abandoned-aqueduct-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -985,19 +1118,39 @@
     "finds": [
       {
         "name": "Altar to N'kuhana",
-        "text": "A gap under the cliff leads through a tunnel to a hanging yellow skeleton. Destroy it to unlock [[N'kuhana's Opinion]]."
+        "text": "A gap under the cliff leads through a tunnel to a hanging yellow skeleton. Destroy it to unlock [[N'kuhana's Opinion]].",
+        "pictures": [
+          {
+            "src": "/environments/finds/nkuhana-1.webp",
+            "caption": "The way in, under the cliff"
+          },
+          {
+            "src": "/environments/finds/nkuhana-2.webp",
+            "caption": "The altar"
+          }
+        ]
       },
       {
         "name": "Hidden page",
-        "text": "With Hallowed Concepts, and N'kuhana's Opinion unlocked, the altar also holds a random page of the N'tormat."
+        "text": "With Hallowed Concepts, and N'kuhana's Opinion unlocked, the altar also holds a random page of the N'tormat.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "One altar on every visit. The cliff is hard to reach on visits without its geyser.",
       "spots": [
-        "In the deep water, behind a large wall",
-        "On top of a pillar near the middle of the map",
-        "Behind a rock at the end of the cliff that looks over the map"
+        {
+          "caption": "In the deep water, behind a large wall",
+          "src": "/environments/altars/wetland-aspect-1.webp"
+        },
+        {
+          "caption": "On top of a pillar near the middle of the map",
+          "src": "/environments/altars/wetland-aspect-2.webp"
+        },
+        {
+          "caption": "Behind a rock at the end of the cliff that looks over the map",
+          "src": "/environments/altars/wetland-aspect-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -1116,9 +1269,18 @@
     "altars": {
       "note": "One altar on every visit.",
       "spots": [
-        "Under one of the bridges",
-        "In a corner below ground level",
-        "On top of one of the big pillars"
+        {
+          "caption": "Under one of the bridges",
+          "src": "/environments/altars/aphelian-sanctuary-1.webp"
+        },
+        {
+          "caption": "In a corner below ground level",
+          "src": "/environments/altars/aphelian-sanctuary-2.webp"
+        },
+        {
+          "caption": "On top of one of the big pillars",
+          "src": "/environments/altars/aphelian-sanctuary-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -1218,15 +1380,30 @@
     "finds": [
       {
         "name": "Free drone",
-        "text": "The small cave with the third altar spot also has a free drone."
+        "text": "The small cave with the third altar spot also has a free drone.",
+        "pictures": [
+          {
+            "src": "/environments/finds/drone.webp",
+            "caption": "The drone in the cave"
+          }
+        ]
       }
     ],
     "altars": {
       "note": null,
       "spots": [
-        "On the tree growing out of a broken Solus core",
-        "Inside the crashed transport ship near the middle",
-        "In a small cave off the side of the map"
+        {
+          "caption": "On the tree growing out of a broken Solus core",
+          "src": "/environments/altars/pretenders-precipice-1.webp"
+        },
+        {
+          "caption": "Inside the crashed transport ship near the middle",
+          "src": "/environments/altars/pretenders-precipice-2.webp"
+        },
+        {
+          "caption": "In a small cave off the side of the map",
+          "src": "/environments/altars/pretenders-precipice-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -1337,16 +1514,29 @@
     "finds": [
       {
         "name": "Unlock CHEF",
-        "text": "Left of the statue's feet is a room with a wok. Give it a [[Cautious Slug]], a [[Bison Steak]] and an [[Infusion]] to unlock CHEF. You can bring them over several runs."
+        "text": "Left of the statue's feet is a room with a wok. Give it a [[Cautious Slug]], a [[Bison Steak]] and an [[Infusion]] to unlock CHEF. You can bring them over several runs.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "Two altars on every visit. The high platform always has one.",
       "spots": [
-        "Behind a plant between the statue's legs",
-        "In a corner at the side of the main area",
-        "Under a branch on top of the big arch",
-        "On a platform high up"
+        {
+          "caption": "Behind a plant between the statue's legs",
+          "src": "/environments/altars/reformed-altar-1.webp"
+        },
+        {
+          "caption": "In a corner at the side of the main area",
+          "src": "/environments/altars/reformed-altar-2.webp"
+        },
+        {
+          "caption": "Under a branch on top of the big arch",
+          "src": "/environments/altars/reformed-altar-3.webp"
+        },
+        {
+          "caption": "On a platform high up",
+          "src": "/environments/altars/reformed-altar-4.webp"
+        }
       ]
     },
     "monsters": [
@@ -1452,15 +1642,38 @@
     "finds": [
       {
         "name": "Timed Security Chest",
-        "text": "Reach it before the run timer hits 10 minutes to get a [[Preon Accumulator]]. It's by the radar tower on the hill, in a half-buried container, or in a container on top of the stack. Red lamps mark the right spot."
+        "text": "Reach it before the run timer hits 10 minutes to get a [[Preon Accumulator]]. It's by the radar tower on the hill, in a half-buried container, or in a container on top of the stack. Red lamps mark the right spot.",
+        "pictures": [
+          {
+            "src": "/environments/finds/tsc-1.webp",
+            "caption": "By the radar tower on the hill"
+          },
+          {
+            "src": "/environments/finds/tsc-2.webp",
+            "caption": "In the half-buried container"
+          },
+          {
+            "src": "/environments/finds/tsc-3.webp",
+            "caption": "In the container on top of the stack"
+          }
+        ]
       }
     ],
     "altars": {
       "note": "The one at the top of the mountain is always there, plus one more.",
       "spots": [
-        "On the left side of the beach",
-        "Behind a rock near the stacked containers",
-        "By a container at the top of the mountain"
+        {
+          "caption": "On the left side of the beach",
+          "src": "/environments/altars/rallypoint-delta-1.webp"
+        },
+        {
+          "caption": "Behind a rock near the stacked containers",
+          "src": "/environments/altars/rallypoint-delta-2.webp"
+        },
+        {
+          "caption": "By a container at the top of the mountain",
+          "src": "/environments/altars/rallypoint-delta-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -1584,15 +1797,25 @@
     "finds": [
       {
         "name": "Crashed ship",
-        "text": "On some visits the island with the crashed ship is joined to the map, with chests and monsters on it."
+        "text": "On some visits the island with the crashed ship is joined to the map, with chests and monsters on it.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "The last one is always there. Up to two more can appear.",
       "spots": [
-        "On the left ledge behind the wall of the lowest island",
-        "At the very top of the mountain area that is only sometimes open",
-        "At the end of the path on the larger mountain outside the map"
+        {
+          "caption": "On the left ledge behind the wall of the lowest island",
+          "src": "/environments/altars/scorched-acres-1.webp"
+        },
+        {
+          "caption": "At the very top of the mountain area that is only sometimes open",
+          "src": "/environments/altars/scorched-acres-2.webp"
+        },
+        {
+          "caption": "At the end of the path on the larger mountain outside the map",
+          "src": "/environments/altars/scorched-acres-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -1704,15 +1927,25 @@
     "finds": [
       {
         "name": "Sulfur bubbles",
-        "text": "They poison you when they pop. They can also drop Lunar Coins."
+        "text": "They poison you when they pop. They can also drop Lunar Coins.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "One altar on every visit.",
       "spots": [
-        "Behind one of the broken rock spheres",
-        "On a ledge behind two sulfur pools",
-        "On a ledge below one of the bridges"
+        {
+          "caption": "Behind one of the broken rock spheres",
+          "src": "/environments/altars/sulfur-pools-1.webp"
+        },
+        {
+          "caption": "On a ledge behind two sulfur pools",
+          "src": "/environments/altars/sulfur-pools-2.webp"
+        },
+        {
+          "caption": "On a ledge below one of the bridges",
+          "src": "/environments/altars/sulfur-pools-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -1807,18 +2040,22 @@
     },
     "ways": [],
     "after": null,
-    "finds": [
-      {
-        "name": "Artifact of Prestige",
-        "text": "The tablet with its code is on this map."
-      }
-    ],
+    "finds": [],
     "altars": {
       "note": null,
       "spots": [
-        "On the side of the cliff near the cave",
-        "In the cave, on broken parts of the drill",
-        "At the outer tip of the big drill over the middle of the map"
+        {
+          "caption": "On the side of the cliff near the cave",
+          "src": "/environments/altars/iron-alluvium-1.webp"
+        },
+        {
+          "caption": "In the cave, on broken parts of the drill",
+          "src": "/environments/altars/iron-alluvium-2.webp"
+        },
+        {
+          "caption": "At the outer tip of the big drill over the middle of the map",
+          "src": "/environments/altars/iron-alluvium-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -1934,7 +2171,8 @@
     "finds": [
       {
         "name": "The drill",
-        "text": "The inside of the drill is open in this version."
+        "text": "The inside of the drill is open in this version.",
+        "pictures": []
       }
     ],
     "altars": {
@@ -2062,19 +2300,30 @@
     "finds": [
       {
         "name": "Spore Bulbs",
-        "text": "Break one and it bursts into a cloud that hurts and slows anyone inside, monsters included."
+        "text": "Break one and it bursts into a cloud that hurts and slows anyone inside, monsters included.",
+        "pictures": []
       },
       {
         "name": "Ritual Gong",
-        "text": "There is always one here. It leads to the [[Winnowing of Predation|Trials of N'kuhana]]."
+        "text": "There is always one here. It leads to the [[Winnowing of Predation|Trials of N'kuhana]].",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "One altar on every visit.",
       "spots": [
-        "Inside a bridge on the left side, under glowing green plants",
-        "On top of a big mushroom far out on the map, below a yellow launch mushroom",
-        "On top of a wall on the right side"
+        {
+          "caption": "Inside a bridge on the left side, under glowing green plants",
+          "src": "/environments/altars/damp-caverns-1.webp"
+        },
+        {
+          "caption": "On top of a big mushroom far out on the map, below a yellow launch mushroom",
+          "src": "/environments/altars/damp-caverns-2.webp"
+        },
+        {
+          "caption": "On top of a wall on the right side",
+          "src": "/environments/altars/damp-caverns-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -2174,19 +2423,39 @@
     "finds": [
       {
         "name": "Hidden page",
-        "text": "A page of the N'tormat can lie on a skull in a building near the edge, or on the unfinished statue under the crane, among other places. Some visits have none."
+        "text": "A page of the N'tormat can lie on a skull in a building near the edge, or on the unfinished statue under the crane, among other places. Some visits have none.",
+        "pictures": [
+          {
+            "src": "/environments/finds/quagmire-page-1.webp",
+            "caption": "On the skull"
+          },
+          {
+            "src": "/environments/finds/quagmire-page-2.webp",
+            "caption": "On the unfinished statue"
+          }
+        ]
       },
       {
         "name": "Ritual Gong",
-        "text": "There is always one here. It leads to the [[Winnowing of Predation|Trials of N'kuhana]]."
+        "text": "There is always one here. It leads to the [[Winnowing of Predation|Trials of N'kuhana]].",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "One altar on every visit.",
       "spots": [
-        "Behind a waterfall near the ruins in the upper half",
-        "On a pillar above the side temple",
-        "Between a tree and a ruined building"
+        {
+          "caption": "Behind a waterfall near the ruins in the upper half",
+          "src": "/environments/altars/tenebrous-quagmire-1.webp"
+        },
+        {
+          "caption": "On a pillar above the side temple",
+          "src": "/environments/altars/tenebrous-quagmire-2.webp"
+        },
+        {
+          "caption": "Between a tree and a ruined building",
+          "src": "/environments/altars/tenebrous-quagmire-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -2307,9 +2576,18 @@
     "altars": {
       "note": null,
       "spots": [
-        "On a branch behind one of the buildings",
-        "On top of one of the buildings",
-        "On a branch behind another building"
+        {
+          "caption": "On a branch behind one of the buildings",
+          "src": "/environments/altars/treeborn-colony-1.webp"
+        },
+        {
+          "caption": "On top of one of the buildings",
+          "src": "/environments/altars/treeborn-colony-2.webp"
+        },
+        {
+          "caption": "On a branch behind another building",
+          "src": "/environments/altars/treeborn-colony-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -2454,9 +2732,18 @@
     "altars": {
       "note": null,
       "spots": [
-        "On a branch behind one of the buildings",
-        "On top of one of the buildings",
-        "On a branch behind another building"
+        {
+          "caption": "On a branch behind one of the buildings",
+          "src": "/environments/altars/golden-dieback-1.webp"
+        },
+        {
+          "caption": "On top of one of the buildings",
+          "src": "/environments/altars/golden-dieback-2.webp"
+        },
+        {
+          "caption": "On a branch behind another building",
+          "src": "/environments/altars/golden-dieback-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -2598,23 +2885,49 @@
     "finds": [
       {
         "name": "Legendary Chest",
-        "text": "Always in the middle of the map, in a nook between the rocks behind some plants."
+        "text": "Always in the middle of the map, in a nook between the rocks behind some plants.",
+        "pictures": [
+          {
+            "src": "/environments/finds/abyssal-chest-1.webp",
+            "caption": "Head for the rocks in the middle"
+          },
+          {
+            "src": "/environments/finds/abyssal-chest-2.webp",
+            "caption": "Behind the plants"
+          }
+        ]
       },
       {
         "name": "Unlock REX",
-        "text": "Bring a [[Fuel Array]] to the broken robot on the high platforms."
+        "text": "Bring a [[Fuel Array]] to the broken robot on the high platforms.",
+        "pictures": [
+          {
+            "src": "/environments/finds/rex.webp",
+            "caption": "The broken robot"
+          }
+        ]
       },
       {
         "name": "Vault doors",
-        "text": "When both are open, the map has more chests to find."
+        "text": "When both are open, the map has more chests to find.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "One altar on every visit. The cave spot is out of reach while the vault doors are shut.",
       "spots": [
-        "On the orange crystal hanging in the middle of the map",
-        "In a gap above the left way into the cave",
-        "In the cave, under some crystals"
+        {
+          "caption": "On the orange crystal hanging in the middle of the map",
+          "src": "/environments/altars/abyssal-depths-1.webp"
+        },
+        {
+          "caption": "In a gap above the left way into the cave",
+          "src": "/environments/altars/abyssal-depths-2.webp"
+        },
+        {
+          "caption": "In the cave, under some crystals",
+          "src": "/environments/altars/abyssal-depths-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -2738,15 +3051,25 @@
     "finds": [
       {
         "name": "Alloy Worship Unit",
-        "text": "Break six vulture nests to call this boss. It drops a legendary item for every player. With Alloyed Collective it also opens a way to [[Solutional Haunt]]."
+        "text": "Break six vulture nests to call this boss. It drops a legendary item for every player. With Alloyed Collective it also opens a way to [[Solutional Haunt]].",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "One altar on every visit.",
       "spots": [
-        "Behind the stone arch near where the Alloy Worship Unit appears",
-        "In the cave, on a spike of rock",
-        "On top of the hanging crate"
+        {
+          "caption": "Behind the stone arch near where the Alloy Worship Unit appears",
+          "src": "/environments/altars/sirens-call-1.webp"
+        },
+        {
+          "caption": "In the cave, on a spike of rock",
+          "src": "/environments/altars/sirens-call-2.webp"
+        },
+        {
+          "caption": "On top of the hanging crate",
+          "src": "/environments/altars/sirens-call-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -2864,15 +3187,46 @@
     "finds": [
       {
         "name": "Legendary Chest",
-        "text": "Always here, in one of five places. Follow the small glowing pink mushrooms."
+        "text": "Always here, in one of five places. Follow the small glowing pink mushrooms.",
+        "pictures": [
+          {
+            "src": "/environments/finds/grove-chest-1.webp",
+            "caption": "At the highest point, up the roots around the tree"
+          },
+          {
+            "src": "/environments/finds/grove-chest-2.webp",
+            "caption": "Behind a pillar in a gap near the middle"
+          },
+          {
+            "src": "/environments/finds/grove-chest-3.webp",
+            "caption": "On the side of a cliff, up the mushroom steps"
+          },
+          {
+            "src": "/environments/finds/grove-chest-4.webp",
+            "caption": "High up near a cliff"
+          },
+          {
+            "src": "/environments/finds/grove-chest-5.webp",
+            "caption": "In a small hole in a wall of big mushrooms"
+          }
+        ]
       }
     ],
     "altars": {
       "note": "One altar on every visit.",
       "spots": [
-        "High on the big tree in the middle, up the twisting roots",
-        "Inside the fallen tree near the middle",
-        "Underground, on a big root"
+        {
+          "caption": "High on the big tree in the middle, up the twisting roots",
+          "src": "/environments/altars/sundered-grove-1.webp"
+        },
+        {
+          "caption": "Inside the fallen tree near the middle",
+          "src": "/environments/altars/sundered-grove-2.webp"
+        },
+        {
+          "caption": "Underground, on a big root",
+          "src": "/environments/altars/sundered-grove-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -2984,16 +3338,44 @@
     "finds": [
       {
         "name": "Legendary Chest",
-        "text": "Always here, in one of three places. Look for the golden trees, which only grow next to it."
+        "text": "Always here, in one of three places. Look for the golden trees, which only grow next to it.",
+        "pictures": [
+          {
+            "src": "/environments/finds/crater-chest-1.webp",
+            "caption": "First spot"
+          },
+          {
+            "src": "/environments/finds/crater-chest-2.webp",
+            "caption": "Second spot"
+          },
+          {
+            "src": "/environments/finds/crater-chest-3.webp",
+            "caption": "Third spot"
+          }
+        ]
       },
       {
         "name": "Access Node",
-        "text": "One can appear here, even though this is Stage 4. Its portal goes straight to [[Solutional Haunt]]."
+        "text": "One can appear here, even though this is Stage 4. Its portal goes straight to [[Solutional Haunt]].",
+        "pictures": []
       }
     ],
     "altars": {
-      "note": "Three possible spots. We don't have directions for them yet.",
-      "spots": []
+      "note": "Three possible spots. There are no written directions yet, only pictures.",
+      "spots": [
+        {
+          "caption": "First spot",
+          "src": "/environments/altars/repurposed-crater-1.webp"
+        },
+        {
+          "caption": "Second spot",
+          "src": "/environments/altars/repurposed-crater-2.webp"
+        },
+        {
+          "caption": "Third spot",
+          "src": "/environments/altars/repurposed-crater-3.webp"
+        }
+      ]
     },
     "monsters": [
       {
@@ -3092,19 +3474,30 @@
     "finds": [
       {
         "name": "Hidden Scavenger",
-        "text": "Hit all six Ritual Sconces so they turn green. A Scavenger appears, and it drops a legendary item for every player."
+        "text": "Hit all six Ritual Sconces so they turn green. A Scavenger appears, and it drops a legendary item for every player.",
+        "pictures": []
       },
       {
         "name": "Ritual Gong",
-        "text": "There is always one here. It leads to the [[Winnowing of Predation|Trials of N'kuhana]]."
+        "text": "There is always one here. It leads to the [[Winnowing of Predation|Trials of N'kuhana]].",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "One altar on every visit.",
       "spots": [
-        "Behind the leftmost waterfall, on the wall across from the temple's arms",
-        "In the middle arena, in a wooden hand on the back of a statue",
-        "Under the tower at the edge of the cliff"
+        {
+          "caption": "Behind the leftmost waterfall, on the wall across from the temple's arms",
+          "src": "/environments/altars/lurid-basilica-1.webp"
+        },
+        {
+          "caption": "In the middle arena, in a wooden hand on the back of a statue",
+          "src": "/environments/altars/lurid-basilica-2.webp"
+        },
+        {
+          "caption": "Under the tower at the edge of the cliff",
+          "src": "/environments/altars/lurid-basilica-3.webp"
+        }
       ]
     },
     "monsters": [
@@ -3244,11 +3637,33 @@
     "finds": [
       {
         "name": "Aurelionite Geodes",
-        "text": "Break one and stand in the glow to clear debuffs and gain barrier. Break all six on the way up for a bonus reward in the Cauldron room."
+        "text": "Break one and stand in the glow to clear debuffs and gain barrier. Break all six on the way up for a bonus reward in the Cauldron room.",
+        "pictures": []
       },
       {
         "name": "Artifact of Rebirth",
-        "text": "Give an item to the Shrine of Rebirth. That ends the run and unlocks the artifact."
+        "text": "Give an item to the Shrine of Rebirth. That ends the run and unlocks the artifact.",
+        "pictures": []
+      },
+      {
+        "name": "Cauldron room",
+        "text": "A golden launch pad near the top leads to a room under the arena with five Cauldrons.",
+        "pictures": []
+      },
+      {
+        "name": "Large Chests",
+        "text": "Four are spread over the way up. Some are hard to reach without good movement.",
+        "pictures": []
+      },
+      {
+        "name": "Environment Log",
+        "text": "On the very edge, on top of the area where you arrive. Get it early, because it disappears after a while.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-meridian.webp",
+            "caption": "The log, seen from above"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -3377,15 +3792,37 @@
     "finds": [
       {
         "name": "Sentry Keys",
-        "text": "Collective elites drop them. Use three to power the teleporter at the end. The rest open force fields with loot behind them."
+        "text": "Collective elites drop them. Use three to power the teleporter at the end. The rest open force fields with loot behind them.",
+        "pictures": []
       },
       {
         "name": "Legendary Chest",
-        "text": "On a ship on the right side, early in the stage, behind a force field."
+        "text": "On a ship on the right side, early in the stage, behind a force field.",
+        "pictures": [
+          {
+            "src": "/environments/finds/conduit-chest-1.webp",
+            "caption": "The ship on the right"
+          },
+          {
+            "src": "/environments/finds/conduit-chest-2.webp",
+            "caption": "The chest, seen from the ship"
+          }
+        ]
       },
       {
         "name": "Free item",
-        "text": "A free Temporary Item Distributor is on a ledge on the left side, below the cliff with the Shrine of Order."
+        "text": "A free Temporary Item Distributor is on a ledge on the left side, below the cliff with the Shrine of Order.",
+        "pictures": []
+      },
+      {
+        "name": "Shrine of Order",
+        "text": "Always on the cliff on the left side, near the start.",
+        "pictures": []
+      },
+      {
+        "name": "Equipment terminal",
+        "text": "A Multishop Terminal with equipment is always inside the right ship, past the large force field.",
+        "pictures": []
       }
     ],
     "altars": {
@@ -3495,17 +3932,33 @@
     "finds": [
       {
         "name": "Artifact codes",
-        "text": "The Compound Generator is on an island below the map. Drop through a floor door to reach it. The right code opens a portal to [[Bulwark's Ambry]]."
+        "text": "The Compound Generator is on an island below the map. Drop through a floor door to reach it. The right code opens a portal to [[Bulwark's Ambry]], and that page lists every code.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "One altar on every visit.",
       "spots": [
-        "In a corner near one of the floor doors",
-        "On the big slope in the middle, under the round rock",
-        "Near the other floor door",
-        "On the high part at one end of the map, up a geyser",
-        "In a corner under the big land bridges"
+        {
+          "caption": "In a corner near one of the floor doors",
+          "src": "/environments/altars/sky-meadow-1.webp"
+        },
+        {
+          "caption": "On the big slope in the middle, under the round rock",
+          "src": "/environments/altars/sky-meadow-2.webp"
+        },
+        {
+          "caption": "Near the other floor door",
+          "src": "/environments/altars/sky-meadow-3.webp"
+        },
+        {
+          "caption": "On the high part at one end of the map, up a geyser",
+          "src": "/environments/altars/sky-meadow-4.webp"
+        },
+        {
+          "caption": "In a corner under the big land bridges",
+          "src": "/environments/altars/sky-meadow-5.webp"
+        }
       ]
     },
     "monsters": [
@@ -3635,18 +4088,37 @@
     "finds": [
       {
         "name": "Artifact codes",
-        "text": "The Compound Generator is at the very top of the map. The right code opens a portal to [[Bulwark's Ambry]]."
+        "text": "The Compound Generator is at the very top of the map. The right code opens a portal to [[Bulwark's Ambry]], and that page lists every code.",
+        "pictures": []
       }
     ],
     "altars": {
       "note": "The one in the wurm's mouth is always there, plus one more.",
       "spots": [
-        "In the wurm's mouth at the very top",
-        "On the upper floor of the rightmost building",
-        "On the upper floor of the outer tower",
-        "In the room by the glassy tunnel to the ruined bridge",
-        "Under the wurm's tail",
-        "Down the slope from the glass tunnel below the bridge"
+        {
+          "caption": "In the wurm's mouth at the very top",
+          "src": "/environments/altars/helminth-hatchery-1.webp"
+        },
+        {
+          "caption": "On the upper floor of the rightmost building",
+          "src": "/environments/altars/helminth-hatchery-2.webp"
+        },
+        {
+          "caption": "On the upper floor of the outer tower",
+          "src": "/environments/altars/helminth-hatchery-3.webp"
+        },
+        {
+          "caption": "In the room by the glassy tunnel to the ruined bridge",
+          "src": "/environments/altars/helminth-hatchery-4.webp"
+        },
+        {
+          "caption": "Under the wurm's tail",
+          "src": "/environments/altars/helminth-hatchery-5.webp"
+        },
+        {
+          "caption": "Down the slope from the glass tunnel below the bridge",
+          "src": "/environments/altars/helminth-hatchery-6.webp"
+        }
       ]
     },
     "monsters": [
@@ -3785,15 +4257,37 @@
     "finds": [
       {
         "name": "TC-280 Prototype",
-        "text": "In the right cave. Buying it calls a swarm of Solus machines."
+        "text": "In the right cave. Buying it calls a swarm of Solus machines.",
+        "pictures": []
       },
       {
         "name": "Loot vault",
-        "text": "Right of the entrance. A [[Prison Matrix]] opens it, and you get those from the Solus Coffers in the left cave."
+        "text": "Right of the entrance. A [[Prison Matrix]] opens it, and you get those from the Solus Coffers in the left cave.",
+        "pictures": []
       },
       {
         "name": "Unlock Drifter",
-        "text": "Drifter is locked up in the vault. A second Prison Matrix frees them."
+        "text": "Drifter is locked up in the vault. A second Prison Matrix frees them.",
+        "pictures": []
+      },
+      {
+        "name": "MUL-T's shadow",
+        "text": "Loot the far Solus Coffer in the left cave and the way out closes. Beat the shadow of MUL-T to leave. It always drops [[Shaped Glass]].",
+        "pictures": []
+      },
+      {
+        "name": "Environment Log",
+        "text": "In the right cave, under a metal plate. The Solus Wing's log floats below the exit of the left cave.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-haunt.webp",
+            "caption": "Drop down near the exit of the right cave"
+          },
+          {
+            "src": "/environments/finds/haunt-wing.webp",
+            "caption": "The Solus Wing's log"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -3873,7 +4367,38 @@
     "finds": [
       {
         "name": "Glass Frog",
-        "text": "After you beat Mithrix, go back to the teleporter ring where you arrived. Pet the frog there 10 times, for 1 Lunar Coin each. With Survivors of the Void, that opens a portal to [[The Planetarium]]."
+        "text": "After you beat Mithrix, go back to the teleporter ring where you arrived. Pet the frog there 10 times, for 1 Lunar Coin each. With Survivors of the Void, that opens a portal to [[The Planetarium]].",
+        "pictures": []
+      },
+      {
+        "name": "Cauldrons",
+        "text": "Five Cauldrons stand at the far left, past the Pillars of Design. Some visits also have ones that turn a legendary item into three common ones.",
+        "pictures": []
+      },
+      {
+        "name": "Lunar Pods",
+        "text": "Up to seven are hidden on the right side, near the Pillars of Soul. Look on the walls too.",
+        "pictures": []
+      },
+      {
+        "name": "Shrine of Order",
+        "text": "Always on a floating rock behind the Pillars of Mass.",
+        "pictures": [
+          {
+            "src": "/environments/finds/frog-order.webp",
+            "caption": "The floating rock"
+          }
+        ]
+      },
+      {
+        "name": "Environment Log",
+        "text": "In the hole under the boss arena. It disappears after 5 minutes.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-commencement.webp",
+            "caption": "Below the arena"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -3942,7 +4467,18 @@
     "finds": [
       {
         "name": "Unlock Void Fiend",
-        "text": "Beat the Voidling to unlock Void Fiend."
+        "text": "Beat the Voidling to unlock Void Fiend.",
+        "pictures": []
+      },
+      {
+        "name": "Environment Log",
+        "text": "Floating in the middle of the first ring. Going for it wakes the Voidling, and it disappears after 5 minutes.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-planetarium.webp",
+            "caption": "The middle of the first ring"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -3970,7 +4506,18 @@
       }
     ],
     "after": "Beat the Solus Heart, then choose. Accept the offer to end the run, or refuse it to carry on. With Survivors of the Void, refusing also opens a portal to [[Void Locus]].",
-    "finds": [],
+    "finds": [
+      {
+        "name": "Environment Log",
+        "text": "On a distant island. It only appears after you beat the Solus Heart and refuse its offer.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-sanctum.webp",
+            "caption": "The island"
+          }
+        ]
+      }
+    ],
     "altars": null,
     "monsters": [
       {
@@ -4011,19 +4558,53 @@
     "finds": [
       {
         "name": "Lunar Seer",
-        "text": "For 3 Lunar Coins you pick the next environment. Each pedestal shows a hint, and every environment page here has its line."
+        "text": "For 3 Lunar Coins you pick the next environment. Each pedestal shows a hint, and every environment page here has its line.",
+        "pictures": []
       },
       {
         "name": "Cauldrons",
-        "text": "Trade 3 common items for an uncommon one, or 5 uncommon for a legendary."
+        "text": "Trade 3 common items for an uncommon one, or 5 uncommon for a legendary.",
+        "pictures": []
       },
       {
         "name": "Way to Void Fields",
-        "text": "Drop below the platform and into the green, misty cave in the wall."
+        "text": "Drop below the platform and into the green, misty cave in the wall.",
+        "pictures": [
+          {
+            "src": "/environments/finds/null-portal.webp",
+            "caption": "The portal at the end of the cave"
+          }
+        ]
       },
       {
         "name": "Ritual Gong",
-        "text": "With Hallowed Concepts, there is always one far below the Blue Portal, by two bright blue flames."
+        "text": "With Hallowed Concepts, there is always one far below the Blue Portal, by two bright blue flames.",
+        "pictures": [
+          {
+            "src": "/environments/finds/bazaar-gong.webp",
+            "caption": "The gong, seen from outside the cave"
+          }
+        ]
+      },
+      {
+        "name": "Unlock Artificer",
+        "text": "The crystal near Newt holds Artificer. Pay 10 Lunar Coins to free them. It's only there until you have.",
+        "pictures": [
+          {
+            "src": "/environments/finds/artificer.webp",
+            "caption": "The crystal"
+          }
+        ]
+      },
+      {
+        "name": "Environment Log",
+        "text": "Between two support arcs far below the Blue Portal, level with the path to the cave. This one doesn't disappear.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-bazaar.webp",
+            "caption": "The support arcs"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -4066,11 +4647,33 @@
     "finds": [
       {
         "name": "Halcyon Beacons",
-        "text": "Aurelionite can't be hurt until all seven beacons are on. They cost gold, so save up before you turn on the fourth, which wakes the boss."
+        "text": "Aurelionite can't be hurt until all seven beacons are on. They cost gold, so save up before you turn on the fourth, which wakes the boss.",
+        "pictures": []
       },
       {
         "name": "Reward",
-        "text": "Beat Aurelionite for a [[Halcyon Seed]] per player."
+        "text": "Beat Aurelionite for a [[Halcyon Seed]] per player.",
+        "pictures": []
+      },
+      {
+        "name": "Four chests",
+        "text": "One at each end of the half-buried ring, one in the water behind a tree and one behind a fallen golem statue.",
+        "pictures": [
+          {
+            "src": "/environments/finds/gilded-chests.webp",
+            "caption": "All four spots"
+          }
+        ]
+      },
+      {
+        "name": "Environment Log",
+        "text": "High up on the chain of rings, at the base of the seventh one. You need good movement to get there. This one doesn't disappear.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-gilded.webp",
+            "caption": "The seventh ring"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -4147,7 +4750,18 @@
       }
     ],
     "after": "Break the Artifact Reliquary to unlock the artifact. The portal back then loops you to Stage 1.",
-    "finds": [],
+    "finds": [
+      {
+        "name": "Environment Log",
+        "text": "Each version has its own, and it disappears after 5 minutes. In the normal version it's on a small platform below the map. In Aphelian Research, look on a high platform by the large ring. In Tar Research, look on the second-highest broken ring. In Wisp Research, look on the lowest square platform.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-ambry.webp",
+            "caption": "The normal version"
+          }
+        ]
+      }
+    ],
     "altars": null,
     "monsters": [
       {
@@ -4243,11 +4857,33 @@
     "finds": [
       {
         "name": "Nine cells",
-        "text": "Stand in each cell while it charges. You get four common items, four uncommon and one legendary."
+        "text": "Stand in each cell while it charges. You get four common items, four uncommon and one legendary.",
+        "pictures": []
       },
       {
         "name": "Unlock Acrid",
-        "text": "Finish all nine cells."
+        "text": "Finish all nine cells.",
+        "pictures": []
+      },
+      {
+        "name": "Hidden page",
+        "text": "With Hallowed Concepts, a random page of the N'tormat is on the large ring that sticks out from the side of the map.",
+        "pictures": [
+          {
+            "src": "/environments/finds/void-page.webp",
+            "caption": "On the ring"
+          }
+        ]
+      },
+      {
+        "name": "Environment Log",
+        "text": "On a ledge under the map, on the side across from the ramp to the exit portal. It disappears after 5 minutes, so you have to brave the fog.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-fields.webp",
+            "caption": "The ledge"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -4277,7 +4913,28 @@
     "finds": [
       {
         "name": "Unlock Mercenary",
-        "text": "Obliterate yourself at the Obelisk for the first time. That also unlocks [[Beads of Fealty]]."
+        "text": "Obliterate yourself at the Obelisk for the first time. That also unlocks [[Beads of Fealty]].",
+        "pictures": []
+      },
+      {
+        "name": "Easter eggs",
+        "text": "Turn left at the start and walk up the slanted planks. Two of the three dark islands in the distance have real Easter eggs on them. You need a [[Milky Chrysalis]] and several [[Fuel Cell|Fuel Cells]] to fly there.",
+        "pictures": [
+          {
+            "src": "/environments/finds/eggs.webp",
+            "caption": "The three islands, with the brightness turned up"
+          }
+        ]
+      },
+      {
+        "name": "Environment Log",
+        "text": "Right under the platform where you start. It disappears after 5 minutes.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-fractured.webp",
+            "caption": "Under the first platform"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -4307,7 +4964,18 @@
     "finds": [
       {
         "name": "Lunar Coins",
-        "text": "Open the sack that the scavenger drops and grab the 10 coins before the screen goes black."
+        "text": "Open the sack that the scavenger drops and grab the 10 coins before the screen goes black.",
+        "pictures": []
+      },
+      {
+        "name": "Environment Log",
+        "text": "Behind the stone at the far end, past the Twisted Scavenger. Get it before the fight.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-whole.webp",
+            "caption": "Behind the stone"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -4374,7 +5042,18 @@
     "finds": [
       {
         "name": "Deep Void Signals",
-        "text": "There are four. Fog fills the map while one charges, so stay inside its bubble until it's done."
+        "text": "There are four. Fog fills the map while one charges, so stay inside its bubble until it's done.",
+        "pictures": []
+      },
+      {
+        "name": "Environment Log",
+        "text": "In the light beam on top of the twisted tower. It disappears after 5 minutes.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-locus.webp",
+            "caption": "The twisted tower"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -4428,7 +5107,8 @@
     "finds": [
       {
         "name": "Unlock Void Fiend",
-        "text": "Finish wave 50. Beating the Voidling in [[The Planetarium]] works too."
+        "text": "Finish wave 50. Beating the Voidling in [[The Planetarium]] works too.",
+        "pictures": []
       }
     ],
     "altars": null,
@@ -4463,15 +5143,33 @@
     "finds": [
       {
         "name": "Wandering CHEF",
-        "text": "Behind the waterfall left of SPEX, next to a free vending machine."
+        "text": "Behind the waterfall left of SPEX, next to a free vending machine.",
+        "pictures": []
       },
       {
         "name": "Drone station",
-        "text": "Right of SPEX, with a drone scrapper, a drone combiner and a 3D printer."
+        "text": "Right of SPEX, with a drone scrapper, a drone combiner and a 3D printer.",
+        "pictures": []
       },
       {
         "name": "Keep SPEX happy",
-        "text": "Hurt SPEX and you lose a random item and get thrown out."
+        "text": "Hurt SPEX and you lose a random item and get thrown out.",
+        "pictures": []
+      },
+      {
+        "name": "Free loot",
+        "text": "The platform above where you arrive always has something. It's often two free drones, and sometimes a printer or a drone shop. Go up the ramp behind SPEX and take the energy rail on the right.",
+        "pictures": []
+      },
+      {
+        "name": "Environment Log",
+        "text": "In a gap left of where you arrive, below the nearest rail.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-exchange.webp",
+            "caption": "Below the rail"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -4509,11 +5207,23 @@
     "finds": [
       {
         "name": "The timer",
-        "text": "You start with 210 seconds and gain 65 for each of the four challenges. If it runs out everyone dies, and Dio's Best Friend won't save you."
+        "text": "You start with 210 seconds and gain 65 for each of the four challenges. If it runs out everyone dies, and Dio's Best Friend won't save you.",
+        "pictures": []
       },
       {
         "name": "Unlock Acolyte",
-        "text": "After the boss dies, revive the fallen Acolyte with a healing or food item."
+        "text": "After the boss dies, revive the fallen Acolyte with a healing or food item.",
+        "pictures": []
+      },
+      {
+        "name": "Better Hallowed Shrine",
+        "text": "It appears after the ritual. Cleanse three Hexes to pick two items, and more Hexes for better ones.",
+        "pictures": []
+      },
+      {
+        "name": "Secret ending",
+        "text": "Beat the Anima Harvester, then let everyone die with the last player falling into the pit. It counts as a win and pays 5 Lunar Coins.",
+        "pictures": []
       }
     ],
     "altars": null,
@@ -4575,7 +5285,13 @@
     "finds": [
       {
         "name": "Reward",
-        "text": "Each player gets to keep two items out of five: one legendary, two hallowed and two uncommon."
+        "text": "Each player gets to keep two items out of five: one legendary, two hallowed and two uncommon.",
+        "pictures": []
+      },
+      {
+        "name": "Environment Log",
+        "text": "Behind the sword, to the left of the teleporter.",
+        "pictures": []
       }
     ],
     "altars": null,
@@ -4625,19 +5341,33 @@
     "finds": [
       {
         "name": "Scavenger's Dream",
-        "text": "Open enough chests or lockboxes."
+        "text": "Open enough chests or lockboxes.",
+        "pictures": []
       },
       {
         "name": "Broken Glass",
-        "text": "Break all but five of the lanterns."
+        "text": "Break all but five of the lanterns.",
+        "pictures": []
       },
       {
         "name": "Infernal Greed",
-        "text": "Earn enough gold."
+        "text": "Earn enough gold.",
+        "pictures": []
       },
       {
         "name": "Your items",
-        "text": "They're taken away during a trial. You pick up to five to keep using, and get the rest back after."
+        "text": "They're taken away during a trial. You pick up to five to keep using, and get the rest back after.",
+        "pictures": []
+      },
+      {
+        "name": "Legendary Chest",
+        "text": "Only in Infernal Greed, under the cross-shaped bridge.",
+        "pictures": [
+          {
+            "src": "/environments/finds/greed-chest.webp",
+            "caption": "Under the bridge"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -4723,19 +5453,41 @@
     "finds": [
       {
         "name": "The Agile",
-        "text": "Reach the end over jump pads."
+        "text": "Reach the end over jump pads.",
+        "pictures": []
       },
       {
         "name": "The Fleet-Footed",
-        "text": "Reach the end on foot, past hazards."
+        "text": "Reach the end on foot, past hazards.",
+        "pictures": []
       },
       {
         "name": "The Conduit",
-        "text": "Reach the end on ziprails."
+        "text": "Reach the end on ziprails.",
+        "pictures": []
       },
       {
         "name": "Your items",
-        "text": "They're taken away during a trial. You pick up to five to keep using, and get the rest back after."
+        "text": "They're taken away during a trial. You pick up to five to keep using, and get the rest back after.",
+        "pictures": []
+      },
+      {
+        "name": "Environment Log",
+        "text": "There is one in each trial.",
+        "pictures": [
+          {
+            "src": "/environments/finds/log-agile.webp",
+            "caption": "The Agile: left of the exit"
+          },
+          {
+            "src": "/environments/finds/log-fleet.webp",
+            "caption": "The Fleet-Footed: right of the exit"
+          },
+          {
+            "src": "/environments/finds/log-conduit.webp",
+            "caption": "The Conduit: in a hole in the ground that hurts you, by three short rails in a row"
+          }
+        ]
       }
     ],
     "altars": null,
@@ -4772,19 +5524,23 @@
     "finds": [
       {
         "name": "Causality",
-        "text": "Deal enough damage with items and equipment, not skills."
+        "text": "Deal enough damage with items and equipment, not skills.",
+        "pictures": []
       },
       {
         "name": "The Lesser Echoes",
-        "text": "Kill 30 weak copies of Commando."
+        "text": "Kill 30 weak copies of Commando.",
+        "pictures": []
       },
       {
         "name": "The Abyss",
-        "text": "Knock 20 enemies off the map. Normal damage can't kill them."
+        "text": "Knock 20 enemies off the map. Normal damage can't kill them.",
+        "pictures": []
       },
       {
         "name": "Your items",
-        "text": "They're taken away during a trial. You pick up to five to keep using, and get the rest back after."
+        "text": "They're taken away during a trial. You pick up to five to keep using, and get the rest back after.",
+        "pictures": []
       }
     ],
     "altars": null,
