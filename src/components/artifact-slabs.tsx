@@ -63,6 +63,7 @@ export function ArtifactSlabs({ artifacts, environment }: { artifacts: Artifact[
                 </div>
               </div>
               <Pictures
+                about={`Artifact slab, ${getEnvironment(environment)?.name}`}
                 pictures={here.flatMap((p, i) =>
                   p.picture
                     ? [{ src: p.picture, caption: here.length > 1 ? ["Top half", "Bottom half"][i] : "Where to find it" }]

@@ -18,7 +18,7 @@ export default function EnvironmentsPage() {
       <div className="mb-8 max-w-2xl">
         <h1 className="text-5xl sm:text-6xl">Stages</h1>
         <p className="mt-3 text-lg text-mute">
-          Where a run can take you, and how to get there. Pick an environment to see every way in, its Newt Altars,
+          Every place a Risk of Rain 2 run can take you, and how to get there. Pick an environment to see every way in, its Newt Altars,
           secrets and monsters.
         </p>
       </div>

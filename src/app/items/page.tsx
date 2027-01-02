@@ -17,7 +17,7 @@ export default async function ItemsPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <PageTitle title="Items">
-        Every item and piece of equipment. Turn off the expansions you don&apos;t own to see only what can drop
+        Every item and piece of equipment in Risk of Rain 2. Turn off the expansions you don&apos;t own to see only what can drop
         for you, or pick a survivor to sort them by priority.{" "}
         <a href="#how-items-stack" className="text-ink underline underline-offset-4 hover:text-ember">
           How items stack

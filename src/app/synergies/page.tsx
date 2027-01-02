@@ -18,7 +18,7 @@ export default async function SynergiesPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <PageTitle title="Synergies">
-        Which items make other items better, sorted by the game mechanic that links them. Pick any item to see
+        Which Risk of Rain 2 items make other items better, sorted by the game mechanic that links them. Pick any item to see
         everything that goes with it.
       </PageTitle>
       <p className="mb-8 max-w-prose text-mute">

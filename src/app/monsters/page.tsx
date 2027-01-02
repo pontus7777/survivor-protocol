@@ -24,7 +24,7 @@ export default function MonstersPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <PageTitle title="Monsters and bosses">
-        What wants you dead, and how to beat it. Pick one to see its attacks, its damage and where it lives.
+        Everything in Risk of Rain 2 that wants you dead, and how to beat it. Pick one to see its attacks, its damage and where it lives.
       </PageTitle>
       <MonsterBrowser monsters={entries} kinds={monsterKinds} />
     </div>

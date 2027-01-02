@@ -6,6 +6,7 @@ import { ExpansionLabel } from "@/components/expansion-legend";
 import { ItemArt } from "@/components/item-art";
 import { MonsterPicture } from "@/components/monster-browser";
 import { Cooldown, EclipsePicker, HitDamage, LevelProvider, LevelSlider, StatRow } from "@/components/monster-level";
+import { BreadcrumbData } from "@/components/structured-data";
 import { getItems } from "@/lib/data";
 import { effectKinds, effectSections } from "@/lib/effects";
 import { stageName } from "@/lib/environments";
@@ -47,13 +48,14 @@ export default async function MonsterPage({ params }: PageProps<"/monsters/[slug
       className="mx-auto max-w-6xl px-4 pt-8 sm:px-6"
       style={{ "--tier": expansions[expansion].color } as React.CSSProperties}
     >
+      <BreadcrumbData section="Monsters" href="/monsters" page={name} />
       <Link href="/monsters" className="inline-flex min-h-11 items-center text-mute hover:text-ink">
         ← All monsters
       </Link>
       <LevelProvider voidTeam={monster.voidTeam}>
         <header className="mt-2 grid gap-x-10 gap-y-6 md:grid-cols-[minmax(0,340px)_minmax(0,1fr)]">
           <div className="max-w-xs self-start border border-(--tier)/60 md:max-w-none">
-            <MonsterPicture monster={monster} />
+            <MonsterPicture monster={monster} alt={`${name} from Risk of Rain 2`} />
           </div>
           <div>
             <p className="flex flex-wrap items-center gap-x-4 font-label text-lg">

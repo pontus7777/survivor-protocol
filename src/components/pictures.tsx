@@ -4,8 +4,11 @@ import { X } from "lucide-react";
 import { useRef, useState } from "react";
 import type { Picture } from "@/lib/types";
 
-/** Small pictures with captions. Pressing one shows it large. */
-export function Pictures({ pictures, tall }: { pictures: Picture[]; tall?: boolean }) {
+/**
+ * Small pictures with captions. Pressing one shows it large. `about` is what they show and
+ * where, which search engines and screen readers get along with the caption.
+ */
+export function Pictures({ pictures, about, tall }: { pictures: Picture[]; about: string; tall?: boolean }) {
   const dialog = useRef<HTMLDialogElement>(null);
   const [open, setOpen] = useState<Picture | null>(null);
   if (!pictures.length) return null;
@@ -27,11 +30,12 @@ export function Pictures({ pictures, tall }: { pictures: Picture[]; tall?: boole
               {/* eslint-disable-next-line @next/next/no-img-element */}
               <img
                 src={picture.src}
-                alt=""
+                alt={`${picture.caption} (${about})`}
                 loading="lazy"
                 className={`w-full border border-line bg-coal object-contain group-hover:border-(--tier) ${tall ? "aspect-8/9" : "aspect-video"}`}
               />
-              <span className="mt-1.5 block font-label text-base leading-tight">{picture.caption}</span>
+              {/* Already read out as part of the picture. */}
+              <span aria-hidden className="mt-1.5 block font-label text-base leading-tight">{picture.caption}</span>
             </button>
           </li>
         ))}
@@ -45,7 +49,7 @@ export function Pictures({ pictures, tall }: { pictures: Picture[]; tall?: boole
         {open && (
           <figure className="border border-line bg-panel">
             {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img src={open.src} alt={open.caption} className="max-h-[calc(100dvh-7rem)] max-w-[calc(100vw-2rem)] object-contain" />
+            <img src={open.src} alt={`${open.caption} (${about})`} className="max-h-[calc(100dvh-7rem)] max-w-[calc(100vw-2rem)] object-contain" />
             <figcaption className="flex items-center justify-between gap-4 pl-4 font-label text-lg leading-tight">
               {/* Keeps a long caption from making the box wider than the picture. */}
               <span className="w-0 grow py-2">{open.caption}</span>

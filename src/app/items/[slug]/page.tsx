@@ -7,6 +7,7 @@ import { ItemSynergies } from "@/components/item-synergies";
 import { StackCalculator } from "@/components/stack-calculator";
 import { StackTypes } from "@/components/stack-types";
 import { StackVerdict } from "@/components/stack-verdict";
+import { BreadcrumbData } from "@/components/structured-data";
 import { SurvivorArt } from "@/components/survivor-art";
 import { recommendedOn } from "@/lib/best-items";
 import { getItem, getItems, getSurvivors } from "@/lib/data";
@@ -55,12 +56,13 @@ export default async function ItemPage({ params }: PageProps<"/items/[slug]">) {
       className="mx-auto max-w-7xl px-4 pt-8 sm:px-6"
       style={{ "--tier": color } as React.CSSProperties}
     >
+      <BreadcrumbData section="Items" href="/items" page={item.name} />
       <Link href="/items" className="inline-flex min-h-11 items-center font-label text-lg text-mute hover:text-ink">
         ← All items
       </Link>
       <header className="mt-2 grid items-center gap-6 sm:grid-cols-[176px_minmax(0,1fr)] sm:gap-10">
         <span className="tile w-36 sm:w-44">
-          <ItemArt item={item} eager />
+          <ItemArt item={item} alt={`${item.name} icon from Risk of Rain 2`} eager />
         </span>
         <div>
           <h1 className="text-5xl sm:text-6xl" style={{ color }}>

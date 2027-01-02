@@ -25,11 +25,6 @@ interface Props {
   details: Record<string, SurvivorDetails>;
 }
 
-/** The game's character select screen. The address decides who is selected. */
-export function SurvivorSelect(props: Props) {
-  return <SelectScreen {...props} slug={useSelectedLayoutSegment()} />;
-}
-
 /*
  * The loadout lives in the address, as #0.1.0.2 with one number per slot and the
  * skin last, so any loadout can be shared as a link.
@@ -54,7 +49,9 @@ function useLoadout({ slots, skins }: SurvivorDetails) {
   return { picks, pick };
 }
 
-export function SelectScreen({ survivors, details, slug }: Props & { slug: string | null }) {
+/** The game's character select screen. The address decides who is selected. */
+export function SurvivorSelect({ survivors, details }: Props) {
+  const slug = useSelectedLayoutSegment();
   const [tab, setTab] = useState<Tab>("Overview");
   const [level, setLevel] = useState(1);
   const [difficulty, setDifficulty] = useState<DifficultyId>("rainstorm");
@@ -181,7 +178,7 @@ export function SelectScreen({ survivors, details, slug }: Props & { slug: strin
             src={skin.image}
             width={skin.width}
             height={skin.height}
-            alt={`${survivor.name}, ${skin.name} skin`}
+            alt={`${survivor.name} from Risk of Rain 2, ${skin.name} skin`}
             className="deploy h-[340px] w-auto max-w-full object-contain object-bottom lg:h-auto lg:max-h-[min(660px,82%)] lg:min-h-0 lg:w-[min(100%,580px)]"
           />
           <ShareLoadout />
