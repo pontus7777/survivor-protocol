@@ -3,6 +3,7 @@ import { notFound } from "next/navigation";
 import { BestItems } from "@/components/best-items";
 import { PageTop } from "@/components/page-top";
 import { SkillIcon, SkillText } from "@/components/skill-text";
+import { BreadcrumbData } from "@/components/structured-data";
 import keywordData from "@/data/keywords.json";
 import { details, getItems, getSurvivors } from "@/lib/data";
 import { round, statsAtLevel, wikiUrl } from "@/lib/game";
@@ -41,6 +42,7 @@ export default async function SurvivorPage({ params }: PageProps<"/survivors/[sl
   return (
     <>
       <PageTop />
+      <BreadcrumbData section="Survivors" href="/survivors" page={survivor.name} />
       <article className="space-y-14">
         <BestItems survivor={survivor} items={await getItems()} />
 

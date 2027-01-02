@@ -6,6 +6,7 @@ import { EnvironmentText } from "@/components/environment-text";
 import { ExpansionLabel } from "@/components/expansion-legend";
 import { Pictures } from "@/components/pictures";
 import { Spoiler } from "@/components/spoiler";
+import { BreadcrumbData } from "@/components/structured-data";
 import {
   artifacts,
   environmentDescription,
@@ -48,11 +49,12 @@ export default async function EnvironmentPage({ params }: PageProps<"/environmen
       className="frame p-5 sm:p-8"
       style={{ "--tier": expansions[expansion].color } as React.CSSProperties}
     >
+      <BreadcrumbData section="Stages" href="/environments" page={name} />
       <header className="grid items-center gap-x-8 gap-y-5 md:grid-cols-[minmax(0,400px)_minmax(0,1fr)]">
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={environmentImage(environment)}
-          alt={`View of ${name}`}
+          alt={`View of ${name} in Risk of Rain 2`}
           width={480}
           height={288}
           className="aspect-5/3 w-full border border-(--tier)/60 object-cover"
@@ -140,7 +142,7 @@ export default async function EnvironmentPage({ params }: PageProps<"/environmen
                       <EnvironmentText text={find.text} />
                     </p>
                   )}
-                  <Pictures pictures={find.pictures} />
+                  <Pictures pictures={find.pictures} about={`${find.name}, ${name}`} />
                 </dd>
               </div>
             ))}
@@ -172,7 +174,7 @@ export default async function EnvironmentPage({ params }: PageProps<"/environmen
               <p className="mt-1 text-mute">
                 Each picture shows a possible spot. Most show it from far away and then up close.
               </p>
-              <Pictures pictures={altars.spots} tall />
+              <Pictures pictures={altars.spots} about={`Newt Altar, ${name}`} tall />
             </>
           )}
         </Section>

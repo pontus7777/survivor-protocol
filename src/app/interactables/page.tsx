@@ -54,7 +54,7 @@ export default async function InteractablesPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <PageTitle title="Interactables">
-        Every chest, shrine, printer and drone: what it does, what it costs and the odds of what you get.
+        Every chest, shrine, printer and drone in Risk of Rain 2: what it does, what it costs and the odds of what you get.
       </PageTitle>
 
       <InteractableBrowser

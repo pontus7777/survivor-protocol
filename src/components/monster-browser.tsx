@@ -123,10 +123,12 @@ export function MonsterBrowser({ monsters, kinds }: { monsters: Entry[]; kinds: 
 /** The logbook picture, or the icon on a plain background when there is none. */
 export function MonsterPicture({
   monster: { slug, icon, art },
+  alt = "",
   small,
   className = "",
 }: {
   monster: Pick<MonsterPage, "slug" | "icon" | "art">;
+  alt?: string;
   small?: boolean;
   className?: string;
 }) {
@@ -134,7 +136,7 @@ export function MonsterPicture({
     return (
       <span className={`grid aspect-[17/20] w-full place-items-center bg-[radial-gradient(circle_at_50%_55%,var(--color-raised),#07070c_75%)] ${className}`}>
         {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img src={`/monsters/${icon}.webp`} alt="" width={112} height={112} loading="lazy" />
+        <img src={`/monsters/${icon}.webp`} alt={alt} width={112} height={112} loading="lazy" />
       </span>
     );
   }
@@ -142,7 +144,7 @@ export function MonsterPicture({
     // eslint-disable-next-line @next/next/no-img-element
     <img
       src={`/monsters/art/${small ? "small/" : ""}${slug}.webp`}
-      alt=""
+      alt={alt}
       width={small ? 255 : 612}
       height={small ? 300 : 720}
       loading={small ? "lazy" : undefined}

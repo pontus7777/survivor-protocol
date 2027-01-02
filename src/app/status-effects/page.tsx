@@ -56,7 +56,7 @@ export default async function StatusEffectsPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <PageTitle title="Status effects">
-        What the icons above your health bar mean, and how each buff and debuff really behaves.
+        What the icons above your health bar in Risk of Rain 2 mean, and how each buff and debuff really behaves.
       </PageTitle>
 
       <section aria-labelledby="rules" className="mb-12">

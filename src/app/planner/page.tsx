@@ -15,7 +15,7 @@ export default async function PlannerPage() {
   return (
     <div className="mx-auto max-w-7xl px-4 sm:px-6">
       <PageTitle title="Build planner">
-        Pick a survivor and items to see what they add up to. The build is saved in the page&apos;s address, so you can
+        Plan a Risk of Rain 2 build: pick a survivor and items to see what they add up to. The build is saved in the page&apos;s address, so you can
         share it with a link.
       </PageTitle>
       <Suspense fallback={<Planner items={items} survivors={survivors} params={null} />}>
